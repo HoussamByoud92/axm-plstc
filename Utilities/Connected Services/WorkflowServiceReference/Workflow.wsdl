@@ -1,0 +1,747 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="Workflow" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/PrestigeWorkFlowEngine.Infrastructure.Services" />
+      <xsd:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd3" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <xsd:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd4" namespace="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.Dto" />
+      <xsd:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd5" namespace="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.Model" />
+      <xsd:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd6" namespace="http://schemas.datacontract.org/2004/07/System" />
+      <xsd:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd7" namespace="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.DTO" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IWorkflow_ChangeAffectation_InputMessage">
+    <wsdl:part name="parameters" element="tns:ChangeAffectation" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_ChangeAffectation_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ChangeAffectationResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_ChangeAllAffectation_InputMessage">
+    <wsdl:part name="parameters" element="tns:ChangeAllAffectation" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_ChangeAllAffectation_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ChangeAllAffectationResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_ChangeAffectationForTargetType_InputMessage">
+    <wsdl:part name="parameters" element="tns:ChangeAffectationForTargetType" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_ChangeAffectationForTargetType_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ChangeAffectationForTargetTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetTasks_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTasks" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetTasks_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTasksResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetAllTasksByRole_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTasksByRole" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetAllTasksByRole_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTasksByRoleResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetAllTasksByGroup_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTasksByGroup" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetAllTasksByGroup_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTasksByGroupResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetAllTasksByUser_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTasksByUser" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetAllTasksByUser_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTasksByUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetAllTasks_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTasks" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetAllTasks_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTasksResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetTasksWithMetaData_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTasksWithMetaData" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetTasksWithMetaData_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTasksWithMetaDataResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetTasksStats_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTasksStats" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetTasksStats_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTasksStatsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_History_InputMessage">
+    <wsdl:part name="parameters" element="tns:History" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_History_OutputMessage">
+    <wsdl:part name="parameters" element="tns:HistoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_HistoryByName_InputMessage">
+    <wsdl:part name="parameters" element="tns:HistoryByName" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_HistoryByName_OutputMessage">
+    <wsdl:part name="parameters" element="tns:HistoryByNameResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetSchemasList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSchemasList" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetSchemasList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetSchemasListResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_SatisfiedNextSteps_InputMessage">
+    <wsdl:part name="parameters" element="tns:SatisfiedNextSteps" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_SatisfiedNextSteps_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SatisfiedNextStepsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_InfoProcess_InputMessage">
+    <wsdl:part name="parameters" element="tns:InfoProcess" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_InfoProcess_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InfoProcessResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_NextActions_InputMessage">
+    <wsdl:part name="parameters" element="tns:NextActions" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_NextActions_OutputMessage">
+    <wsdl:part name="parameters" element="tns:NextActionsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_NextSteps_InputMessage">
+    <wsdl:part name="parameters" element="tns:NextSteps" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_NextSteps_OutputMessage">
+    <wsdl:part name="parameters" element="tns:NextStepsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_NextUsers_InputMessage">
+    <wsdl:part name="parameters" element="tns:NextUsers" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_NextUsers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:NextUsersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_MetaDataSections_InputMessage">
+    <wsdl:part name="parameters" element="tns:MetaDataSections" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_MetaDataSections_OutputMessage">
+    <wsdl:part name="parameters" element="tns:MetaDataSectionsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_MetaData_InputMessage">
+    <wsdl:part name="parameters" element="tns:MetaData" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_MetaData_OutputMessage">
+    <wsdl:part name="parameters" element="tns:MetaDataResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_MetaDataValues_InputMessage">
+    <wsdl:part name="parameters" element="tns:MetaDataValues" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_MetaDataValues_OutputMessage">
+    <wsdl:part name="parameters" element="tns:MetaDataValuesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetRequiredMetaData_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetRequiredMetaData" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetRequiredMetaData_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetRequiredMetaDataResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_UpdateMetaData_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateMetaData" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_UpdateMetaData_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateMetaDataResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_InitProcess_InputMessage">
+    <wsdl:part name="parameters" element="tns:InitProcess" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_InitProcess_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InitProcessResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_DoActionByStepName_InputMessage">
+    <wsdl:part name="parameters" element="tns:DoActionByStepName" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_DoActionByStepName_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DoActionByStepNameResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_DoActionByActionName_InputMessage">
+    <wsdl:part name="parameters" element="tns:DoActionByActionName" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_DoActionByActionName_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DoActionByActionNameResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_DoActionById_InputMessage">
+    <wsdl:part name="parameters" element="tns:DoActionById" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_DoActionById_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DoActionByIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_PostFile_InputMessage">
+    <wsdl:part name="parameters" element="tns:PostFile" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_PostFile_OutputMessage">
+    <wsdl:part name="parameters" element="tns:PostFileResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_PossibleActions_InputMessage">
+    <wsdl:part name="parameters" element="tns:PossibleActions" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_PossibleActions_OutputMessage">
+    <wsdl:part name="parameters" element="tns:PossibleActionsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_Search_InputMessage">
+    <wsdl:part name="parameters" element="tns:Search" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_Search_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SearchResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetInitiabaleProcess_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetInitiabaleProcess" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetInitiabaleProcess_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetInitiabaleProcessResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetFile_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetFile" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetFile_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetFileResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_ProcessListInfos_InputMessage">
+    <wsdl:part name="parameters" element="tns:ProcessListInfos" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_ProcessListInfos_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ProcessListInfosResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_AllSteps_InputMessage">
+    <wsdl:part name="parameters" element="tns:AllSteps" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_AllSteps_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AllStepsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_NextActionsItems_InputMessage">
+    <wsdl:part name="parameters" element="tns:NextActionsItems" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_NextActionsItems_OutputMessage">
+    <wsdl:part name="parameters" element="tns:NextActionsItemsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetProcessById_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetProcessById" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetProcessById_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetProcessByIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_XmlMetaData_InputMessage">
+    <wsdl:part name="parameters" element="tns:XmlMetaData" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_XmlMetaData_OutputMessage">
+    <wsdl:part name="parameters" element="tns:XmlMetaDataResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetNextUsers_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetNextUsers" />
+  </wsdl:message>
+  <wsdl:message name="IWorkflow_GetNextUsers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetNextUsersResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IWorkflow">
+    <wsdl:operation name="ChangeAffectation">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/ChangeAffectation" message="tns:IWorkflow_ChangeAffectation_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/ChangeAffectationResponse" message="tns:IWorkflow_ChangeAffectation_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ChangeAllAffectation">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/ChangeAllAffectation" message="tns:IWorkflow_ChangeAllAffectation_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/ChangeAllAffectationResponse" message="tns:IWorkflow_ChangeAllAffectation_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ChangeAffectationForTargetType">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/ChangeAffectationForTargetType" message="tns:IWorkflow_ChangeAffectationForTargetType_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/ChangeAffectationForTargetTypeResponse" message="tns:IWorkflow_ChangeAffectationForTargetType_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTasks">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/GetTasks" message="tns:IWorkflow_GetTasks_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/GetTasksResponse" message="tns:IWorkflow_GetTasks_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTasksByRole">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/GetAllTasksByRole" message="tns:IWorkflow_GetAllTasksByRole_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/GetAllTasksByRoleResponse" message="tns:IWorkflow_GetAllTasksByRole_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTasksByGroup">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/GetAllTasksByGroup" message="tns:IWorkflow_GetAllTasksByGroup_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/GetAllTasksByGroupResponse" message="tns:IWorkflow_GetAllTasksByGroup_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTasksByUser">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/GetAllTasksByUser" message="tns:IWorkflow_GetAllTasksByUser_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/GetAllTasksByUserResponse" message="tns:IWorkflow_GetAllTasksByUser_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTasks">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/GetAllTasks" message="tns:IWorkflow_GetAllTasks_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/GetAllTasksResponse" message="tns:IWorkflow_GetAllTasks_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTasksWithMetaData">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/GetTasksWithMetaData" message="tns:IWorkflow_GetTasksWithMetaData_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/GetTasksWithMetaDataResponse" message="tns:IWorkflow_GetTasksWithMetaData_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTasksStats">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/GetTasksStats" message="tns:IWorkflow_GetTasksStats_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/GetTasksStatsResponse" message="tns:IWorkflow_GetTasksStats_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="History">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/History" message="tns:IWorkflow_History_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/HistoryResponse" message="tns:IWorkflow_History_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="HistoryByName">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/HistoryByName" message="tns:IWorkflow_HistoryByName_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/HistoryByNameResponse" message="tns:IWorkflow_HistoryByName_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSchemasList">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/GetSchemasList" message="tns:IWorkflow_GetSchemasList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/GetSchemasListResponse" message="tns:IWorkflow_GetSchemasList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SatisfiedNextSteps">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/SatisfiedNextSteps" message="tns:IWorkflow_SatisfiedNextSteps_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/SatisfiedNextStepsResponse" message="tns:IWorkflow_SatisfiedNextSteps_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="InfoProcess">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/InfoProcess" message="tns:IWorkflow_InfoProcess_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/InfoProcessResponse" message="tns:IWorkflow_InfoProcess_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="NextActions">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/NextActions" message="tns:IWorkflow_NextActions_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/NextActionsResponse" message="tns:IWorkflow_NextActions_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="NextSteps">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/NextSteps" message="tns:IWorkflow_NextSteps_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/NextStepsResponse" message="tns:IWorkflow_NextSteps_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="NextUsers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/NextUsers" message="tns:IWorkflow_NextUsers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/NextUsersResponse" message="tns:IWorkflow_NextUsers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="MetaDataSections">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/MetaDataSections" message="tns:IWorkflow_MetaDataSections_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/MetaDataSectionsResponse" message="tns:IWorkflow_MetaDataSections_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="MetaData">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/MetaData" message="tns:IWorkflow_MetaData_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/MetaDataResponse" message="tns:IWorkflow_MetaData_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="MetaDataValues">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/MetaDataValues" message="tns:IWorkflow_MetaDataValues_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/MetaDataValuesResponse" message="tns:IWorkflow_MetaDataValues_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRequiredMetaData">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/GetRequiredMetaData" message="tns:IWorkflow_GetRequiredMetaData_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/GetRequiredMetaDataResponse" message="tns:IWorkflow_GetRequiredMetaData_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateMetaData">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/UpdateMetaData" message="tns:IWorkflow_UpdateMetaData_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/UpdateMetaDataResponse" message="tns:IWorkflow_UpdateMetaData_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="InitProcess">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/InitProcess" message="tns:IWorkflow_InitProcess_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/InitProcessResponse" message="tns:IWorkflow_InitProcess_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DoActionByStepName">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/DoActionByStepName" message="tns:IWorkflow_DoActionByStepName_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/DoActionByStepNameResponse" message="tns:IWorkflow_DoActionByStepName_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DoActionByActionName">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/DoActionByActionName" message="tns:IWorkflow_DoActionByActionName_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/DoActionByActionNameResponse" message="tns:IWorkflow_DoActionByActionName_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DoActionById">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/DoActionById" message="tns:IWorkflow_DoActionById_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/DoActionByIdResponse" message="tns:IWorkflow_DoActionById_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="PostFile">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/PostFile" message="tns:IWorkflow_PostFile_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/PostFileResponse" message="tns:IWorkflow_PostFile_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="PossibleActions">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/PossibleActions" message="tns:IWorkflow_PossibleActions_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/PossibleActionsResponse" message="tns:IWorkflow_PossibleActions_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Search">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/Search" message="tns:IWorkflow_Search_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/SearchResponse" message="tns:IWorkflow_Search_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetInitiabaleProcess">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/GetInitiabaleProcess" message="tns:IWorkflow_GetInitiabaleProcess_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/GetInitiabaleProcessResponse" message="tns:IWorkflow_GetInitiabaleProcess_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetFile">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/GetFile" message="tns:IWorkflow_GetFile_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/GetFileResponse" message="tns:IWorkflow_GetFile_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ProcessListInfos">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/ProcessListInfos" message="tns:IWorkflow_ProcessListInfos_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/ProcessListInfosResponse" message="tns:IWorkflow_ProcessListInfos_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AllSteps">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/AllSteps" message="tns:IWorkflow_AllSteps_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/AllStepsResponse" message="tns:IWorkflow_AllSteps_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="NextActionsItems">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/NextActionsItems" message="tns:IWorkflow_NextActionsItems_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/NextActionsItemsResponse" message="tns:IWorkflow_NextActionsItems_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetProcessById">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/GetProcessById" message="tns:IWorkflow_GetProcessById_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/GetProcessByIdResponse" message="tns:IWorkflow_GetProcessById_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="XmlMetaData">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/XmlMetaData" message="tns:IWorkflow_XmlMetaData_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/XmlMetaDataResponse" message="tns:IWorkflow_XmlMetaData_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetNextUsers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWorkflow/GetNextUsers" message="tns:IWorkflow_GetNextUsers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWorkflow/GetNextUsersResponse" message="tns:IWorkflow_GetNextUsers_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IWorkflow" type="tns:IWorkflow">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ChangeAffectation">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/ChangeAffectation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ChangeAllAffectation">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/ChangeAllAffectation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ChangeAffectationForTargetType">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/ChangeAffectationForTargetType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTasks">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/GetTasks" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTasksByRole">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/GetAllTasksByRole" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTasksByGroup">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/GetAllTasksByGroup" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTasksByUser">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/GetAllTasksByUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTasks">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/GetAllTasks" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTasksWithMetaData">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/GetTasksWithMetaData" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTasksStats">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/GetTasksStats" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="History">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/History" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="HistoryByName">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/HistoryByName" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSchemasList">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/GetSchemasList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SatisfiedNextSteps">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/SatisfiedNextSteps" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InfoProcess">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/InfoProcess" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NextActions">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/NextActions" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NextSteps">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/NextSteps" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NextUsers">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/NextUsers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MetaDataSections">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/MetaDataSections" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MetaData">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/MetaData" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MetaDataValues">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/MetaDataValues" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRequiredMetaData">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/GetRequiredMetaData" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateMetaData">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/UpdateMetaData" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InitProcess">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/InitProcess" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DoActionByStepName">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/DoActionByStepName" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DoActionByActionName">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/DoActionByActionName" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DoActionById">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/DoActionById" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PostFile">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/PostFile" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PossibleActions">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/PossibleActions" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Search">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/Search" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetInitiabaleProcess">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/GetInitiabaleProcess" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetFile">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/GetFile" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ProcessListInfos">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/ProcessListInfos" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AllSteps">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/AllSteps" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NextActionsItems">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/NextActionsItems" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetProcessById">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/GetProcessById" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="XmlMetaData">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/XmlMetaData" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetNextUsers">
+      <soap:operation soapAction="http://tempuri.org/IWorkflow/GetNextUsers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Workflow">
+    <wsdl:port name="BasicHttpBinding_IWorkflow" binding="tns:BasicHttpBinding_IWorkflow">
+      <soap:address location="http://localhost:8095/Workflow.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="cff92a01-3e0e-44e5-9aa7-fb513c175fd4" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:8095/Workflow.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="Workflow.wsdl" MetadataType="Wsdl" ID="67ca47b2-89ef-4976-9e3f-8723a09b7927" SourceId="1" SourceUrl="http://localhost:8095/Workflow.svc?wsdl" />
+    <MetadataFile FileName="Workflow.xsd" MetadataType="Schema" ID="78c4ef0d-8566-4130-b782-ee2448563d0e" SourceId="1" SourceUrl="http://localhost:8095/Workflow.svc?xsd=xsd4" />
+    <MetadataFile FileName="Workflow1.xsd" MetadataType="Schema" ID="7b965f11-3a88-49af-94e6-7ee568e4ec04" SourceId="1" SourceUrl="http://localhost:8095/Workflow.svc?xsd=xsd7" />
+    <MetadataFile FileName="Workflow2.xsd" MetadataType="Schema" ID="0292a558-7402-48d5-b308-3a36bbc8550d" SourceId="1" SourceUrl="http://localhost:8095/Workflow.svc?xsd=xsd1" />
+    <MetadataFile FileName="Workflow3.xsd" MetadataType="Schema" ID="cc47a8ac-ced2-40af-a167-c265e2b0323b" SourceId="1" SourceUrl="http://localhost:8095/Workflow.svc?xsd=xsd0" />
+    <MetadataFile FileName="Workflow4.xsd" MetadataType="Schema" ID="d3bd4608-b870-4f11-916c-1f47a9fedb45" SourceId="1" SourceUrl="http://localhost:8095/Workflow.svc?xsd=xsd6" />
+    <MetadataFile FileName="Workflow5.xsd" MetadataType="Schema" ID="b9161630-e35e-4790-aa24-f236bced882e" SourceId="1" SourceUrl="http://localhost:8095/Workflow.svc?xsd=xsd3" />
+    <MetadataFile FileName="Workflow.disco" MetadataType="Disco" ID="bef9d399-b31c-4a63-bf7e-676de0c0514c" SourceId="1" SourceUrl="http://localhost:8095/Workflow.svc?disco" />
+    <MetadataFile FileName="Workflow6.xsd" MetadataType="Schema" ID="050c8df5-b312-4224-bcbf-e3f01eeb2c98" SourceId="1" SourceUrl="http://localhost:8095/Workflow.svc?xsd=xsd5" />
+    <MetadataFile FileName="Workflow7.xsd" MetadataType="Schema" ID="a85a6823-0582-4880-8dc0-aa60afd654c1" SourceId="1" SourceUrl="http://localhost:8095/Workflow.svc?xsd=xsd2" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

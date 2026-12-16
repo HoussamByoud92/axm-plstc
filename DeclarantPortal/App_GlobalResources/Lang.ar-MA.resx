@@ -1,0 +1,1125 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccueilLinkA" xml:space="preserve">
+    <value>الصفحة الرئيسية</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>إجراءات</value>
+  </data>
+  <data name="btn_red_pink" xml:space="preserve">
+    <value>أضف عنصرًا إذا لم يكن موجودًا في القائمة</value>
+  </data>
+  <data name="buttonCancel" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="C0" xml:space="preserve">
+    <value>نوع التصريح</value>
+  </data>
+  <data name="C1" xml:space="preserve">
+    <value>تاريخ التصريح</value>
+  </data>
+  <data name="C10" xml:space="preserve">
+    <value>رقم السجل التجاري</value>
+  </data>
+  <data name="C11" xml:space="preserve">
+    <value>إجراءات</value>
+  </data>
+  <data name="C12" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="C13" xml:space="preserve">
+    <value>نوع التصريح</value>
+  </data>
+  <data name="C14" xml:space="preserve">
+    <value>تاريخ الطلب</value>
+  </data>
+  <data name="C15" xml:space="preserve">
+    <value>نحن السيد</value>
+  </data>
+  <data name="C16" xml:space="preserve">
+    <value>رقم التعريف الموحد</value>
+  </data>
+  <data name="C17" xml:space="preserve">
+    <value>رقم السجل التجاري</value>
+  </data>
+  <data name="C18" xml:space="preserve">
+    <value>Statut</value>
+  </data>
+  <data name="C19" xml:space="preserve">
+    <value>اسم المخزن</value>
+  </data>
+  <data name="C2" xml:space="preserve">
+    <value>نحن السيد</value>
+  </data>
+  <data name="C20" xml:space="preserve">
+    <value>الجهة</value>
+  </data>
+  <data name="C21" xml:space="preserve">
+    <value>العمالة / الاقليم</value>
+  </data>
+  <data name="C22" xml:space="preserve">
+    <value>الجماعة / المقاطعة</value>
+  </data>
+  <data name="C23" xml:space="preserve">
+    <value>المقر</value>
+  </data>
+  <data name="C24" xml:space="preserve">
+    <value>خط العرض</value>
+  </data>
+  <data name="C25" xml:space="preserve">
+    <value>خط الطول</value>
+  </data>
+  <data name="C26" xml:space="preserve">
+    <value>المخزن الرئيسي؟</value>
+  </data>
+  <data name="C27" xml:space="preserve">
+    <value>اسم المصنع</value>
+  </data>
+  <data name="C28" xml:space="preserve">
+    <value>الجهة</value>
+  </data>
+  <data name="C29" xml:space="preserve">
+    <value>العمالة / الاقليم</value>
+  </data>
+  <data name="C3" xml:space="preserve">
+    <value>رقم التعريف الموحد</value>
+  </data>
+  <data name="C30" xml:space="preserve">
+    <value>الجماعة / المقاطعة</value>
+  </data>
+  <data name="C31" xml:space="preserve">
+    <value>المقر</value>
+  </data>
+  <data name="C32" xml:space="preserve">
+    <value>خط العرض</value>
+  </data>
+  <data name="C33" xml:space="preserve">
+    <value>خط الطول</value>
+  </data>
+  <data name="C34" xml:space="preserve">
+    <value>المصنع الرئيسي؟</value>
+  </data>
+  <data name="C35" xml:space="preserve">
+    <value>إجراءات</value>
+  </data>
+  <data name="C4" xml:space="preserve">
+    <value>رقم السجل التجاري</value>
+  </data>
+  <data name="C5" xml:space="preserve">
+    <value>Statut</value>
+  </data>
+  <data name="C6" xml:space="preserve">
+    <value>تاريخ التصريح</value>
+  </data>
+  <data name="C7" xml:space="preserve">
+    <value>نحن السيد</value>
+  </data>
+  <data name="C8" xml:space="preserve">
+    <value>اسم صاحب الشركة</value>
+  </data>
+  <data name="C9" xml:space="preserve">
+    <value>رقم التعريف الموحد</value>
+  </data>
+  <data name="chk_infos" xml:space="preserve">
+    <value>أقر بموجبه على دقة المعلومات المقدمة</value>
+  </data>
+  <data name="CommercialRegistrationNum" xml:space="preserve">
+    <value>رقم السجل التجاري</value>
+  </data>
+  <data name="CompanyName" xml:space="preserve">
+    <value>نحن السيد</value>
+  </data>
+  <data name="DateDeclaration" xml:space="preserve">
+    <value>تاريخ التصريح</value>
+  </data>
+  <data name="E1" xml:space="preserve">
+    <value>الرجاء تحديد عنصر واحد على الأقل</value>
+  </data>
+  <data name="FS_PageTitle" xml:space="preserve">
+    <value>المخزون النهائي  للأكياس البلاستيكية ذات الإستعمال الصناعي</value>
+  </data>
+  <data name="FS_span_Notifications" xml:space="preserve">
+    <value>المخزون النهائي  للأكياس البلاستيكية ذات الإستعمال الصناعي  (بالطن)</value>
+  </data>
+  <data name="G1" xml:space="preserve">
+    <value>لا توجد معلومات للعرض</value>
+  </data>
+  <data name="GeneralErrorMessage" xml:space="preserve">
+    <value>22222</value>
+  </data>
+  <data name="GeneralErrorMessageTitle" xml:space="preserve">
+    <value>111</value>
+  </data>
+  <data name="GridView_Documents_0" xml:space="preserve">
+    <value>الوثيقة</value>
+  </data>
+  <data name="GridView_Documents_1" xml:space="preserve">
+    <value>توافق</value>
+  </data>
+  <data name="GridView_Documents_2" xml:space="preserve">
+    <value>إجراءات</value>
+  </data>
+  <data name="GridView_Documents_3" xml:space="preserve">
+    <value>ملاحظة</value>
+  </data>
+  <data name="GridView_ExorterActivity_0" xml:space="preserve">
+    <value>نوع الأكياس البلاستيكية المصدرة</value>
+  </data>
+  <data name="GridView_ExorterActivity_1" xml:space="preserve">
+    <value>المخزن</value>
+  </data>
+  <data name="GridView_ExorterActivity_2" xml:space="preserve">
+    <value>مصدر التوريد</value>
+  </data>
+  <data name="GridView_ImporterActivity_0" xml:space="preserve">
+    <value>نوع الأكياس البلاستيكية المستوردة</value>
+  </data>
+  <data name="GridView_ImporterActivity_1" xml:space="preserve">
+    <value>المستودع</value>
+  </data>
+  <data name="GridView_ImporterActivity_2" xml:space="preserve">
+    <value>الاستعمال</value>
+  </data>
+  <data name="GridView_ImporterActivity_3" xml:space="preserve">
+    <value>إجراءات</value>
+  </data>
+  <data name="GridView_ManufacturedProduct_0" xml:space="preserve">
+    <value>المنتوج</value>
+  </data>
+  <data name="GridView_ManufacturedProduct_1" xml:space="preserve">
+    <value>المصنع</value>
+  </data>
+  <data name="GridView_ManufacturedProduct_2" xml:space="preserve">
+    <value>وصف المنتوج المصنع</value>
+  </data>
+  <data name="GridView_ManufacturedProduct_3" xml:space="preserve">
+    <value>نوعية المواد الأولية المستعملة</value>
+  </data>
+  <data name="GridView_MechanismHangar_0" xml:space="preserve">
+    <value>استعمال الآلية</value>
+  </data>
+  <data name="GridView_MechanismHangar_1" xml:space="preserve">
+    <value>المصنع</value>
+  </data>
+  <data name="GridView_MechanismHangar_2" xml:space="preserve">
+    <value>الرقم التسلسلي</value>
+  </data>
+  <data name="GridView_MechanismHangar_3" xml:space="preserve">
+    <value>الطاقة الإنتاجية اليومية (بالطن)</value>
+  </data>
+  <data name="H4" xml:space="preserve">
+    <value>هل أنت متأكد أنك تريد حذف هذا المخزن؟</value>
+  </data>
+  <data name="H5" xml:space="preserve">
+    <value>هل أنت متأكد أنك تريد حذف هذا المصنع؟</value>
+  </data>
+  <data name="href2" xml:space="preserve">
+    <value>التصريح بالنشاط</value>
+  </data>
+  <data name="href3" xml:space="preserve">
+    <value>المستوردين، الموزعين للمادة الأولية البلاستيكية</value>
+  </data>
+  <data name="hrefAccueil" xml:space="preserve">
+    <value>الصفحة الرئيسية</value>
+  </data>
+  <data name="hrefRegistre" xml:space="preserve">
+    <value>سجل</value>
+  </data>
+  <data name="href_tab1" xml:space="preserve">
+    <value>المعلومات القانونية</value>
+  </data>
+  <data name="href_tab2" xml:space="preserve">
+    <value>النشاط</value>
+  </data>
+  <data name="href_tab3" xml:space="preserve">
+    <value>المستندات</value>
+  </data>
+  <data name="h_PageTitle1" xml:space="preserve">
+    <value>تصريح مصنعي المواد الأولية البلاستيكية طبقا للمادة 2.4 من القانون رقم 77.15</value>
+  </data>
+  <data name="IBM_PageTitle" xml:space="preserve">
+    <value>عمليات تصنيع الأكياس البلاستيكية ذات الاستعمال الصناعي</value>
+  </data>
+  <data name="IBM_span_Notifications" xml:space="preserve">
+    <value>تتبع عمليات تصنيع الأكياس البلاستيكية ذات الاستعمال الصناعي</value>
+  </data>
+  <data name="IBM_Title" xml:space="preserve">
+    <value>تتبع عمليات تصنيع الأكياس البلاستيكية ذات الاستعمال الصناعي</value>
+  </data>
+  <data name="IBS_PageTitle" xml:space="preserve">
+    <value>عمليات البيع النهائي للأكياس البلاستيكية ذات الإستعمال الصناعي</value>
+  </data>
+  <data name="IBS_span_Notifications" xml:space="preserve">
+    <value>تتبع عمليات البيع النهائي للأكياس البلاستيكية ذات الإستعمال الصناعي  (بالطن)</value>
+  </data>
+  <data name="IBS_Title" xml:space="preserve">
+    <value>تتبع عمليات البيع النهائي للأكياس البلاستيكية ذات الإستعمال الصناعي</value>
+  </data>
+  <data name="IIT_PageTitle" xml:space="preserve">
+    <value>سجل مصنعي ومستوردي الأكياس البلاستيكية  ذات الاستعمال الصناعي</value>
+  </data>
+  <data name="IIT_span_Notifications" xml:space="preserve">
+    <value>تتبع عمليات الاستيراد المنجزة للأكياس البلاستيكية  ذات الاستعمال الصناعي</value>
+  </data>
+  <data name="IIT_Title" xml:space="preserve">
+    <value>تتبع عمليات الاستيراد المنجزة للأكياس البلاستيكية  ذات الاستعمال الصناعي</value>
+  </data>
+  <data name="L1" xml:space="preserve">
+    <value>بحث</value>
+  </data>
+  <data name="L10" xml:space="preserve">
+    <value>النشاط المزاول للشركة</value>
+  </data>
+  <data name="L11" xml:space="preserve">
+    <value>تصنيف الطلب</value>
+  </data>
+  <data name="L12" xml:space="preserve">
+    <value>سبب الطلب</value>
+  </data>
+  <data name="L13" xml:space="preserve">
+    <value>نحن السيد</value>
+  </data>
+  <data name="L14" xml:space="preserve">
+    <value>والممثل القانوني لشركة</value>
+  </data>
+  <data name="L15" xml:space="preserve">
+    <value>الحامل للبطاقة الوطنية للتعريف الالكترونية رقم</value>
+  </data>
+  <data name="L16" xml:space="preserve">
+    <value>رقم التعريف الموحد للمقاولة</value>
+  </data>
+  <data name="L17" xml:space="preserve">
+    <value>رقم السجل التجاري</value>
+  </data>
+  <data name="L18" xml:space="preserve">
+    <value>تاريخ الإحداث</value>
+  </data>
+  <data name="L19" xml:space="preserve">
+    <value>تاريخ بداية النشاط المزاول</value>
+  </data>
+  <data name="L2" xml:space="preserve">
+    <value>تحديث</value>
+  </data>
+  <data name="L20" xml:space="preserve">
+    <value>عدد الأجراء</value>
+  </data>
+  <data name="L21" xml:space="preserve">
+    <value>رأس مال الشركة بالدرهم</value>
+  </data>
+  <data name="L22" xml:space="preserve">
+    <value>الشكل القانوني للشركة</value>
+  </data>
+  <data name="L23" xml:space="preserve">
+    <value>المقر الاجتماعي</value>
+  </data>
+  <data name="L24" xml:space="preserve">
+    <value>رقم هاتف الشركة</value>
+  </data>
+  <data name="L25" xml:space="preserve">
+    <value>إسم المسؤول</value>
+  </data>
+  <data name="L26" xml:space="preserve">
+    <value>رقم هاتف الممثل القانوني للشركة</value>
+  </data>
+  <data name="L27" xml:space="preserve">
+    <value>البريد الالكتروني للشركة</value>
+  </data>
+  <data name="L28" xml:space="preserve">
+    <value>اسم المخزن</value>
+  </data>
+  <data name="L29" xml:space="preserve">
+    <value>الجهة</value>
+  </data>
+  <data name="L3" xml:space="preserve">
+    <value>تعديل</value>
+  </data>
+  <data name="L30" xml:space="preserve">
+    <value>العمالة / الاقليم</value>
+  </data>
+  <data name="L31" xml:space="preserve">
+    <value>الجماعة / المقاطعة</value>
+  </data>
+  <data name="L32" xml:space="preserve">
+    <value>المخزن الرئيسي؟</value>
+  </data>
+  <data name="L33" xml:space="preserve">
+    <value>المقر</value>
+  </data>
+  <data name="L34" xml:space="preserve">
+    <value>خط العرض</value>
+  </data>
+  <data name="L35" xml:space="preserve">
+    <value>خط الطول</value>
+  </data>
+  <data name="L36" xml:space="preserve">
+    <value>اسم المصنع</value>
+  </data>
+  <data name="L37" xml:space="preserve">
+    <value>الجهة</value>
+  </data>
+  <data name="L38" xml:space="preserve">
+    <value>العمالة / الاقليم</value>
+  </data>
+  <data name="L39" xml:space="preserve">
+    <value>الجماعة / المقاطعة</value>
+  </data>
+  <data name="L4" xml:space="preserve">
+    <value>راجع التفاصيل</value>
+  </data>
+  <data name="L40" xml:space="preserve">
+    <value>اسم الشخص الذي يمكن الاتصال به</value>
+  </data>
+  <data name="L41" xml:space="preserve">
+    <value>النشاط المصرح به</value>
+  </data>
+  <data name="L42" xml:space="preserve">
+    <value>المقر</value>
+  </data>
+  <data name="L43" xml:space="preserve">
+    <value>خط العرض</value>
+  </data>
+  <data name="L44" xml:space="preserve">
+    <value>خط الطول</value>
+  </data>
+  <data name="L45" xml:space="preserve">
+    <value>هاتف الشخص الذي يمكن الاتصال به</value>
+  </data>
+  <data name="L46" xml:space="preserve">
+    <value>المصنع الرئيسي؟</value>
+  </data>
+  <data name="L47" xml:space="preserve">
+    <value>نوع الأكياس البلاستيكية المستوردة</value>
+  </data>
+  <data name="L48" xml:space="preserve">
+    <value>المخزن</value>
+  </data>
+  <data name="L49" xml:space="preserve">
+    <value>الاستعمال</value>
+  </data>
+  <data name="L5" xml:space="preserve">
+    <value>نوعية المادة</value>
+  </data>
+  <data name="L50" xml:space="preserve">
+    <value>الاسم بالفرنسية</value>
+  </data>
+  <data name="L51" xml:space="preserve">
+    <value>الاسم بالعربية</value>
+  </data>
+  <data name="L52" xml:space="preserve">
+    <value>نوع الأكياس البلاستيكية المصدرة</value>
+  </data>
+  <data name="L53" xml:space="preserve">
+    <value>المخزن</value>
+  </data>
+  <data name="L54" xml:space="preserve">
+    <value>مصدر التوريد</value>
+  </data>
+  <data name="L55" xml:space="preserve">
+    <value>الاسم بالفرنسية</value>
+  </data>
+  <data name="L56" xml:space="preserve">
+    <value>الاسم بالعربية</value>
+  </data>
+  <data name="L6" xml:space="preserve">
+    <value>درجة البولي إثيلين</value>
+  </data>
+  <data name="L7" xml:space="preserve">
+    <value>أرسل من أجل التحقق من صحة الطلب</value>
+  </data>
+  <data name="L8" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="L9" xml:space="preserve">
+    <value>النشاط المصرح به للشركة</value>
+  </data>
+  <data name="label_doc" xml:space="preserve">
+    <value>الوثيقة</value>
+  </data>
+  <data name="label_type" xml:space="preserve">
+    <value>النوع</value>
+  </data>
+  <data name="LinkButton_AddBagTypes" xml:space="preserve">
+    <value>أضف عنصرًا إذا لم يكن موجودًا في القائمة</value>
+  </data>
+  <data name="LinkButton_AddStore" xml:space="preserve">
+    <value>أضف</value>
+  </data>
+  <data name="LinkButton_ConfirmDeleteFactory" xml:space="preserve">
+    <value>نعم</value>
+  </data>
+  <data name="LinkButton_ConfirmDeleteStore" xml:space="preserve">
+    <value>نعم</value>
+  </data>
+  <data name="LinkButton_Delete" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="LinkButton_DeleteDocument" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="LinkButton_DownloadDocument" xml:space="preserve">
+    <value>تحميل</value>
+  </data>
+  <data name="LinkButton_Edit" xml:space="preserve">
+    <value>تعديل</value>
+  </data>
+  <data name="LinkButton_ExporterActivity" xml:space="preserve">
+    <value>أضف</value>
+  </data>
+  <data name="LinkButton_NewDocument" xml:space="preserve">
+    <value>أضف الوثيقة</value>
+  </data>
+  <data name="L_AM" xml:space="preserve">
+    <value>استعمال الآلية</value>
+  </data>
+  <data name="L_Categorie" xml:space="preserve">
+    <value>الفئة</value>
+  </data>
+  <data name="L_CJ" xml:space="preserve">
+    <value>الطاقة الإنتاجية اليومية (بالطن)</value>
+  </data>
+  <data name="L_D" xml:space="preserve">
+    <value>تفاصيل المنتوج المصنع</value>
+  </data>
+  <data name="L_DP" xml:space="preserve">
+    <value>وصف المنتوج المصنع</value>
+  </data>
+  <data name="L_NA" xml:space="preserve">
+    <value>الاسم بالعربية</value>
+  </data>
+  <data name="L_NF" xml:space="preserve">
+    <value>الاسم بالفرنسية</value>
+  </data>
+  <data name="L_NS" xml:space="preserve">
+    <value>الرقم التسلسلي</value>
+  </data>
+  <data name="L_TMU" xml:space="preserve">
+    <value>نوعية المواد الأولية المستعملة</value>
+  </data>
+  <data name="L_U" xml:space="preserve">
+    <value>المصنع</value>
+  </data>
+  <data name="Master_a10" xml:space="preserve">
+    <value>(كمية النفايات البلاستيكية المستوردة (بالطن</value>
+  </data>
+  <data name="Master_a11" xml:space="preserve">
+    <value>(المقتنيات المحلية من نفايات البلاستيك (بالطن</value>
+  </data>
+  <data name="Master_a12" xml:space="preserve">
+    <value>(االنفايات المستهلكة (بالطن</value>
+  </data>
+  <data name="Master_a13" xml:space="preserve">
+    <value>(المنتجات النهائية المصنعة (بالطن</value>
+  </data>
+  <data name="Master_a14" xml:space="preserve">
+    <value>(إجمالي المبيعات حسب المنتج النهائي (بالطن</value>
+  </data>
+  <data name="Master_a15" xml:space="preserve">
+    <value>(المخزون النهائي لكل منتج نهائي (بالطن</value>
+  </data>
+  <data name="Master_a16" xml:space="preserve">
+    <value>(إستهلاك الكهرباء (كيلوواط</value>
+  </data>
+  <data name="Master_a17" xml:space="preserve">
+    <value>تتبع إستيراد النفايات البلاستيكية</value>
+  </data>
+  <data name="Master_a18" xml:space="preserve">
+    <value>تتبع المشتريات المحلية من النفايات البلاستيكية</value>
+  </data>
+  <data name="Master_a19" xml:space="preserve">
+    <value>تتبع عمليات بيع المنتج النهائي</value>
+  </data>
+  <data name="Master_a20" xml:space="preserve">
+    <value>(مخزون المواد الأولية (بالطن</value>
+  </data>
+  <data name="Master_a21" xml:space="preserve">
+    <value>(كمية المواد الأولية المستوردة (بالطن</value>
+  </data>
+  <data name="Master_a22" xml:space="preserve">
+    <value>(المقتنيات المحلية من المواد الأولية (بالطن</value>
+  </data>
+  <data name="Master_a23" xml:space="preserve">
+    <value>(كمية المواد الأولية المستهلكة (بالطن</value>
+  </data>
+  <data name="Master_a24" xml:space="preserve">
+    <value>(المنتجات النهائية المصنعة (بالطن</value>
+  </data>
+  <data name="Master_a25" xml:space="preserve">
+    <value>(إجمالي المبيعات حسب المنتج النهائي (بالطن</value>
+  </data>
+  <data name="Master_a26" xml:space="preserve">
+    <value>(المخزون النهائي لكل منتج نهائي (بالطن</value>
+  </data>
+  <data name="Master_a27" xml:space="preserve">
+    <value>(إستهلاك الكهرباء (كيلوواط</value>
+  </data>
+  <data name="Master_a28" xml:space="preserve">
+    <value>تتبع إستيراد المواد الأولية</value>
+  </data>
+  <data name="Master_a29" xml:space="preserve">
+    <value>تتبع المشتريات المحلية من المواد الأولية</value>
+  </data>
+  <data name="Master_a3" xml:space="preserve">
+    <value>الكمية المستوردة والمصنعة</value>
+  </data>
+  <data name="Master_a30" xml:space="preserve">
+    <value>تتبع عمليات بيع المنتج النهائي</value>
+  </data>
+  <data name="Master_a31" xml:space="preserve">
+    <value>مخزون المواد في اليوم الأول من الشهر</value>
+  </data>
+  <data name="Master_a32" xml:space="preserve">
+    <value>مخزون المواد في اليوم الأخير من الشهر</value>
+  </data>
+  <data name="Master_a33" xml:space="preserve">
+    <value>تتبع واردات المواد الأولية</value>
+  </data>
+  <data name="Master_a34" xml:space="preserve">
+    <value>تتبع عمليات البيع</value>
+  </data>
+  <data name="Master_a35" xml:space="preserve">
+    <value>مخزون المواد في اليوم الأول من الشهر</value>
+  </data>
+  <data name="Master_a36" xml:space="preserve">
+    <value>مخزون المواد في اليوم الأخير من الشهر</value>
+  </data>
+  <data name="Master_a37" xml:space="preserve">
+    <value>(تتبع الأكياس البلاستيكية المستوردة (بالطن</value>
+  </data>
+  <data name="Master_a38" xml:space="preserve">
+    <value>تتبع صادرات الأكياس البلاستيكية</value>
+  </data>
+  <data name="Master_a39" xml:space="preserve">
+    <value>تتبع عمليات بيع الأكياس البلاستيكية</value>
+  </data>
+  <data name="Master_a4" xml:space="preserve">
+    <value>مجموع عمليات البيع</value>
+  </data>
+  <data name="Master_a40" xml:space="preserve">
+    <value>المخزون</value>
+  </data>
+  <data name="Master_a41" xml:space="preserve">
+    <value>لأكياس الصناعية المستوردة</value>
+  </data>
+  <data name="Master_a42" xml:space="preserve">
+    <value>المشتريات المحلية</value>
+  </data>
+  <data name="Master_a43" xml:space="preserve">
+    <value>إستهلاك للتغليف</value>
+  </data>
+  <data name="Master_a44" xml:space="preserve">
+    <value>إستهلاك لكل منتوج نهائي</value>
+  </data>
+  <data name="Master_a45" xml:space="preserve">
+    <value>تتبع عمليات الاستيراد</value>
+  </data>
+  <data name="Master_a46" xml:space="preserve">
+    <value>تتبع عمليات الاقتناء المحلي</value>
+  </data>
+  <data name="Master_a47" xml:space="preserve">
+    <value>مدوري النفايات البلاستيكية</value>
+  </data>
+  <data name="Master_a48" xml:space="preserve">
+    <value>مدوري المواد الأولية البلاستيكية</value>
+  </data>
+  <data name="Master_a49" xml:space="preserve">
+    <value>موزعي البولي إيثيلين</value>
+  </data>
+  <data name="Master_a5" xml:space="preserve">
+    <value>المخزون النهائي</value>
+  </data>
+  <data name="Master_a50" xml:space="preserve">
+    <value>مستوردي ومصدري الأكياس البلاستيكية</value>
+  </data>
+  <data name="Master_a51" xml:space="preserve">
+    <value>مستعملي الأكياس البلاستيكية</value>
+  </data>
+  <data name="Master_a52" xml:space="preserve">
+    <value>التصريح بالنشاط</value>
+  </data>
+  <data name="Master_a53" xml:space="preserve">
+    <value>المحولين للمادة الأولية البلاستيكية</value>
+  </data>
+  <data name="Master_a54" xml:space="preserve">
+    <value>المدورين للمادة البلاستيكية</value>
+  </data>
+  <data name="Master_a55" xml:space="preserve">
+    <value>المستوردين، الموزعين للمادة الأولية البلاستيكية</value>
+  </data>
+  <data name="Master_a56" xml:space="preserve">
+    <value>مستوردي و مصدري الأكياس البلاستيكية</value>
+  </data>
+  <data name="Master_a57" xml:space="preserve">
+    <value>مستعملي الأكياس البلاستيكية ذات الإستعمال الصناعي</value>
+  </data>
+  <data name="Master_a58" xml:space="preserve">
+    <value>ترخيص الشراء المحلي</value>
+  </data>
+  <data name="Master_a59" xml:space="preserve">
+    <value>طلب ترخيص الشراء المحلي</value>
+  </data>
+  <data name="Master_a6" xml:space="preserve">
+    <value>تتبع عمليات الاستيراد</value>
+  </data>
+  <data name="Master_a60" xml:space="preserve">
+    <value>بحث</value>
+  </data>
+  <data name="Master_a61" xml:space="preserve">
+    <value>تصريحاتي</value>
+  </data>
+  <data name="Master_a62" xml:space="preserve">
+    <value>طلباتي</value>
+  </data>
+  <data name="Master_a63" xml:space="preserve">
+    <value>الملف الشخصي</value>
+  </data>
+  <data name="Master_a64" xml:space="preserve">
+    <value>تسجيل الخروج</value>
+  </data>
+  <data name="Master_a65" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Master_a66" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Master_a67" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Master_a68" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Master_a69" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Master_a7" xml:space="preserve">
+    <value>تتبع عمليات التصنيع</value>
+  </data>
+  <data name="Master_a8" xml:space="preserve">
+    <value>تتبع عمليات البيع</value>
+  </data>
+  <data name="Master_a9" xml:space="preserve">
+    <value>(مخزون النفايات البلاستيكية (بالطن</value>
+  </data>
+  <data name="Master_sa1" xml:space="preserve">
+    <value>سجل</value>
+  </data>
+  <data name="Master_sa2" xml:space="preserve">
+    <value>مصنعي  و مستوردي الأكياس البلاستيكية</value>
+  </data>
+  <data name="PageTitle" xml:space="preserve">
+    <value>المواد 4-1 و4-2 من القانون 57.18</value>
+  </data>
+  <data name="QOB0" xml:space="preserve">
+    <value>نوع  الأكياس البلاستيكية ذات الإستعمال الصناعي</value>
+  </data>
+  <data name="QOB1" xml:space="preserve">
+    <value>يناير</value>
+  </data>
+  <data name="QOB10" xml:space="preserve">
+    <value>اكتوبر</value>
+  </data>
+  <data name="QOB11" xml:space="preserve">
+    <value>نونبر</value>
+  </data>
+  <data name="QOB12" xml:space="preserve">
+    <value>دجنبر</value>
+  </data>
+  <data name="QOB13" xml:space="preserve">
+    <value>إجراءات</value>
+  </data>
+  <data name="QOB2" xml:space="preserve">
+    <value>فبراير</value>
+  </data>
+  <data name="QOB3" xml:space="preserve">
+    <value>مارس</value>
+  </data>
+  <data name="QOB4" xml:space="preserve">
+    <value>أبريل</value>
+  </data>
+  <data name="QOB5" xml:space="preserve">
+    <value>ماي</value>
+  </data>
+  <data name="QOB6" xml:space="preserve">
+    <value>يونيو</value>
+  </data>
+  <data name="QOB7" xml:space="preserve">
+    <value>يوليوز</value>
+  </data>
+  <data name="QOB8" xml:space="preserve">
+    <value>غشت</value>
+  </data>
+  <data name="QOB9" xml:space="preserve">
+    <value>شتنبر</value>
+  </data>
+  <data name="QOB_C1" xml:space="preserve">
+    <value>--التصريح المعني--</value>
+  </data>
+  <data name="QOB_PageTitle" xml:space="preserve">
+    <value>كمية الأكياس البلاستيكية ذات الإستعمال الصناعي المصنعة أو المستوردة  (بالطن)</value>
+  </data>
+  <data name="QOB_span_Notifications" xml:space="preserve">
+    <value>كمية الأكياس البلاستيكية ذات الإستعمال الصناعي المصنعة أو المستوردة  (بالطن)</value>
+  </data>
+  <data name="S1" xml:space="preserve">
+    <value>إلى</value>
+  </data>
+  <data name="S10" xml:space="preserve">
+    <value>موقع المخزن</value>
+  </data>
+  <data name="S11" xml:space="preserve">
+    <value>أضف مخزنا</value>
+  </data>
+  <data name="S12" xml:space="preserve">
+    <value>هذا الاسم موجود !</value>
+  </data>
+  <data name="S13" xml:space="preserve">
+    <value>أدخل رقمًا عشريًا صالحًا (مثال : 14.123)</value>
+  </data>
+  <data name="S15" xml:space="preserve">
+    <value>(مثال : 14.123)</value>
+  </data>
+  <data name="S17" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
+  <data name="S19" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="S2" xml:space="preserve">
+    <value>المستوردين، الموزعين للمادة الأولية البلاستيكية</value>
+  </data>
+  <data name="S20" xml:space="preserve">
+    <value>تأكيد الحذف</value>
+  </data>
+  <data name="S21" xml:space="preserve">
+    <value>موقع المصنع</value>
+  </data>
+  <data name="S22" xml:space="preserve">
+    <value>أضف مصنعا</value>
+  </data>
+  <data name="S23" xml:space="preserve">
+    <value>هذا الاسم موجود !</value>
+  </data>
+  <data name="S24" xml:space="preserve">
+    <value>أدخل رقمًا عشريًا صالحًا (مثال: 14.123)</value>
+  </data>
+  <data name="S25" xml:space="preserve">
+    <value>(مثال : 14.123)</value>
+  </data>
+  <data name="S26" xml:space="preserve">
+    <value>أدخل رقمًا عشريًا صالحًا (مثال: 14.123)</value>
+  </data>
+  <data name="S27" xml:space="preserve">
+    <value>نوع الأكياس البلاستيكية</value>
+  </data>
+  <data name="S28" xml:space="preserve">
+    <value>رقم الهاتف غير صحيح!</value>
+  </data>
+  <data name="S29" xml:space="preserve">
+    <value>هذا الاسم موجود !</value>
+  </data>
+  <data name="S3" xml:space="preserve">
+    <value>أرقام فقط ( 15 رقم )</value>
+  </data>
+  <data name="S30" xml:space="preserve">
+    <value>تصدير الأكياس البلاستيكية</value>
+  </data>
+  <data name="S31" xml:space="preserve">
+    <value>تأكيد الحذف</value>
+  </data>
+  <data name="S32" xml:space="preserve">
+    <value>نوع الأكياس البلاستيكية</value>
+  </data>
+  <data name="S33" xml:space="preserve">
+    <value>هذا الاسم موجود !</value>
+  </data>
+  <data name="S6" xml:space="preserve">
+    <value>أدخل رقمًا عشريًا (exp: 14.123)</value>
+  </data>
+  <data name="S7" xml:space="preserve">
+    <value>رقم الهاتف غير صحيح!</value>
+  </data>
+  <data name="S9" xml:space="preserve">
+    <value>بريد إلكتروني خاطئ</value>
+  </data>
+  <data name="span1" xml:space="preserve">
+    <value>التصريحات المسجلة في انتظار الارسال</value>
+  </data>
+  <data name="span2" xml:space="preserve">
+    <value>تصريحات أنشطة تمت إعادتها من أجل التصحيح</value>
+  </data>
+  <data name="span3" xml:space="preserve">
+    <value>تصريحات مستعملي الأكياس البلاستيكية ذات الإستعمال الصناعي</value>
+  </data>
+  <data name="SpanMessage" xml:space="preserve">
+    <value>تأكد من تحميل جميع المستندات على النظام قبل المضي في المصادقة على التصريح الخاص بك</value>
+  </data>
+  <data name="span_Notifications" xml:space="preserve">
+    <value>إشعارات</value>
+  </data>
+  <data name="StepName" xml:space="preserve">
+    <value>المرحلة</value>
+  </data>
+  <data name="s_ajouter" xml:space="preserve">
+    <value>إذا كنت بحاجة إلى نوع غير موجود ، يمكنك إضافته عبر</value>
+  </data>
+  <data name="S_AM" xml:space="preserve">
+    <value>استعمال الآلية</value>
+  </data>
+  <data name="S_AMP" xml:space="preserve">
+    <value>توريد المادة الأولية</value>
+  </data>
+  <data name="s_BR" xml:space="preserve">
+    <value>الزر الأحمر</value>
+  </data>
+  <data name="S_Cancel" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="S_CLU" xml:space="preserve">
+    <value>أرقام وحروف فقط!</value>
+  </data>
+  <data name="S_Company" xml:space="preserve">
+    <value>شركة</value>
+  </data>
+  <data name="S_CustomValidator_Uniqueness" xml:space="preserve">
+    <value>رقم التعريف الموحد للمقاولة أو الممثل القانوني لشركة أو البطاقة الوطنية للتعريف الالكترونية مكرر</value>
+  </data>
+  <data name="s_CV_CompanyPhysicalPerson" xml:space="preserve">
+    <value>يجب وضع علامة واحدة على الأقل من بين مربعي الاختيار : شركة، شخص مادي</value>
+  </data>
+  <data name="S_cv_doc" xml:space="preserve">
+    <value>يجب أن يكون الحجم أقل من 10 ميغا بايت.</value>
+  </data>
+  <data name="S_CV_DocumentsIncmplets" xml:space="preserve">
+    <value>المستندات المطلوبة غير مكتملة</value>
+  </data>
+  <data name="s_CV_ImporterExporter_FV" xml:space="preserve">
+    <value>يجب وضع علامة واحدة على الأقل من بين مربعي الاختيار : مستورد، مصدر</value>
+  </data>
+  <data name="S_Decimal" xml:space="preserve">
+    <value>أدخل رقمًا عشريًا صالحًا (مثال: 14.123)</value>
+  </data>
+  <data name="S_DP" xml:space="preserve">
+    <value>وصف المنتوج المصنع</value>
+  </data>
+  <data name="s_EH" xml:space="preserve">
+    <value>يمكنك تنزيل الالتزام بالشرف</value>
+  </data>
+  <data name="S_EnregistrerActivityDeclaration" xml:space="preserve">
+    <value>حفظ مسودة</value>
+  </data>
+  <data name="S_Exporter" xml:space="preserve">
+    <value>مصدر</value>
+  </data>
+  <data name="s_ici" xml:space="preserve">
+    <value>هنا</value>
+  </data>
+  <data name="s_Importer" xml:space="preserve">
+    <value>مستورد</value>
+  </data>
+  <data name="S_ImpoSac" xml:space="preserve">
+    <value>استيراد الأكياس البلاستيكية</value>
+  </data>
+  <data name="S_NA" xml:space="preserve">
+    <value>الاسم بالعربية</value>
+  </data>
+  <data name="S_NF" xml:space="preserve">
+    <value>الاسم بالفرنسية</value>
+  </data>
+  <data name="S_note" xml:space="preserve">
+    <value>ملاحظة:</value>
+  </data>
+  <data name="S_PF" xml:space="preserve">
+    <value>المنتوجات المصنعة</value>
+  </data>
+  <data name="S_PM" xml:space="preserve">
+    <value>حظيرة الآليات</value>
+  </data>
+  <data name="S_PP" xml:space="preserve">
+    <value>شخص مادي</value>
+  </data>
+  <data name="S_RE_doc" xml:space="preserve">
+    <value>يسمح فقط بملفات pdf / images / word</value>
+  </data>
+  <data name="S_SA" xml:space="preserve">
+    <value>مصدر توريد المادة الأولية المعاد تدويرها</value>
+  </data>
+  <data name="S_SAMP" xml:space="preserve">
+    <value>مصدر توريد المادة الأولية الخام</value>
+  </data>
+  <data name="S_SaveActivityDeclaration" xml:space="preserve">
+    <value>أرسل من أجل المعالجة</value>
+  </data>
+  <data name="s_signe" xml:space="preserve">
+    <value>، يجب عليك التوقيع عليه ، ثم مسحه ضوئيًا ثم إضافته إلى قائمة المستندات المطلوبة</value>
+  </data>
+  <data name="S_TMU" xml:space="preserve">
+    <value>نوعية المواد الأولية المستعملة</value>
+  </data>
+  <data name="T1" xml:space="preserve">
+    <value>... كلمة مفتاحية : نحن السيد ، الحامل للبطاقة الوطنية للتعريف الالكترونية رقم , السجل التجاري , التعريف الموحد للشركة</value>
+  </data>
+  <data name="T2" xml:space="preserve">
+    <value>بعد</value>
+  </data>
+  <data name="T3" xml:space="preserve">
+    <value>تمت إضافته بعد</value>
+  </data>
+  <data name="T4" xml:space="preserve">
+    <value>قبل</value>
+  </data>
+  <data name="T5" xml:space="preserve">
+    <value>تمت إضافته قبل</value>
+  </data>
+  <data name="Title_FactoryFr" xml:space="preserve">
+    <value>أضف/عدل مصنع</value>
+  </data>
+  <data name="Title_FS" xml:space="preserve">
+    <value>المخزون النهائي  للأكياس البلاستيكية ذات الإستعمال الصناعي  (بالطن)</value>
+  </data>
+  <data name="Title_QOB" xml:space="preserve">
+    <value>كمية الأكياس البلاستيكية ذات الإستعمال الصناعي المصنعة أو المستوردة  (بالطن)</value>
+  </data>
+  <data name="Title_StoreFr" xml:space="preserve">
+    <value>أضف/عدل مخزن</value>
+  </data>
+  <data name="Title_TST" xml:space="preserve">
+    <value>مجموع عمليات بيع  الأكياس البلاستيكية ذات الإستعمال الصناعي  (بالطن)</value>
+  </data>
+  <data name="TST_PageTitle" xml:space="preserve">
+    <value>مجموع عمليات بيع  الأكياس البلاستيكية ذات الإستعمال الصناعي</value>
+  </data>
+  <data name="TST_span_Notifications" xml:space="preserve">
+    <value>مجموع عمليات بيع  الأكياس البلاستيكية ذات الإستعمال الصناعي</value>
+  </data>
+  <data name="TypeOperation" xml:space="preserve">
+    <value>نوع العملية</value>
+  </data>
+  <data name="UnifiedIdentificationNumberOfCompany" xml:space="preserve">
+    <value>رقم التعريف الموحد</value>
+  </data>
+  <data name="YErr1" xml:space="preserve">
+    <value>يجب أن يكون التاريخ أقل من أو يساوي تاريخ اليوم</value>
+  </data>
+  <data name="YErr2" xml:space="preserve">
+    <value>يجب أن يكون التاريخ أقل من أو يساوي تاريخ اليوم</value>
+  </data>
+  <data name="YErr3" xml:space="preserve">
+    <value>يجب أن يكون تاريخ الإحداث أقل من تاريخ بداية النشاط المزاول</value>
+  </data>
+</root>

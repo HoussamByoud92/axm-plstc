@@ -1,0 +1,933 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterPage2.master.cs" Inherits="DeclarantPortal.MasterPage2" %>
+
+<!DOCTYPE html>
+<!-- 
+Template Name: Metronic - Responsive Admin Dashboard Template build with Twitter Bootstrap 3.3.1
+Version: 3.6.1
+Author: KeenThemes
+Website: http://www.keenthemes.com/
+Contact: support@keenthemes.com
+Follow: www.twitter.com/keenthemes
+Like: www.facebook.com/keenthemes
+Purchase: http://themeforest.net/item/metronic-responsive-admin-dashboard-template/4021469?ref=keenthemes
+License: You must have a valid license purchased only from themeforest(the above link) in order to legally use the theme for your project.
+-->
+<!--[if IE 8]> <html lang="en" class="ie8 no-js"> <![endif]-->
+<!--[if IE 9]> <html lang="en" class="ie9 no-js"> <![endif]-->
+<!--[if !IE]><!-->
+<html lang="en">
+<!--<![endif]-->
+<head runat="server">
+    <meta charset="utf-8" />
+    <title>MIC SI Plastique</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8">
+    <meta content="" name="description" />
+    <meta content="" name="author" />
+    <!-- BEGIN GLOBAL MANDATORY STYLES -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700&subset=all" rel="stylesheet" type="text/css" />
+
+
+    <link href="<%= ResolveUrl("~/assets/global/plugins/font-awesome/css/font-awesome.min.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/simple-line-icons/simple-line-icons.min.css") %>" rel="stylesheet" type="text/css" />
+    <%--  <% if (System.Globalization.CultureInfo.CurrentCulture.Name  == "French (France)")--%>
+    <% if (System.Globalization.CultureInfo.CurrentCulture.DisplayName.Contains("France"))
+        { %>
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap/css/bootstrap.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/css/components.css") %>" rel="stylesheet" type="text/css" />
+    <% }
+        else
+        { %>
+
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap/css/bootstrap-rtl.css") %>" rel="stylesheet" type="text/css" />
+    <%-- <link href="<%= ResolveUrl("~/assets/global/css/plugins-rtl.css") %>" rel="stylesheet" type="text/css" />--%>
+    <link href="<%= ResolveUrl("~/assets/global/css/components-rtl.css") %>" rel="stylesheet" type="text/css" />
+    <% } %>
+
+    <link href="<%= ResolveUrl("~/assets/global/css/plugins.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/uniform/css/uniform.default.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap-switch/css/bootstrap-switch.min.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/clockface/css/clockface.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap-datepicker/css/datepicker3.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap-timepicker/css/bootstrap-timepicker.min.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap-colorpicker/css/colorpicker.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap-daterangepicker/daterangepicker-bs3.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap-datetimepicker/css/bootstrap-datetimepicker.min.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/select2/select2.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/datatables/plugins/bootstrap/dataTables.bootstrap.css") %>" rel="stylesheet" type="text/css" />
+
+
+    <link href="<%= ResolveUrl("~/assets/admin/layout/css/layout.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/admin/layout/css/themes/darkblue.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/admin/layout/css/custom.css") %>" rel="stylesheet" type="text/css" />
+    <%--<link href="<%= ResolveUrl("~/favicon.ico") %>" rel="shortcut icon" />--%>
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<!-- DOC: Apply "page-header-fixed-mobile" and "page-footer-fixed-mobile" class to body element to force fixed header or footer in mobile devices -->
+<!-- DOC: Apply "page-sidebar-closed" class to the body and "page-sidebar-menu-closed" class to the sidebar menu element to hide the sidebar by default -->
+<!-- DOC: Apply "page-sidebar-hide" class to the body to make the sidebar completely hidden on toggle -->
+<!-- DOC: Apply "page-sidebar-closed-hide-logo" class to the body element to make the logo hidden on sidebar toggle -->
+<!-- DOC: Apply "page-sidebar-hide" class to body element to completely hide the sidebar on sidebar toggle -->
+<!-- DOC: Apply "page-sidebar-fixed" class to have fixed sidebar -->
+<!-- DOC: Apply "page-footer-fixed" class to the body element to have fixed footer -->
+<!-- DOC: Apply "page-sidebar-reversed" class to put the sidebar on the right side -->
+<!-- DOC: Apply "page-full-width" class to the body element to have full width page without the sidebar menu -->
+<body class="page-header-fixed page-quick-sidebar-over-content page-full-width" id="body" runat="server">
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+        <!-- BEGIN HEADER -->
+        <div class="page-header navbar navbar-fixed-top">
+            <!-- BEGIN HEADER INNER -->
+            <div class="page-header-inner">
+                <!-- BEGIN LOGO -->
+                 <div class="page-logo" style="margin-right: 60px">
+                    <a href="<%= ResolveUrl("~/Accueil.aspx")%>" style="margin-top: 0px;">
+                        <img src="<%= ResolveUrl("~/images/mci.png")%>" alt="logo" class="logo-default" style="margin-top: 0px; max-height: 100%; width: 266px" />
+                    </a>
+                </div>
+               <%-- <div class="page-logo">
+                      <a href="<%= ResolveUrl("~/Accueil.aspx")%>" style="margin-top: 0px">                      
+                        <img src="<%= ResolveUrl("~/images/LogoApp2.PNG")%>" alt="logo" class="logo-default" style="margin-top: 3px" />
+                    </a>
+                </div>--%>
+                <!-- END LOGO -->
+                <!-- BEGIN HORIZANTAL MENU -->
+                <!-- DOC: Apply "hor-menu-light" class after the "hor-menu" class below to have a horizontal menu with white background -->
+                <!-- DOC: This is desktop version of the horizontal menu. The mobile version is defined(duplicated) sidebar menu below. So the horizontal menu has 2 seperate versions -->
+                <div class="hor-menu hor-menu-light hidden-sm hidden-xs">
+                    <ul class="nav navbar-nav" runat="server" id="DivMenu">
+                        <li class="classic-menu-dropdown" id="AccueilLink">
+                            <a href="~/Accueil.aspx" id="AccueilLinkA" runat="server">Accueil | الصفحة الرئيسية <%--<span class="selected"></span>--%>
+                            </a>
+                        </li>
+                        <li class="classic-menu-dropdown" runat="server" visible="false">
+                            <a data-toggle="dropdown" class="dropdown-toggle"><span id="Master_sa1" runat="server"></span><i class="fa fa-angle-down"></i></a>
+                            <ul class="dropdown-menu pull-left" style="min-width: 570px;">
+                                <li class=" dropdown-submenu">
+                                    <a><i class="fa fa-bookmark-o"></i><span id="Master_sa2" runat="server"></span></a>
+
+                                    <ul class="dropdown-menu" style="min-width: 500px;">
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/QuantityOfBagsImportedAndManufactured.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a3" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/TotalSalesTransactions.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a4" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/FinalStock.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a5" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/IBagsImportTracking.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a6" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/IBagsManufacturingTracking.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a7" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/IBagsSaleTracking.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a8" runat="server"></span></a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class=" dropdown-submenu">
+                                    <a><i class="fa fa-bookmark-o"></i><span id="Master_a47" runat="server"></span></a>
+                                    <ul class="dropdown-menu" style="min-width: 590px;">
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PlasticWasteRecyclers/PlasticWastesStock.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a9" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PlasticWasteRecyclers/PlasticWastesImported.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a10" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PlasticWasteRecyclers/LocalPurchasesForPlasticWastes.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a11" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PlasticWasteRecyclers/PlasticWastesConsumed.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a12" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PlasticWasteRecyclers/FinishedProductsManufactured.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a13" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PlasticWasteRecyclers/TotalSalesForFinishedProducts.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a14" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PlasticWasteRecyclers/FinishedProductsStock.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a15" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PlasticWasteRecyclers/ElectricityConsumption.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a16" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PlasticWasteRecyclers/MonitoringImportsForPlasticWastes.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a17" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PlasticWasteRecyclers/MonitoringLocalPurchasesForPlasticWastes.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a18" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PlasticWasteRecyclers/MonitoringSalesForFinishedProducts.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a19" runat="server"></span></a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class=" dropdown-submenu">
+                                    <a><i class="fa fa-bookmark-o"></i><span id="Master_a48" runat="server"></span></a>
+                                    <ul class="dropdown-menu" style="min-width: 590px;">
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PolyethyleneTransformers/RawMaterialsStock.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a20" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PolyethyleneTransformers/RawMaterialsImported.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a21" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PolyethyleneTransformers/LocalPurchasesForRawMaterials.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a22" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PolyethyleneTransformers/RawMaterialsConsumed.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a23" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PolyethyleneTransformers/FinishedProductsManufactured.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a24" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PolyethyleneTransformers/TotalSalesForFinishedProducts.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a25" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PolyethyleneTransformers/FinishedProductsStock.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a26" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PolyethyleneTransformers/ElectricityConsumption.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a27" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PolyethyleneTransformers/MonitoringImportsForRawMaterials.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a28" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PolyethyleneTransformers/MonitoringLocalPurchasesForRawMaterials.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a29" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PolyethyleneTransformers/MonitoringFinishedProductSales.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a30" runat="server"></span></a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class=" dropdown-submenu">
+                                    <a><i class="fa fa-bookmark-o"></i><span id="Master_a49" runat="server"></span></a>
+                                    <ul class="dropdown-menu" style="min-width: 590px;">
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PolyethyleneDistributors/FirstDayStockForMonth.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a31" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PolyethyleneDistributors/LastDayStockForMonth.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a32" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PolyethyleneDistributors/MonitoringImportsForRawMaterials.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a33" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/PolyethyleneDistributors/MonitoringSalesForRawMaterials.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a34" runat="server"></span></a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class=" dropdown-submenu">
+                                    <a><i class="fa fa-bookmark-o"></i><span id="Master_a50" runat="server"></span></a>
+                                    <ul class="dropdown-menu" style="min-width: 590px;">
+                                        <li>
+                                            <a i href="<%= ResolveUrl("~/Registers/ImportersExportersPlasticBags/FirstDayStockForMonth.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a35" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/ImportersExportersPlasticBags/LastDayStockForMonth.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a36" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/registers/importersexportersplasticbags/monitoringimportsforplasticbags.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a37" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/registers/importersexportersplasticbags/monitoringexportsforplasticbags.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a38" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/registers/importersexportersplasticbags/monitoringsalesforplasticbags.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a39" runat="server"></span></a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class=" dropdown-submenu">
+                                    <a><i class="fa fa-bookmark-o"></i><span id="Master_a51" runat="server"></span></a>
+                                    <ul class="dropdown-menu" style="min-width: 500px;">
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/ConStockOfIndustrialBags.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a40" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/ConImportedIndustrialBags.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a41" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/ConLocalPurchasesOfIndustrialBags.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a42" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/ConConsumptionForPackaging.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a43" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/ConConsumptionPerPackagedFinishedProduct.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a44" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/ConIBagsImportTracking.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a45" runat="server"></span></a>
+                                        </li>
+                                        <li>
+                                            <a href="<%= ResolveUrl("~/Registers/ConIBagsPurchaseTracking.aspx")%>">
+                                                <i class="fa fa-angle-right"></i><span id="Master_a46" runat="server"></span></a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="mega-menu-dropdown" id="ActivityDeclarationLink">
+                            <a id="ActivityDeclarationLinkA" data-toggle="dropdown" href="javascript:;" class="dropdown-toggle"><span id="Master_a52" runat="server"></span><i class="fa fa-angle-down"></i>
+                            </a>
+                            <ul class="dropdown-menu" style="min-width: 700px;">
+                                <li>
+                                    <!-- Content container to add padding -->
+                                    <div class="mega-menu-content">
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <ul class="mega-menu-submenu">
+                                                    <li>
+                                                        <a href="<%= ResolveUrl("~/ActivityDeclaration/PlasticRMTransformers.aspx")%>"><i class="fa fa-bookmark-o"></i><span id="Master_a53" runat="server"></span></a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="<%= ResolveUrl("~/ActivityDeclaration/PlasticRecyclers.aspx")%>"><i class="fa fa-bookmark-o"></i><span id="Master_a54" runat="server"></span></a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="<%= ResolveUrl("~/ActivityDeclaration/ImportersDistributorsOfPlasticRM.aspx")%>"><i class="fa fa-bookmark-o"></i><span id="Master_a55" runat="server"></span></a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="<%= ResolveUrl("~/ActivityDeclaration/ImportersExportersOfPlasticBags.aspx")%>"><i class="fa fa-bookmark-o"></i><span id="Master_a56" runat="server"></span></a>
+                                                    </li>
+                                                    <li runat="server" id="usersvisible" visible="false">
+                                                        <a href="<%= ResolveUrl("~/ActivityDeclaration/IndustrialPlasticBagsUsers.aspx")%>"><i class="fa fa-bookmark-o"></i><span id="Master_a57" runat="server"></span></a>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                        <%--<li class="mega-menu-dropdown mega-menu-full" id="RegisterLink">
+                            <a id="RegisterLinkA" data-toggle="dropdown" href="javascript:;" class="dropdown-toggle">Registre | سجل <i class="fa fa-angle-down"></i><%--<span class="selected"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <!-- Content container to add padding -->
+                                    <div class="mega-menu-content ">
+                                        <div class="row">
+                                            <div class="col-md-10">
+                                                <div class="row">
+                                                    <div class="col-md-6">
+                                                        <ul class="mega-menu-submenu">
+                                                            <li>
+                                                                <h3>Fabricants et importateurs des sacs | مصنعي  و مستوردي الأكياس البلاستيكية</h3>
+                                                            </li>
+                                                            <li>
+                                                                <a href="../Registers/QuantityOfBagsImportedAndManufactured.aspx">
+                                                                    <i class="fa fa-angle-right"></i>Quantité importés et fabriqués  | الكمية المستوردة والمصنعة </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="../Registers/TotalSalesTransactions.aspx">
+                                                                   <i class="fa fa-angle-right"></i>Total des opérations de vente | مجموع عمليات البيع </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="../Registers/FinalStock.aspx">
+                                                                    <i class="fa fa-angle-right"></i>Stock finale | المخزون النهائي </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="../Registers/IBagsImportTracking.aspx">
+                                                                    <i class="fa fa-angle-right"></i>Suivi des importations | تتبع عمليات الاستيراد</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="../Registers/IBagsManufacturingTracking.aspx">
+                                                                    <i class="fa fa-angle-right"></i>Suivi de la fabrication | تتبع عمليات التصنيع</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="../Registers/IBagsSaleTracking.aspx">
+                                                                    <i class="fa fa-angle-right"></i>Suivi des ventes | تتبع عمليات البيع</a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <ul class="mega-menu-submenu">
+                                                            <li>
+                                                                <h3>Utilisateurs des sacs industriels | مستعملي الأكياس البلاستيكية</h3>
+                                                            </li>
+                                                            <li>
+                                                                <a href="../Registers/ConStockOfIndustrialBags.aspx">
+                                                                    <i class="fa fa-angle-right"></i>Stock | المخزون</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="../Registers/ConImportedIndustrialBags.aspx">
+                                                                    <i class="fa fa-angle-right"></i>Sacs industriels importés | الأكياس الصناعية المستوردة</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="../Registers/ConLocalPurchasesOfIndustrialBags.aspx">
+                                                                    <i class="fa fa-angle-right"></i>Achats locaux | المشتريات المحلية</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="../Registers/ConConsumptionForPackaging.aspx">
+                                                                    <i class="fa fa-angle-right"></i>Consommation pour le conditionnement | استهلاك للتغليف</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="../Registers/ConConsumptionPerPackagedFinishedProduct.aspx">
+                                                                    <i class="fa fa-angle-right"></i>Consommation par produit fini conditionné | استهلاك لكل منتوج نهائي</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="../Registers/ConIBagsImportTracking.aspx">
+                                                                    <i class="fa fa-angle-right"></i>Suivi des importations | تتبع عمليات الاستيراد</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="../Registers/ConIBagsPurchaseTracking.aspx">
+                                                                    <i class="fa fa-angle-right"></i>Suivi des achats locaux | تتبع عمليات الاقتناء المحلي</a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-2">
+                                                <div id="accordion" class="panel-group">
+                                                    <%--<div class="panel panel-success">
+                                                        <div class="panel-heading">
+                                                            <h4 class="panel-title">
+                                                                <a data-toggle="collapse" data-parent="#accordion" href="#collapseOne" class="collapsed">Mega Menu Info #1 </a>
+                                                            </h4>
+                                                        </div>
+                                                        <div id="collapseOne" class="panel-collapse in">
+                                                            <div class="panel-body">
+                                                                Metronic Mega Menu Works for fixed and responsive layout and has the facility to include (almost) any Bootstrap elements.
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="panel panel-danger">
+                                                        <div class="panel-heading">
+                                                            <h4 class="panel-title">
+                                                                <a data-toggle="collapse" data-parent="#accordion" href="#collapseTwo" class="collapsed">Fabricants et importateurs des sacs </a>
+                                                            </h4>
+                                                        </div>
+                                                        <div id="collapseTwo" class="panel-collapse in">
+                                                            <div class="panel-body">
+                                                                Les opérateurs concernés par ce registre sont : les « importateurs et exportateurs des sacs en plastique », qui ont importé des sacs en plastique industriel et les « transformateurs de la matière première plastique » qui fabriquent des sacs en plastique industriel.
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="panel panel-info">
+                                                        <div class="panel-heading">
+                                                            <h4 class="panel-title">
+                                                                <a data-toggle="collapse" data-parent="#accordion" href="#collapseThree">Utilisateurs des sacs industriels </a>
+                                                            </h4>
+                                                        </div>
+                                                        <div id="collapseThree" class="panel-collapse collapse">
+                                                            <div class="panel-body">
+                                                                Ce registre concerne les utilisateurs des sacs industriels.
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>--%>
+                        <li class="mega-menu-dropdown" id="localPurchaseAuthorizationLink" runat="server" visible="false">
+                            <a id="localPurchaseAuthorizationLinkA" data-toggle="dropdown" href="javascript:;" class="dropdown-toggle"><span id="Master_a58" runat="server"></span><i class="fa fa-angle-down"></i>
+                            </a>
+                            <ul class="dropdown-menu" style="min-width: 300px;">
+                                <li>
+                                    <div class="mega-menu-content">
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <ul class="mega-menu-submenu">
+                                                    <li>
+                                                        <a href="<%= ResolveUrl("~/LocalPurchaseAuthorization/LocalPurchaseAuthorization.aspx")%>"><i class="fa fa-bookmark-o"></i><span id="Master_a59" runat="server"></span></a>
+                                                    </li>
+                                                    <%-- <li>
+                                                        <a href="<%= ResolveUrl("~/LocalPurchaseAuthorization/LocalPurchaseAuthorization.aspx")%>"><i class="fa fa-bookmark-o"></i>Suspension de la demande | تعليق التطبيق</a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="<%= ResolveUrl("~/LocalPurchaseAuthorization/LocalPurchaseAuthorization.aspx")%>"><i class="fa fa-bookmark-o"></i>Renouvellement de la demande | تجديد الطلب</a>
+                                                    </li>--%>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                </li>
+                            </ul>
+                        </li>
+
+                         <li class="classic-menu-dropdown" id="SearchLink">
+                            <a href="~/Search.aspx" runat="server"><span id="Master_a61" runat="server"></span>
+                            </a>
+                        </li>
+                          <%--
+
+                        <li class="mega-menu-dropdown" id="SearchLink">
+                            <a id="SearchLinkA" data-toggle="dropdown" href="javascript:;" class="dropdown-toggle"><span id="Master_a60" runat="server"></span><i class="fa fa-angle-down"></i>
+                            </a>
+                            <ul class="dropdown-menu" style="min-width: 300px;">
+                                <li>
+                                    <div class="mega-menu-content">
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <ul class="mega-menu-submenu">
+                                                    <li>
+                                                        <a href="<%= ResolveUrl("~/Search.aspx")%>"><i class="fa fa-bookmark-o"></i><span id="Master_a61" runat="server"></span></a>
+                                                    </li>
+
+                                                    <li runat="server" id="dft" visible="false">
+                                                        <a href="<%= ResolveUrl("~/SearchDemands.aspx")%>"><i class="fa fa-bookmark-o"></i><span id="Master_a62" runat="server"></span></a>
+                                                    </li>
+
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fa fa-user"></i>Section 2 </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fa fa-puzzle-piece"></i>Section 3 </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fa fa-gift"></i>Section 4 </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fa fa-table"></i>Section 5 </a>
+                                </li>
+                                <li class="dropdown-submenu">
+                                    <a href="javascript:;">
+                                        <i class="fa fa-envelope-o"></i>More options </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="#">Second level link </a>
+                                        </li>
+                                        <li class="dropdown-submenu">
+                                            <a href="javascript:;">More options </a>
+                                            <ul class="dropdown-menu">
+                                                <li>
+                                                    <a href="index.html">Third level link </a>
+                                                </li>
+                                                <li>
+                                                    <a href="index.html">Third level link </a>
+                                                </li>
+                                                <li>
+                                                    <a href="index.html">Third level link </a>
+                                                </li>
+                                                <li>
+                                                    <a href="index.html">Third level link </a>
+                                                </li>
+                                                <li>
+                                                    <a href="index.html">Third level link </a>
+                                                </li>
+                                            </ul>
+                                        </li>
+                                        <li>
+                                            <a href="index.html">Second level link </a>
+                                        </li>
+                                        <li>
+                                            <a href="index.html">Second level link </a>
+                                        </li>
+                                        <li>
+                                            <a href="index.html">Second level link </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        --%>
+
+
+                    </ul>
+
+                </div>
+
+
+
+
+                <!-- END HORIZANTAL MENU -->
+
+                <!-- BEGIN RESPONSIVE MENU TOGGLER -->
+                <a href="javascript:;" class="menu-toggler responsive-toggler" data-toggle="collapse" data-target=".navbar-collapse"></a>
+                <!-- END RESPONSIVE MENU TOGGLER -->
+                <!-- BEGIN TOP NAVIGATION MENU -->
+                <div class="top-menu">
+                    <ul class="nav navbar-nav pull-right">
+                        <!-- BEGIN USER LOGIN DROPDOWN -->
+                        <!-- DOC: Apply "dropdown-dark" class after below "dropdown-extended" to change the dropdown styte -->
+                        <li class="dropdown dropdown-user">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" data-hover="dropdown" data-close-others="true">
+                                <%--<img alt="" class="img-circle" src="../assets/admin/layout/img/avatar3_small.jpg" />--%>
+                                <img alt="" class="img-circle" src="<%= ResolveUrl("~/images/ProfilPicture.jpg")%>" />
+                                <span class="username username-hide-on-mobile" runat="server" id="span_UserName">Nick </span>
+                                <i class="fa fa-angle-down"></i>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-default">
+                                <li>
+                                    <a href="../../MyProfile.aspx">
+                                        <i class="icon-user"></i><span id="Master_a63" runat="server"></span></a>
+                                </li>
+                                <li class="divider"></li>
+                                <li>
+                                    <a href="../../Login.aspx">
+                                        <i class="icon-key"></i><span id="Master_a64" runat="server"></span></a>
+                                </li>
+                            </ul>
+                        </li>
+                        <!-- END USER LOGIN DROPDOWN -->
+                    </ul>
+                </div>
+                <!-- END TOP NAVIGATION MENU -->
+            </div>
+            <!-- END HEADER INNER -->
+        </div>
+        <!-- END HEADER -->
+        <div class="clearfix">
+        </div>
+        <!-- BEGIN CONTAINER -->
+        <div class="page-container">
+            <!-- BEGIN SIDEBAR -->
+            <div class="page-sidebar-wrapper">
+                <!-- BEGIN HORIZONTAL RESPONSIVE MENU -->
+                <!-- DOC: Set data-auto-scroll="false" to disable the sidebar from auto scrolling/focusing -->
+                <!-- DOC: Change data-auto-speed="200" to adjust the sub menu slide up/down speed -->
+                <div class="page-sidebar navbar-collapse collapse">
+                    <ul class="page-sidebar-menu" data-slide-speed="200" data-auto-scroll="true">
+                        <!-- DOC: To remove the search box from the sidebar you just need to completely remove the below "sidebar-search-wrapper" LI element -->
+                        <!-- DOC: This is mobile version of the horizontal menu. The desktop version is defined(duplicated) in the header above -->
+                        <li class="active">
+                            <a href="index.html">Dashboard <span class="selected"></span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- END HORIZONTAL RESPONSIVE MENU -->
+            </div>
+            <!-- END SIDEBAR -->
+            <!-- BEGIN CONTENT -->
+            <div class="page-content-wrapper">
+                <div class="page-content">
+                    <!-- BEGIN SAMPLE PORTLET CONFIGURATION MODAL FORM-->
+                    <div class="modal fade" id="portlet-config" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true"></button>
+                                    <h4 class="modal-title">Modal title</h4>
+                                </div>
+                                <div class="modal-body">
+                                    Widget settings form goes here
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn blue">Save changes</button>
+                                    <button type="button" class="btn default" data-dismiss="modal">Close</button>
+                                </div>
+                            </div>
+                            <!-- /.modal-content -->
+                        </div>
+                        <!-- /.modal-dialog -->
+                    </div>
+                    <!-- /.modal -->
+                    <!-- END SAMPLE PORTLET CONFIGURATION MODAL FORM-->
+
+                    <!-- BEGIN PAGE HEADER-->
+                    <div class="row" runat="server">
+                        <div class="col-md-12">
+                            <div class="col-md-10" id="pageTitle">
+                                <asp:ContentPlaceHolder ID="ContentPlace_PageTitle" runat="server">
+                                </asp:ContentPlaceHolder>
+                            </div>
+                            <div id="div_language1" class="clearfix pull-right">
+                                <asp:DropDownList ID="DropDownList_Language" CssClass="form-control" runat="server" AutoPostBack="true" OnSelectedIndexChanged="language_SelectedIndexChanged">
+                                    <asp:ListItem Value="ar-MA" Text="العربية" Selected="True"></asp:ListItem>
+                                    <asp:ListItem Value="fr-FR" Text="Français" />
+                                </asp:DropDownList>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="page-bar">
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder_Breadcrumb" runat="server">
+                        </asp:ContentPlaceHolder>
+                        <div class="page-toolbar">
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder_Toolbar" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </div>
+                    </div>
+                    <!-- END PAGE HEADER-->
+                    <!-- BEGIN PAGE CONTENT-->
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder_PAGECONTENT" runat="server">
+                        <%-- <div class="row margin-bottom-20">
+                        <div class="col-md-12">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6">
+                        </div>
+                        <div class="col-md-6">
+                        </div>
+                    </div>--%>
+                    </asp:ContentPlaceHolder>
+                    <!-- END PAGE CONTENT-->
+                </div>
+            </div>
+            <!-- END CONTENT -->
+
+        </div>
+        <!-- END CONTAINER -->
+        <!-- BEGIN FOOTER -->
+        <div class="page-footer">
+            <div class="page-footer-inner">
+                2024 &copy; MIC SI PLASTIQUE.
+            </div>
+            <div class="scroll-to-top">
+                <i class="icon-arrow-up"></i>
+            </div>
+        </div>
+        <!-- END FOOTER -->
+        <!-- BEGIN JAVASCRIPTS(Load javascripts at bottom, this will reduce page load time) -->
+        <!-- BEGIN CORE PLUGINS -->
+        <!--[if lt IE 9]>
+<script src="../assets/global/plugins/respond.min.js"></script>
+<script src="../assets/global/plugins/excanvas.min.js"></script> 
+<![endif]-->
+        <div class="modal fade" id="basicModal" tabindex="-1" role="dialog" aria-labelledby="basicModal" aria-hidden="true" data-backdrop="static">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal" aria-hidden="true">X</button>
+                        <h4 class="modal-title" id="ModalTitle">Information</h4>
+                    </div>
+                    <div class="modal-body" style="height: 100%; text-align: center">
+                        <img id="ModaleImage" alt="Sorry" src="" />
+                        <h3 id="ModaleMessage">!</h3>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-default buttonClosePopup" data-dismiss="modal" style="float: left" formnovalidate="formnovalidate">Fermer</button>
+                        <button type="button" class="btn btn-primary buttonRedirectPopup" formnovalidate="formnovalidate">Sauvegarder</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="<%= ResolveUrl("~/assets/global/plugins/jquery.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/jquery-migrate.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/jquery-ui/jquery-ui-1.10.3.custom.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap/js/bootstrap.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-hover-dropdown/bootstrap-hover-dropdown.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/jquery-slimscroll/jquery.slimscroll.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/jquery.blockui.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/jquery.cokie.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/uniform/jquery.uniform.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-switch/js/bootstrap-switch.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-datepicker/js/bootstrap-datepicker.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-timepicker/js/bootstrap-timepicker.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/clockface/js/clockface.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-daterangepicker/moment.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-daterangepicker/daterangepicker.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-colorpicker/js/bootstrap-colorpicker.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-datetimepicker/js/bootstrap-datetimepicker.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/select2/select2.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/datatables/media/js/jquery.dataTables.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/datatables/plugins/bootstrap/dataTables.bootstrap.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/scripts/metronic.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/admin/layout/scripts/layout.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/admin/layout/scripts/quick-sidebar.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/admin/layout/scripts/demo.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/admin/pages/scripts/table-managed.js") %>" type="text/javascript"></script>
+
+        <%--  <script src="<%= ResolveClientUrl("./") %>assets/global/scripts/metronic.js" type="text/javascript"></script>--%>
+        <script>
+            jQuery(document).ready(function () {
+                Metronic.init(); // init metronic core components
+                Layout.init(); // init current layout
+                QuickSidebar.init(); // init quick sidebar
+                Demo.init(); // init demo features
+                // ComponentsPickers.init();
+            });
+        </script>
+        <!-- END JAVASCRIPTS -->
+        <script type="text/javascript">
+            function AdaptStyle(lang) {
+                var lang = lang.split("-");
+
+                if (lang[0] == 'ar') {
+                    $("#pageTitle").css("direction", "rtl");
+                    $("#pageTitle").css("float", "right");
+                    $("#div_language").removeClass('pull-right');
+                    $("#div_language").addClass('pull-left');
+
+                }
+                else {
+                    $("#pageTitle").css("direction", "");
+                    $("#pageTitle").css("float", "");
+                    $("#div_language").removeClass('pull-left');
+                    $("#div_language").addClass('pull-right');
+                }
+
+            }
+
+            function AssignTitleAndMessage(t, m, i, b) {
+                $('#ModalTitle').html(t);
+                $('#ModaleMessage').text(m);
+                switch (i) {
+                    case 'Error': $('#ModaleImage').attr("src", "<%= ResolveUrl("~/images/error.png")%>"); break;
+                    case 'Tip': $('#ModaleImage').attr("src", "<%= ResolveUrl("~/images/tip.png")%>"); break;
+                    case 'Success': $('#ModaleImage').attr("src", "<%= ResolveUrl("~/images/Success.jpg")%>"); break;
+                    default: $('#ModaleImage').css('visibility', 'hidden');
+                }
+                if (b != null) $('button.buttonRedirectPopup').text(b);
+            }
+
+            function ShowInformationPopup(t, m, i, b, l) {
+                AssignTitleAndMessage(t, m, i, b);
+
+                $('.buttonClosePopup').css('visibility', '');
+
+                if (l != null) {
+                    $('.buttonRedirectPopup').css('visibility', '');
+                    $('.buttonRedirectPopup').click(function () {
+                        window.location = l;
+                    });
+                }
+                else $('.buttonRedirectPopup').css('visibility', 'hidden');
+
+                $('#basicModal').modal();
+            }
+
+            function ShowRedirectionPopup(t, m, i, b, l) {
+                AssignTitleAndMessage(t, m, i, b);
+
+                $('.buttonClosePopup').css('visibility', 'hidden');
+                $('button.close').css('visibility', 'hidden');
+
+                $('.buttonRedirectPopup').css('visibility', '');
+                $('.buttonRedirectPopup').click(function () {
+                    window.location = l;
+                });
+
+                $('#basicModal').modal();
+
+                $("#basicModal").unbind();
+            }
+
+            $(document).ready(function () {
+                if (location.pathname.indexOf("Accueil.aspx") > -1) {
+                    $('#AccueilLink').addClass("active");
+                    $('#AccueilLinkA').append("<span class='selected'></span>")
+                }
+                else if (location.pathname.indexOf("ImportersDistributorsOfPlasticRM.aspx") > -1 || location.pathname.indexOf("ImportersExportersOfPlasticBags.aspx") > -1 || location.pathname.indexOf("IndustrialPlasticBagsUsers.aspx") > -1 || location.pathname.indexOf("PlasticRecyclers.aspx") > -1 || location.pathname.indexOf("PlasticRMTransformers.aspx") > -1) {
+                    $('#ActivityDeclarationLink').addClass("active");
+                    $('#ActivityDeclarationLinkA').append("<span class='selected'></span>");
+                }
+                else if (location.pathname.indexOf("Search.aspx") > -1) {
+                    $('#SearchLink').addClass("active");
+                    $('#SearchLinkA').append("<span class='selected'></span>");
+                }
+                else if (location.pathname.indexOf("Registers") > -1) {
+                    $('#RegisterLink').addClass("active");
+                    $('#RegisterLinkA').append("<span class='selected'></span>");
+                }
+
+            });
+
+            function StartingRequest() {
+
+                Metronic.blockUI({
+                    boxed: true, message: 'Traitement en cours...'
+                });
+            }
+            function FinishedDownloadingPage() {
+                $('.date-picker').datepicker({
+                    rtl: Metronic.isRTL(),
+                    autoclose: true,
+                    language: 'fr'
+                });
+
+                Metronic.unblockUI();
+            }
+
+
+            //Sys.Application.add_init(function () {
+            //    Sys.WebForms
+            //        .PageRequestManager
+            //        .getInstance()
+            //        .add_beginRequest(StartingRequest)
+            //});
+            Sys.WebForms.PageRequestManager.getInstance().add_beginRequest(StartingRequest);
+            Sys.WebForms.PageRequestManager.getInstance().add_pageLoaded(FinishedDownloadingPage);
+
+
+            function replaceAccented() {
+                var e = document.getElementsByTagName('*'), l = e.length, i;
+                if (typeof getComputedStyle == "undefined")
+                    getComputedStyle = function (e) { return e.currentStyle; };
+                for (i = 0; i < l; i++) {
+                    if (getComputedStyle(e[i]).textTransform == "uppercase") {
+                        // do stuff with e[i] here.
+                        e[i].innerHTML = greekReplaceAccented(e[i].innerHTML);
+                    }
+                }
+            }
+            function greekReplaceAccented(str) {
+                var charList = { 'é': 'e', 'è': 'e' };
+                return str.replace(/./g, function (c) { return c in charList ? charList[c] : c });
+            }
+            (function () {
+                replaceAccented();
+            })();
+        </script>
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder_Footer" runat="server">
+        </asp:ContentPlaceHolder>
+    </form>
+</body>
+</html>

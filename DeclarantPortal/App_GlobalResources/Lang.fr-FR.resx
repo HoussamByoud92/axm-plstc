@@ -1,0 +1,1122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccueilLinkA" xml:space="preserve">
+    <value>Accueil</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>Actions</value>
+  </data>
+  <data name="btn_red_pink" xml:space="preserve">
+    <value>Ajouter un élément si il n'existe pas dans la liste</value>
+  </data>
+  <data name="buttonCancel" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="C0" xml:space="preserve">
+    <value>Type déclaration</value>
+  </data>
+  <data name="C1" xml:space="preserve">
+    <value>Date de déclaration</value>
+  </data>
+  <data name="C10" xml:space="preserve">
+    <value>Numéro du RC</value>
+  </data>
+  <data name="C11" xml:space="preserve">
+    <value>Actions</value>
+  </data>
+  <data name="C12" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="C13" xml:space="preserve">
+    <value>Type déclaration</value>
+  </data>
+  <data name="C14" xml:space="preserve">
+    <value>Date de demande</value>
+  </data>
+  <data name="C15" xml:space="preserve">
+    <value>M/Mme</value>
+  </data>
+  <data name="C16" xml:space="preserve">
+    <value>Numéro d'ICE</value>
+  </data>
+  <data name="C17" xml:space="preserve">
+    <value>Numéro du RC</value>
+  </data>
+  <data name="C18" xml:space="preserve">
+    <value>Statut</value>
+  </data>
+  <data name="C19" xml:space="preserve">
+    <value>Nom du dépôt</value>
+  </data>
+  <data name="C2" xml:space="preserve">
+    <value>M/Mme</value>
+  </data>
+  <data name="C20" xml:space="preserve">
+    <value>Région</value>
+  </data>
+  <data name="C21" xml:space="preserve">
+    <value>Province/Préfecture</value>
+  </data>
+  <data name="C22" xml:space="preserve">
+    <value>Commune/Ville</value>
+  </data>
+  <data name="C23" xml:space="preserve">
+    <value>Adresse</value>
+  </data>
+  <data name="C24" xml:space="preserve">
+    <value>Latitude décimale</value>
+  </data>
+  <data name="C25" xml:space="preserve">
+    <value>Longitude décimale</value>
+  </data>
+  <data name="C26" xml:space="preserve">
+    <value>Dépôt principal ?</value>
+  </data>
+  <data name="C27" xml:space="preserve">
+    <value>Nom de l'usine</value>
+  </data>
+  <data name="C28" xml:space="preserve">
+    <value>Région</value>
+  </data>
+  <data name="C29" xml:space="preserve">
+    <value>Province/Préfecture</value>
+  </data>
+  <data name="C3" xml:space="preserve">
+    <value>Numéro d'ICE</value>
+  </data>
+  <data name="C30" xml:space="preserve">
+    <value>Commune/Ville</value>
+  </data>
+  <data name="C31" xml:space="preserve">
+    <value>Adresse</value>
+  </data>
+  <data name="C32" xml:space="preserve">
+    <value>Latitude décimale</value>
+  </data>
+  <data name="C33" xml:space="preserve">
+    <value>Longitude décimale</value>
+  </data>
+  <data name="C34" xml:space="preserve">
+    <value>Usine principale ?</value>
+  </data>
+  <data name="C35" xml:space="preserve">
+    <value>Actions</value>
+  </data>
+  <data name="C4" xml:space="preserve">
+    <value>Numéro du RC</value>
+  </data>
+  <data name="C5" xml:space="preserve">
+    <value>Statut</value>
+  </data>
+  <data name="C6" xml:space="preserve">
+    <value>Date de déclaration</value>
+  </data>
+  <data name="C7" xml:space="preserve">
+    <value>M/Mme</value>
+  </data>
+  <data name="C8" xml:space="preserve">
+    <value>Nom du Titulaire de la Carte Nationale N</value>
+  </data>
+  <data name="C9" xml:space="preserve">
+    <value>Numéro d'ICE</value>
+  </data>
+  <data name="chk_infos" xml:space="preserve">
+    <value>Je certifie sur l'honneur l'exactitude des renseignements fournis</value>
+  </data>
+  <data name="CommercialRegistrationNum" xml:space="preserve">
+    <value>Numéro du RC</value>
+  </data>
+  <data name="CompanyName" xml:space="preserve">
+    <value>M/Mme</value>
+  </data>
+  <data name="DateDeclaration" xml:space="preserve">
+    <value>Date de déclaration</value>
+  </data>
+  <data name="E1" xml:space="preserve">
+    <value>Veuillez sélectionner au moins un élément.</value>
+  </data>
+  <data name="FS_PageTitle" xml:space="preserve">
+    <value>Registre des fabricants et importateurs des sacs à usage industriels</value>
+  </data>
+  <data name="FS_span_Notifications" xml:space="preserve">
+    <value>Stock finale des sacs en plastique à usage industriels (en tonnes)</value>
+  </data>
+  <data name="G1" xml:space="preserve">
+    <value>Aucune information à afficher</value>
+  </data>
+  <data name="GeneralErrorMessage" xml:space="preserve">
+    <value>Un problème est survenu, nous sommes notifés et nous travaillons pour le résoudre, merci de réessayer</value>
+  </data>
+  <data name="GeneralErrorMessageTitle" xml:space="preserve">
+    <value>Erreur sur la page</value>
+  </data>
+  <data name="GridView_Documents_0" xml:space="preserve">
+    <value>Document</value>
+  </data>
+  <data name="GridView_Documents_1" xml:space="preserve">
+    <value>Conformité</value>
+  </data>
+  <data name="GridView_Documents_2" xml:space="preserve">
+    <value>Télechargement</value>
+  </data>
+  <data name="GridView_Documents_3" xml:space="preserve">
+    <value>Commentaire</value>
+  </data>
+  <data name="GridView_ExorterActivity_0" xml:space="preserve">
+    <value>Type et désignation des sacs en plastique</value>
+  </data>
+  <data name="GridView_ExorterActivity_1" xml:space="preserve">
+    <value>Dépôt</value>
+  </data>
+  <data name="GridView_ExorterActivity_2" xml:space="preserve">
+    <value>Source d'approvisonnement</value>
+  </data>
+  <data name="GridView_ImporterActivity_0" xml:space="preserve">
+    <value>Type et désignation des sacs industriels importés</value>
+  </data>
+  <data name="GridView_ImporterActivity_1" xml:space="preserve">
+    <value>Dépôt</value>
+  </data>
+  <data name="GridView_ImporterActivity_2" xml:space="preserve">
+    <value>Utilisation</value>
+  </data>
+  <data name="GridView_ImporterActivity_3" xml:space="preserve">
+    <value>Actions</value>
+  </data>
+  <data name="GridView_ManufacturedProduct_0" xml:space="preserve">
+    <value>Produit</value>
+  </data>
+  <data name="GridView_ManufacturedProduct_1" xml:space="preserve">
+    <value>Usine</value>
+  </data>
+  <data name="GridView_ManufacturedProduct_2" xml:space="preserve">
+    <value>Description du produit fabriqué</value>
+  </data>
+  <data name="GridView_ManufacturedProduct_3" xml:space="preserve">
+    <value>Type de matière utilisée</value>
+  </data>
+  <data name="GridView_MechanismHangar_0" xml:space="preserve">
+    <value>Activité de la machine</value>
+  </data>
+  <data name="GridView_MechanismHangar_1" xml:space="preserve">
+    <value>Usine</value>
+  </data>
+  <data name="GridView_MechanismHangar_2" xml:space="preserve">
+    <value>N° de série</value>
+  </data>
+  <data name="GridView_MechanismHangar_3" xml:space="preserve">
+    <value>Capacité journalière (en tonnes)</value>
+  </data>
+  <data name="H4" xml:space="preserve">
+    <value>Etes-vous sûr de vouloir supprimer ce dépôt?</value>
+  </data>
+  <data name="H5" xml:space="preserve">
+    <value>Etes-vous sûr de vouloir supprimer cette usine?</value>
+  </data>
+  <data name="href2" xml:space="preserve">
+    <value>Déclaration de l’activité</value>
+  </data>
+  <data name="href3" xml:space="preserve">
+    <value>Importateurs distributeurs de la matière première en plastique</value>
+  </data>
+  <data name="hrefAccueil" xml:space="preserve">
+    <value>Accueil</value>
+  </data>
+  <data name="hrefRegistre" xml:space="preserve">
+    <value>Registre</value>
+  </data>
+  <data name="href_tab1" xml:space="preserve">
+    <value>Informations légales</value>
+  </data>
+  <data name="href_tab2" xml:space="preserve">
+    <value>Activité</value>
+  </data>
+  <data name="href_tab3" xml:space="preserve">
+    <value>Documents</value>
+  </data>
+  <data name="h_PageTitle1" xml:space="preserve">
+    <value>Déclaration conformément à l'article 4-2 de la loi 57.18</value>
+  </data>
+  <data name="IBM_PageTitle" xml:space="preserve">
+    <value>Registre des fabricants et importateurs des sacs à usage industriels</value>
+  </data>
+  <data name="IBM_span_Notifications" xml:space="preserve">
+    <value>Suivi de la fabrication des sacs à usage indutriels</value>
+  </data>
+  <data name="IBM_Title" xml:space="preserve">
+    <value>Suivi de la fabrication des sacs à usage indutriels</value>
+  </data>
+  <data name="IBS_PageTitle" xml:space="preserve">
+    <value>Registre des fabricants et importateurs des sacs à usage industriels</value>
+  </data>
+  <data name="IBS_span_Notifications" xml:space="preserve">
+    <value>Suivi des ventes des sacs à usage industriel (T)</value>
+  </data>
+  <data name="IBS_Title" xml:space="preserve">
+    <value>Suivi des ventes des sacs à usage industriel</value>
+  </data>
+  <data name="IIT_PageTitle" xml:space="preserve">
+    <value>Registre des fabricants et importateurs des sacs à usage industriels</value>
+  </data>
+  <data name="IIT_span_Notifications" xml:space="preserve">
+    <value>Suivi des importations des sacs à usage industriel</value>
+  </data>
+  <data name="IIT_Title" xml:space="preserve">
+    <value>Suivi des importations des sacs à usage industriel</value>
+  </data>
+  <data name="L1" xml:space="preserve">
+    <value>Rechercher</value>
+  </data>
+  <data name="L10" xml:space="preserve">
+    <value>Activité exercée de la société</value>
+  </data>
+  <data name="L11" xml:space="preserve">
+    <value>Classification demande</value>
+  </data>
+  <data name="L12" xml:space="preserve">
+    <value>Motif de la demande</value>
+  </data>
+  <data name="L13" xml:space="preserve">
+    <value>M/Mme</value>
+  </data>
+  <data name="L14" xml:space="preserve">
+    <value>Et le représentant légal de la société</value>
+  </data>
+  <data name="L15" xml:space="preserve">
+    <value>Titulaire de la carte nationale Numéro</value>
+  </data>
+  <data name="L16" xml:space="preserve">
+    <value>Numéro d'ICE</value>
+  </data>
+  <data name="L17" xml:space="preserve">
+    <value>Numéro du RC</value>
+  </data>
+  <data name="L18" xml:space="preserve">
+    <value>Date de création</value>
+  </data>
+  <data name="L19" xml:space="preserve">
+    <value>Date début d'activité</value>
+  </data>
+  <data name="L2" xml:space="preserve">
+    <value>Rafraîchir</value>
+  </data>
+  <data name="L20" xml:space="preserve">
+    <value>Nombre d'emplois</value>
+  </data>
+  <data name="L21" xml:space="preserve">
+    <value>Capital en DH</value>
+  </data>
+  <data name="L22" xml:space="preserve">
+    <value>Statut juridique</value>
+  </data>
+  <data name="L23" xml:space="preserve">
+    <value>Adresse du siège social</value>
+  </data>
+  <data name="L24" xml:space="preserve">
+    <value>Téléphone de l’entreprise</value>
+  </data>
+  <data name="L25" xml:space="preserve">
+    <value>Personne responsable</value>
+  </data>
+  <data name="L26" xml:space="preserve">
+    <value>Téléphone de la personne responsable</value>
+  </data>
+  <data name="L27" xml:space="preserve">
+    <value>Adresse e-mail</value>
+  </data>
+  <data name="L28" xml:space="preserve">
+    <value>Nom du dépôt</value>
+  </data>
+  <data name="L29" xml:space="preserve">
+    <value>Région</value>
+  </data>
+  <data name="L3" xml:space="preserve">
+    <value>Modifier</value>
+  </data>
+  <data name="L30" xml:space="preserve">
+    <value>Province/Préfecture</value>
+  </data>
+  <data name="L31" xml:space="preserve">
+    <value>Commune/Ville</value>
+  </data>
+  <data name="L32" xml:space="preserve">
+    <value>Dépôt principal ?</value>
+  </data>
+  <data name="L33" xml:space="preserve">
+    <value>Adresse</value>
+  </data>
+  <data name="L34" xml:space="preserve">
+    <value>Latitude décimale</value>
+  </data>
+  <data name="L35" xml:space="preserve">
+    <value>Longitude décimale</value>
+  </data>
+  <data name="L36" xml:space="preserve">
+    <value>Nom de l'usine</value>
+  </data>
+  <data name="L37" xml:space="preserve">
+    <value>Région</value>
+  </data>
+  <data name="L38" xml:space="preserve">
+    <value>Province/Préfecture</value>
+  </data>
+  <data name="L39" xml:space="preserve">
+    <value>Commune/Ville</value>
+  </data>
+  <data name="L4" xml:space="preserve">
+    <value>Voir le détail</value>
+  </data>
+  <data name="L40" xml:space="preserve">
+    <value>Nom de contact</value>
+  </data>
+  <data name="L41" xml:space="preserve">
+    <value>Activité déclarée de l'usine</value>
+  </data>
+  <data name="L42" xml:space="preserve">
+    <value>Adresse</value>
+  </data>
+  <data name="L43" xml:space="preserve">
+    <value>Latitude décimale</value>
+  </data>
+  <data name="L44" xml:space="preserve">
+    <value>Longitude décimale</value>
+  </data>
+  <data name="L45" xml:space="preserve">
+    <value>Téléphone de contact</value>
+  </data>
+  <data name="L46" xml:space="preserve">
+    <value>Usine principale ?</value>
+  </data>
+  <data name="L47" xml:space="preserve">
+    <value>Type et désignation des sacs</value>
+  </data>
+  <data name="L48" xml:space="preserve">
+    <value>Dépôt</value>
+  </data>
+  <data name="L49" xml:space="preserve">
+    <value>Utilisation</value>
+  </data>
+  <data name="L5" xml:space="preserve">
+    <value>Matière première</value>
+  </data>
+  <data name="L50" xml:space="preserve">
+    <value>Nom en français</value>
+  </data>
+  <data name="L51" xml:space="preserve">
+    <value>Nom en arabe</value>
+  </data>
+  <data name="L52" xml:space="preserve">
+    <value>Type et désignation des sacs en plastique</value>
+  </data>
+  <data name="L53" xml:space="preserve">
+    <value>Dépôt</value>
+  </data>
+  <data name="L54" xml:space="preserve">
+    <value>Source d'approvisonnement</value>
+  </data>
+  <data name="L55" xml:space="preserve">
+    <value>Nom en français</value>
+  </data>
+  <data name="L56" xml:space="preserve">
+    <value>Nom en arabe</value>
+  </data>
+  <data name="L6" xml:space="preserve">
+    <value>Grade de la matière</value>
+  </data>
+  <data name="L7" xml:space="preserve">
+    <value>Envoyer pour validation</value>
+  </data>
+  <data name="L8" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="L9" xml:space="preserve">
+    <value>Activité déclarée</value>
+  </data>
+  <data name="label_doc" xml:space="preserve">
+    <value>Document</value>
+  </data>
+  <data name="label_type" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="LinkButton_AddBagTypes" xml:space="preserve">
+    <value>Ajouter un élément si il n'existe pas dans la liste</value>
+  </data>
+  <data name="LinkButton_AddStore" xml:space="preserve">
+    <value>Ajouter</value>
+  </data>
+  <data name="LinkButton_ConfirmDeleteFactory" xml:space="preserve">
+    <value>Oui</value>
+  </data>
+  <data name="LinkButton_ConfirmDeleteStore" xml:space="preserve">
+    <value>Oui</value>
+  </data>
+  <data name="LinkButton_Delete" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="LinkButton_DeleteDocument" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="LinkButton_DownloadDocument" xml:space="preserve">
+    <value>Télécharger</value>
+  </data>
+  <data name="LinkButton_Edit" xml:space="preserve">
+    <value>Modifier</value>
+  </data>
+  <data name="LinkButton_ExporterActivity" xml:space="preserve">
+    <value>Ajouter</value>
+  </data>
+  <data name="LinkButton_NewDocument" xml:space="preserve">
+    <value>Ajouter le document</value>
+  </data>
+  <data name="L_AM" xml:space="preserve">
+    <value>Activité de la machine</value>
+  </data>
+  <data name="L_Categorie" xml:space="preserve">
+    <value>Catégorie</value>
+  </data>
+  <data name="L_CJ" xml:space="preserve">
+    <value>Capacité journalière (en tonnes)</value>
+  </data>
+  <data name="L_D" xml:space="preserve">
+    <value>Détail produit</value>
+  </data>
+  <data name="L_DP" xml:space="preserve">
+    <value>Désignation produit</value>
+  </data>
+  <data name="L_NA" xml:space="preserve">
+    <value>Nom en arabe</value>
+  </data>
+  <data name="L_NF" xml:space="preserve">
+    <value>Nom en français</value>
+  </data>
+  <data name="L_NS" xml:space="preserve">
+    <value>N° de série</value>
+  </data>
+  <data name="L_TMU" xml:space="preserve">
+    <value>Type de matière utilisée</value>
+  </data>
+  <data name="L_U" xml:space="preserve">
+    <value>Usine</value>
+  </data>
+  <data name="Master_a10" xml:space="preserve">
+    <value>Quantité de déchets plastiques importés (tonnes)</value>
+  </data>
+  <data name="Master_a11" xml:space="preserve">
+    <value>Acquisitions locales de déchets plastiques (tonnes)</value>
+  </data>
+  <data name="Master_a12" xml:space="preserve">
+    <value>Déchets consommés (tonnes)</value>
+  </data>
+  <data name="Master_a13" xml:space="preserve">
+    <value>Produits finis (tonnes)</value>
+  </data>
+  <data name="Master_a14" xml:space="preserve">
+    <value>Ventes totales par produit fini (tonnes)</value>
+  </data>
+  <data name="Master_a15" xml:space="preserve">
+    <value>Stock final pour chaque produit (tonnes)</value>
+  </data>
+  <data name="Master_a16" xml:space="preserve">
+    <value>Consommation d'électricité (kW)</value>
+  </data>
+  <data name="Master_a17" xml:space="preserve">
+    <value>Suivi des importations des déchets plastiques</value>
+  </data>
+  <data name="Master_a18" xml:space="preserve">
+    <value>Suivi des achats locaux des déchets plastiques</value>
+  </data>
+  <data name="Master_a19" xml:space="preserve">
+    <value>Opération de vente du produit fini</value>
+  </data>
+  <data name="Master_a20" xml:space="preserve">
+    <value>Stock de matières premières (tonnes)</value>
+  </data>
+  <data name="Master_a21" xml:space="preserve">
+    <value>Quantité de matières premières importés (tonnes)</value>
+  </data>
+  <data name="Master_a22" xml:space="preserve">
+    <value>Acquisitions locales de matières premières (tonnes)</value>
+  </data>
+  <data name="Master_a23" xml:space="preserve">
+    <value>Quantité de matières premières consommés (tonnes)</value>
+  </data>
+  <data name="Master_a24" xml:space="preserve">
+    <value>Produits finis (tonnes)</value>
+  </data>
+  <data name="Master_a25" xml:space="preserve">
+    <value>Ventes totales par produit fini (tonnes)</value>
+  </data>
+  <data name="Master_a26" xml:space="preserve">
+    <value>Stock final pour chaque produit fini (tonnes)</value>
+  </data>
+  <data name="Master_a27" xml:space="preserve">
+    <value>Consommation d'électricité (kW)</value>
+  </data>
+  <data name="Master_a28" xml:space="preserve">
+    <value>Suivi des importations des matières premières</value>
+  </data>
+  <data name="Master_a29" xml:space="preserve">
+    <value>Suivi des achats locaux des matières premières</value>
+  </data>
+  <data name="Master_a3" xml:space="preserve">
+    <value>Quantité importés et fabriqués</value>
+  </data>
+  <data name="Master_a30" xml:space="preserve">
+    <value>Opérations de vente du produit fini (tonnes)</value>
+  </data>
+  <data name="Master_a31" xml:space="preserve">
+    <value>Stock de la matière le premier jour du mois</value>
+  </data>
+  <data name="Master_a32" xml:space="preserve">
+    <value>Stock de la matière le dernier jour du mois</value>
+  </data>
+  <data name="Master_a33" xml:space="preserve">
+    <value>Suivi des importations de la matière première</value>
+  </data>
+  <data name="Master_a34" xml:space="preserve">
+    <value>Suivi des Opérations de vente</value>
+  </data>
+  <data name="Master_a35" xml:space="preserve">
+    <value>Stock de la matière le premier jour du mois</value>
+  </data>
+  <data name="Master_a36" xml:space="preserve">
+    <value>Stock de la matière le dernier jour du mois</value>
+  </data>
+  <data name="Master_a37" xml:space="preserve">
+    <value>Suivi des importations des sacs en plastique</value>
+  </data>
+  <data name="Master_a38" xml:space="preserve">
+    <value>Suivi des exportations des sacs en plastique</value>
+  </data>
+  <data name="Master_a39" xml:space="preserve">
+    <value>Suivi des opérations de vente de sac en plastique</value>
+  </data>
+  <data name="Master_a4" xml:space="preserve">
+    <value>Total des opérations de vente</value>
+  </data>
+  <data name="Master_a40" xml:space="preserve">
+    <value>Stock</value>
+  </data>
+  <data name="Master_a41" xml:space="preserve">
+    <value>Sacs industriels importés</value>
+  </data>
+  <data name="Master_a42" xml:space="preserve">
+    <value>Achats locaux</value>
+  </data>
+  <data name="Master_a43" xml:space="preserve">
+    <value>Consommation pour le conditionnement</value>
+  </data>
+  <data name="Master_a44" xml:space="preserve">
+    <value>Consommation par produit fini conditionné</value>
+  </data>
+  <data name="Master_a45" xml:space="preserve">
+    <value>Suivi des importations</value>
+  </data>
+  <data name="Master_a46" xml:space="preserve">
+    <value>Suivi des achats locaux</value>
+  </data>
+  <data name="Master_a47" xml:space="preserve">
+    <value>Recycleurs des déchets plastiques</value>
+  </data>
+  <data name="Master_a48" xml:space="preserve">
+    <value>Transformateurs du polyéthylène</value>
+  </data>
+  <data name="Master_a49" xml:space="preserve">
+    <value>Distributeurs du polyéthylène</value>
+  </data>
+  <data name="Master_a5" xml:space="preserve">
+    <value>Stock finale</value>
+  </data>
+  <data name="Master_a50" xml:space="preserve">
+    <value>Importateurs et exportateurs des sacs en plastique</value>
+  </data>
+  <data name="Master_a51" xml:space="preserve">
+    <value>Utilisateurs des sacs industriels</value>
+  </data>
+  <data name="Master_a52" xml:space="preserve">
+    <value>Déclaration de l’activité</value>
+  </data>
+  <data name="Master_a53" xml:space="preserve">
+    <value>Transformateurs de la matière première plastique</value>
+  </data>
+  <data name="Master_a54" xml:space="preserve">
+    <value>Recycleurs du plastique</value>
+  </data>
+  <data name="Master_a55" xml:space="preserve">
+    <value>Importateurs distributeurs de la matière première en plastique</value>
+  </data>
+  <data name="Master_a56" xml:space="preserve">
+    <value>Importateurs et exportateurs des sacs en plastique</value>
+  </data>
+  <data name="Master_a57" xml:space="preserve">
+    <value>Utilisateurs des sacs en plastique industriels</value>
+  </data>
+  <data name="Master_a58" xml:space="preserve">
+    <value>Autorisation d'achat local</value>
+  </data>
+  <data name="Master_a59" xml:space="preserve">
+    <value>Demande d'autorisation d'achat local</value>
+  </data>
+  <data name="Master_a6" xml:space="preserve">
+    <value>Suivi des importations</value>
+  </data>
+  <data name="Master_a60" xml:space="preserve">
+    <value>Recherche</value>
+  </data>
+  <data name="Master_a61" xml:space="preserve">
+    <value>Mes déclarations</value>
+  </data>
+  <data name="Master_a62" xml:space="preserve">
+    <value>Mes demandes d'autorisations</value>
+  </data>
+  <data name="Master_a63" xml:space="preserve">
+    <value>Mon Profil</value>
+  </data>
+  <data name="Master_a64" xml:space="preserve">
+    <value>Se déconnecter</value>
+  </data>
+  <data name="Master_a66" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Master_a67" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Master_a68" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Master_a69" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Master_a7" xml:space="preserve">
+    <value>Suivi de la fabrication</value>
+  </data>
+  <data name="Master_a8" xml:space="preserve">
+    <value>Suivi des ventes</value>
+  </data>
+  <data name="Master_a9" xml:space="preserve">
+    <value>Stock de déchets plastiques (tonnes)</value>
+  </data>
+  <data name="Master_sa1" xml:space="preserve">
+    <value>Registre</value>
+  </data>
+  <data name="Master_sa2" xml:space="preserve">
+    <value>Fabricants et importateurs des sacs</value>
+  </data>
+  <data name="PageTitle" xml:space="preserve">
+    <value>Articles 4-1 et 4-2 de la loi 57.18 - Déclarations</value>
+  </data>
+  <data name="QOB0" xml:space="preserve">
+    <value>Type des sacs industriels</value>
+  </data>
+  <data name="QOB1" xml:space="preserve">
+    <value>Janvier</value>
+  </data>
+  <data name="QOB10" xml:space="preserve">
+    <value>Octobre</value>
+  </data>
+  <data name="QOB11" xml:space="preserve">
+    <value>Novembre</value>
+  </data>
+  <data name="QOB12" xml:space="preserve">
+    <value>Décembre</value>
+  </data>
+  <data name="QOB13" xml:space="preserve">
+    <value>Actions</value>
+  </data>
+  <data name="QOB2" xml:space="preserve">
+    <value>Février</value>
+  </data>
+  <data name="QOB3" xml:space="preserve">
+    <value>Mars</value>
+  </data>
+  <data name="QOB4" xml:space="preserve">
+    <value>Avril</value>
+  </data>
+  <data name="QOB5" xml:space="preserve">
+    <value>Mai</value>
+  </data>
+  <data name="QOB6" xml:space="preserve">
+    <value>Juin</value>
+  </data>
+  <data name="QOB7" xml:space="preserve">
+    <value>Juillet</value>
+  </data>
+  <data name="QOB8" xml:space="preserve">
+    <value>Août</value>
+  </data>
+  <data name="QOB9" xml:space="preserve">
+    <value>Septembre</value>
+  </data>
+  <data name="QOB_C1" xml:space="preserve">
+    <value>--Déclaration concerné--</value>
+  </data>
+  <data name="QOB_PageTitle" xml:space="preserve">
+    <value>Registre des fabricants et importateurs des sacs à usage industriels</value>
+  </data>
+  <data name="QOB_span_Notifications" xml:space="preserve">
+    <value>Registre des fabricants et importateurs des sacs à usage industriels</value>
+  </data>
+  <data name="S1" xml:space="preserve">
+    <value>à</value>
+  </data>
+  <data name="S10" xml:space="preserve">
+    <value>Position GPS du dépôt</value>
+  </data>
+  <data name="S11" xml:space="preserve">
+    <value>Ajouter un dépôt</value>
+  </data>
+  <data name="S12" xml:space="preserve">
+    <value>Ce nom existe déjà !</value>
+  </data>
+  <data name="S13" xml:space="preserve">
+    <value>Entrez un décimal valide (exp: 14.123)</value>
+  </data>
+  <data name="S15" xml:space="preserve">
+    <value>exp: 14.123</value>
+  </data>
+  <data name="S17" xml:space="preserve">
+    <value>Sauvegarder</value>
+  </data>
+  <data name="S19" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="S2" xml:space="preserve">
+    <value>Importateurs distributeurs de la matière première en plastique</value>
+  </data>
+  <data name="S20" xml:space="preserve">
+    <value>Confirmer la suppression</value>
+  </data>
+  <data name="S21" xml:space="preserve">
+    <value>Position GPS de l'usine</value>
+  </data>
+  <data name="S22" xml:space="preserve">
+    <value>Ajouter une usine</value>
+  </data>
+  <data name="S23" xml:space="preserve">
+    <value>Ce nom existe déjà !</value>
+  </data>
+  <data name="S24" xml:space="preserve">
+    <value>Entrez un décimal valide (exp: 14.123)</value>
+  </data>
+  <data name="S25" xml:space="preserve">
+    <value>exp: 14.123</value>
+  </data>
+  <data name="S26" xml:space="preserve">
+    <value>Entrez un décimal valide !!!!!</value>
+  </data>
+  <data name="S27" xml:space="preserve">
+    <value>Type et désignation des sacs en plastique</value>
+  </data>
+  <data name="S28" xml:space="preserve">
+    <value>Numéro téléphone non valide !</value>
+  </data>
+  <data name="S29" xml:space="preserve">
+    <value>Ce nom existe déjà !</value>
+  </data>
+  <data name="S3" xml:space="preserve">
+    <value>Chiffres uniquement  (15 Chiffres)</value>
+  </data>
+  <data name="S30" xml:space="preserve">
+    <value>Exportation des sacs en plastique exportés</value>
+  </data>
+  <data name="S31" xml:space="preserve">
+    <value>Confirmer la suppression</value>
+  </data>
+  <data name="S32" xml:space="preserve">
+    <value>Type et désignation des sacs en plastique</value>
+  </data>
+  <data name="S33" xml:space="preserve">
+    <value>Ce nom existe déjà !</value>
+  </data>
+  <data name="S6" xml:space="preserve">
+    <value>Entrez un décimal valide (exp: 14.123)</value>
+  </data>
+  <data name="S7" xml:space="preserve">
+    <value>Numéro téléphone non valide !</value>
+  </data>
+  <data name="S9" xml:space="preserve">
+    <value>Email invalide</value>
+  </data>
+  <data name="span1" xml:space="preserve">
+    <value>Déclarations enregistrées en attente de transmission</value>
+  </data>
+  <data name="span2" xml:space="preserve">
+    <value>Déclarations d'activités renvoyées pour complément d’information</value>
+  </data>
+  <data name="span3" xml:space="preserve">
+    <value>Déclarations des utilisateurs des sacs en plastique industriels</value>
+  </data>
+  <data name="SpanMessage" xml:space="preserve">
+    <value>Assurez-vous d'avoir téléchargé l'ensemble des documents sur le système avant de procéder à la validation de votre déclaration.</value>
+  </data>
+  <data name="span_Notifications" xml:space="preserve">
+    <value>Notifications</value>
+  </data>
+  <data name="StepName" xml:space="preserve">
+    <value>Etape</value>
+  </data>
+  <data name="s_ajouter" xml:space="preserve">
+    <value>Si vous avez besoin d'un type qui n'existe pas, vous pouvez l'ajouter via</value>
+  </data>
+  <data name="S_AM" xml:space="preserve">
+    <value>Activité de la machine</value>
+  </data>
+  <data name="S_AMP" xml:space="preserve">
+    <value>Approvisionnement en matière première</value>
+  </data>
+  <data name="s_BR" xml:space="preserve">
+    <value>le bouton rouge</value>
+  </data>
+  <data name="S_Cancel" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="S_CLU" xml:space="preserve">
+    <value>Chiffres et lettres uniquement !</value>
+  </data>
+  <data name="S_Company" xml:space="preserve">
+    <value>Entreprise</value>
+  </data>
+  <data name="S_CustomValidator_Uniqueness" xml:space="preserve">
+    <value>Le numéro d'identification unifié de l'entreprise, du représentant légal de l'entreprise, ou le duplicata de la carte nationale d'identification électronique</value>
+  </data>
+  <data name="s_CV_CompanyPhysicalPerson" xml:space="preserve">
+    <value>Au moins l'un des deux cases à cocher : Entreprise, Personne physique doit être cochée</value>
+  </data>
+  <data name="S_cv_doc" xml:space="preserve">
+    <value>La taille doit être inférieure à 10Mo.</value>
+  </data>
+  <data name="S_CV_DocumentsIncmplets" xml:space="preserve">
+    <value>Les documents requis sont incomplets</value>
+  </data>
+  <data name="s_CV_ImporterExporter_FV" xml:space="preserve">
+    <value>Au moins l'un des deux cases à cocher : Importateur, Exportateur doit être cochée</value>
+  </data>
+  <data name="S_Decimal" xml:space="preserve">
+    <value>Entrez un décimal valide (exp: 14,123)</value>
+  </data>
+  <data name="S_DP" xml:space="preserve">
+    <value>Désignation produit</value>
+  </data>
+  <data name="s_EH" xml:space="preserve">
+    <value>Vous pouvez télécharger l’engagement sur l’honneur</value>
+  </data>
+  <data name="S_EnregistrerActivityDeclaration" xml:space="preserve">
+    <value>Sauvegarder un brouillon</value>
+  </data>
+  <data name="S_Exporter" xml:space="preserve">
+    <value>Exportateur</value>
+  </data>
+  <data name="s_ici" xml:space="preserve">
+    <value>ici</value>
+  </data>
+  <data name="s_Importer" xml:space="preserve">
+    <value>Importateur</value>
+  </data>
+  <data name="S_ImpoSac" xml:space="preserve">
+    <value>Importation des sacs en plastique</value>
+  </data>
+  <data name="S_NA" xml:space="preserve">
+    <value>Nom en arabe</value>
+  </data>
+  <data name="S_NF" xml:space="preserve">
+    <value>Nom en français</value>
+  </data>
+  <data name="S_note" xml:space="preserve">
+    <value>NOTE:</value>
+  </data>
+  <data name="S_PF" xml:space="preserve">
+    <value>Produits fabriqués</value>
+  </data>
+  <data name="S_PM" xml:space="preserve">
+    <value>Parc machines</value>
+  </data>
+  <data name="S_PP" xml:space="preserve">
+    <value>Personne physique</value>
+  </data>
+  <data name="S_RE_doc" xml:space="preserve">
+    <value>Seuls les fichiers pdf/images/word sont autorisés</value>
+  </data>
+  <data name="S_SA" xml:space="preserve">
+    <value>Source d'approvisonnement de la matière première recyclée</value>
+  </data>
+  <data name="S_SAMP" xml:space="preserve">
+    <value>Source d’approvisionnement en matière première vierge</value>
+  </data>
+  <data name="S_SaveActivityDeclaration" xml:space="preserve">
+    <value>Envoyer pour validation</value>
+  </data>
+  <data name="s_signe" xml:space="preserve">
+    <value>, vous devez le signer, le scanner puis l'intégrer à la liste des documents demandés</value>
+  </data>
+  <data name="S_TMU" xml:space="preserve">
+    <value>Type de matière utilisée</value>
+  </data>
+  <data name="T1" xml:space="preserve">
+    <value>Mot clé : M/Mme, Titulaire de la Carte Nationale N, RC, ICE ...</value>
+  </data>
+  <data name="T2" xml:space="preserve">
+    <value>Aprés</value>
+  </data>
+  <data name="T3" xml:space="preserve">
+    <value>Créée après</value>
+  </data>
+  <data name="T4" xml:space="preserve">
+    <value>Avant</value>
+  </data>
+  <data name="T5" xml:space="preserve">
+    <value>Créée avant</value>
+  </data>
+  <data name="Title_FactoryFr" xml:space="preserve">
+    <value>Ajouter/Modifier usine</value>
+  </data>
+  <data name="Title_FS" xml:space="preserve">
+    <value>Stock finale des sacs en plastique à usage industriels (en tonnes)</value>
+  </data>
+  <data name="Title_QOB" xml:space="preserve">
+    <value>Quantité des sacs à usage industriels importés et fabriqués ( En Tonnes )</value>
+  </data>
+  <data name="Title_StoreFr" xml:space="preserve">
+    <value>Ajouter/Modifier dépôt</value>
+  </data>
+  <data name="Title_TST" xml:space="preserve">
+    <value>Total des opérations de vente des sacs à usage industriels (en tonnes)</value>
+  </data>
+  <data name="TST_PageTitle" xml:space="preserve">
+    <value>Registre des fabricants et importateurs des sacs à usage industriels</value>
+  </data>
+  <data name="TST_span_Notifications" xml:space="preserve">
+    <value>Total des opérations de vente des sacs à usage industriels (en tonnes)</value>
+  </data>
+  <data name="TypeOperation" xml:space="preserve">
+    <value>Type Opération</value>
+  </data>
+  <data name="UnifiedIdentificationNumberOfCompany" xml:space="preserve">
+    <value>Numéro d'ICE</value>
+  </data>
+  <data name="YErr1" xml:space="preserve">
+    <value>La date doit être inférieure ou égale à la date du jour</value>
+  </data>
+  <data name="YErr2" xml:space="preserve">
+    <value>La date doit être inférieure ou égale à la date du jour</value>
+  </data>
+  <data name="YErr3" xml:space="preserve">
+    <value>La date de la création doit être inférieure à la date début d'activité</value>
+  </data>
+</root>

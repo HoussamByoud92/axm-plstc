@@ -1,0 +1,783 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BoundFieldResource1.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource1.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource1.HeaderText" xml:space="preserve">
+    <value>Type et désignation des sacs en plastique</value>
+  </data>
+  <data name="BoundFieldResource2.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource2.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource2.HeaderText" xml:space="preserve">
+    <value>Dépôt</value>
+  </data>
+  <data name="BoundFieldResource3.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource3.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource3.HeaderText" xml:space="preserve">
+    <value>Utilisation</value>
+  </data>
+  <data name="BoundFieldResource4.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource4.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource4.HeaderText" xml:space="preserve">
+    <value>Type et désignation des sacs en plastique</value>
+  </data>
+  <data name="BoundFieldResource5.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource5.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource5.HeaderText" xml:space="preserve">
+    <value>Dépôt</value>
+  </data>
+  <data name="BoundFieldResource6.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource6.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource6.HeaderText" xml:space="preserve">
+    <value>Utilisation</value>
+  </data>
+  <data name="CheckBox_IsExporterResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CheckBox_IsExporterResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CheckBox_IsImporterResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CheckBox_IsImporterResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="chk_consignesResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="chk_consignesResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="chk_infosResource1.Text" xml:space="preserve">
+    <value>Je certifie sur l'honneur l'exactitude des renseignements fournis</value>
+  </data>
+  <data name="chk_infosResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CustomValidator_ImporterExporterResource1.ErrorMessage" xml:space="preserve">
+    <value>Au moins l'un des deux cases à cocher : Importateur, Exportateur doit être cochée</value>
+  </data>
+  <data name="CustomValidator_ImporterExporterResource1.Text" xml:space="preserve">
+    <value>Au moins l'un des deux cases à cocher : Importateur, Exportateur doit être cochée</value>
+  </data>
+  <data name="CustomValidator_ImporterExporterResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CustomValidator_ValidateFirstTabResource1.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CustomValidator_ValidateFirstTabResource1.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="CustomValidator_ValidateFirstTabResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CustomValidator_ValidateSecondTabResource1.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CustomValidator_ValidateSecondTabResource1.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="CustomValidator_ValidateSecondTabResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CustomValidator_ValidateThirdTabResource1.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CustomValidator_ValidateThirdTabResource1.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="CustomValidator_ValidateThirdTabResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CustomValidatorBagTypesExporterResource1.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CustomValidatorBagTypesExporterResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CustomValidatorBagTypesExporterResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CustomValidatorBagTypesImporter_UniquenessResource1.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CustomValidatorBagTypesImporter_UniquenessResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CustomValidatorBagTypesImporter_UniquenessResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DropDownList_BagTypes_ExporterResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DropDownList_BagTypes_ImporterResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DropDownList_ExporterActivityStoreResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DropDownList_ImporterActivityStoreResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DropDownList_SourceSupplyOfPBagsResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DropDownList_Usage_ImporterResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ExorterActivityResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ExorterActivityResource1.EmptyDataText" xml:space="preserve">
+    <value>Aucune information ajouté</value>
+  </data>
+  <data name="GridView_ExorterActivityResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ImporterActivityResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ImporterActivityResource1.EmptyDataText" xml:space="preserve">
+    <value>Aucune information ajouté</value>
+  </data>
+  <data name="GridView_ImporterActivityResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LinkButton_AddExporterBagTypeResource1.Text" xml:space="preserve">
+    <value>Sauvegarder</value>
+  </data>
+  <data name="LinkButton_AddExporterBagTypeResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LinkButton_AddImporterBagTypeResource1.Text" xml:space="preserve">
+    <value>Sauvegarder</value>
+  </data>
+  <data name="LinkButton_AddImporterBagTypeResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LinkButton_CancelResource1.Text" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="LinkButton_CancelResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LinkButton_DeleteDocumentResource1.Text" xml:space="preserve">
+    <value>
+                                                                      &lt;i class="fa fa-trash"&gt;&lt;/i&gt;
+                                                                                        </value>
+  </data>
+  <data name="LinkButton_DeleteDocumentResource1.ToolTip" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="LinkButton_ExporterActivityResource1.Text" xml:space="preserve">
+    <value>
+                                                                             &lt;i class="fa fa-plus"&gt;&lt;/i&gt;
+                                                                            </value>
+  </data>
+  <data name="LinkButton_ExporterActivityResource1.ToolTip" xml:space="preserve">
+    <value>Ajouter</value>
+  </data>
+  <data name="LinkButton_ImporterActivityResource1.Text" xml:space="preserve">
+    <value>
+                                                                                &lt;i class="fa fa-plus"&gt;&lt;/i&gt;
+                                                                            </value>
+  </data>
+  <data name="LinkButton_ImporterActivityResource1.ToolTip" xml:space="preserve">
+    <value>Ajouter</value>
+  </data>
+  <data name="LinkButton_SaveActivityDeclarationResource1.Text" xml:space="preserve">
+    <value>
+                              &lt;i class="fa fa-check"&gt;&lt;/i&gt;Sauvegarder
+                                </value>
+  </data>
+  <data name="LinkButton_SaveActivityDeclarationResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LinkButton_ValidateResource1.Text" xml:space="preserve">
+    <value>Valider et envoyer</value>
+  </data>
+  <data name="LinkButton_ValidateResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LinkButtonResource1.Text" xml:space="preserve">
+    <value>
+                                                                                        &lt;i class="fa fa-plus"&gt;&lt;/i&gt;
+                                                                                    </value>
+  </data>
+  <data name="LinkButtonResource1.ToolTip" xml:space="preserve">
+    <value>Ajouter un élément si il n'existe pas dans la liste</value>
+  </data>
+  <data name="LinkButtonResource2.Text" xml:space="preserve">
+    <value>
+                                                                                            &lt;i class="fa fa-trash"&gt;&lt;/i&gt;
+                                                                                        </value>
+  </data>
+  <data name="LinkButtonResource2.ToolTip" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="LinkButtonResource3.Text" xml:space="preserve">
+    <value>
+                                                                                        &lt;i class="fa fa-plus"&gt;&lt;/i&gt;
+                                                                                    </value>
+  </data>
+  <data name="LinkButtonResource3.ToolTip" xml:space="preserve">
+    <value>Ajouter un élément si il n'existe pas dans la liste</value>
+  </data>
+  <data name="ListItemResource1.Text" xml:space="preserve">
+    <value>--Sélectionner--</value>
+  </data>
+  <data name="ListItemResource1.Value" xml:space="preserve">
+    <value>-1</value>
+  </data>
+  <data name="ListItemResource2.Text" xml:space="preserve">
+    <value>--Sélectionner--</value>
+  </data>
+  <data name="ListItemResource2.Value" xml:space="preserve">
+    <value>-1</value>
+  </data>
+  <data name="ListItemResource3.Text" xml:space="preserve">
+    <value>--Sélectionner--</value>
+  </data>
+  <data name="ListItemResource3.Value" xml:space="preserve">
+    <value>-1</value>
+  </data>
+  <data name="ListItemResource4.Text" xml:space="preserve">
+    <value>--Sélectionner--</value>
+  </data>
+  <data name="ListItemResource4.Value" xml:space="preserve">
+    <value>-1</value>
+  </data>
+  <data name="ListItemResource5.Text" xml:space="preserve">
+    <value>--Sélectionner--</value>
+  </data>
+  <data name="ListItemResource5.Value" xml:space="preserve">
+    <value>-1</value>
+  </data>
+  <data name="ListItemResource6.Text" xml:space="preserve">
+    <value>--Sélectionner--</value>
+  </data>
+  <data name="ListItemResource6.Value" xml:space="preserve">
+    <value>-1</value>
+  </data>
+  <data name="Literal10Resource1.Text" xml:space="preserve">
+    <value>Cause de renvoi</value>
+  </data>
+  <data name="Literal11Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal12Resource1.Text" xml:space="preserve">
+    <value>Commentaire</value>
+  </data>
+  <data name="Literal13Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal14Resource1.Text" xml:space="preserve">
+    <value>Ce commentaire est facultatif</value>
+  </data>
+  <data name="Literal15Resource1.Text" xml:space="preserve">
+    <value>Au moins l'un des deux cases à cocher : Importateur, Exportateur doit être cochée</value>
+  </data>
+  <data name="Literal16Resource1.Text" xml:space="preserve">
+    <value>Catégorie</value>
+  </data>
+  <data name="Literal17Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal18Resource1.Text" xml:space="preserve">
+    <value>Importateur</value>
+  </data>
+  <data name="Literal19Resource1.Text" xml:space="preserve">
+    <value>Exportateur</value>
+  </data>
+  <data name="Literal1Resource1.Text" xml:space="preserve">
+    <value>Accueil</value>
+  </data>
+  <data name="Literal20Resource1.Text" xml:space="preserve">
+    <value>Activité déclarée</value>
+  </data>
+  <data name="Literal21Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal22Resource1.Text" xml:space="preserve">
+    <value>Activité exercée de la société</value>
+  </data>
+  <data name="Literal23Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal24Resource1.Text" xml:space="preserve">
+    <value>Importation des sacs en plastique</value>
+  </data>
+  <data name="Literal25Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal26Resource1.Text" xml:space="preserve">
+    <value>Type et désignation des sacs en plastique</value>
+  </data>
+  <data name="Literal27Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal28Resource1.Text" xml:space="preserve">
+    <value>Dépôt</value>
+  </data>
+  <data name="Literal29Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal2Resource1.Text" xml:space="preserve">
+    <value>Déclaration de l’activité</value>
+  </data>
+  <data name="Literal30Resource1.Text" xml:space="preserve">
+    <value>Utilisation</value>
+  </data>
+  <data name="Literal31Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal32Resource1.Text" xml:space="preserve">
+    <value>NOTE:</value>
+  </data>
+  <data name="Literal33Resource1.Text" xml:space="preserve">
+    <value>Si vous avez besoin d'un type qui n'existe pas, vous pouvez l'ajouter via le bouton rouge</value>
+  </data>
+  <data name="Literal34Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal35Resource1.Text" xml:space="preserve">
+    <value>Type et désignation des sacs en plastique</value>
+  </data>
+  <data name="Literal36Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal37Resource1.Text" xml:space="preserve">
+    <value>Nom en français</value>
+  </data>
+  <data name="Literal38Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal39Resource1.Text" xml:space="preserve">
+    <value>Ce nom existe déjà !</value>
+  </data>
+  <data name="Literal3Resource1.Text" xml:space="preserve">
+    <value>Correction</value>
+  </data>
+  <data name="Literal40Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal41Resource1.Text" xml:space="preserve">
+    <value>Nom en arabe</value>
+  </data>
+  <data name="Literal42Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal43Resource1.Text" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="Literal44Resource1.Text" xml:space="preserve">
+    <value>Exportation des sacs en plastique</value>
+  </data>
+  <data name="Literal45Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal46Resource1.Text" xml:space="preserve">
+    <value>Type et désignation des sacs en plastique</value>
+  </data>
+  <data name="Literal47Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal48Resource1.Text" xml:space="preserve">
+    <value>Dépôt</value>
+  </data>
+  <data name="Literal49Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal4Resource1.Text" xml:space="preserve">
+    <value>Importateurs distributeurs de la matière première en plastique</value>
+  </data>
+  <data name="Literal50Resource1.Text" xml:space="preserve">
+    <value>Source d'approvisonnement</value>
+  </data>
+  <data name="Literal51Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal52Resource1.Text" xml:space="preserve">
+    <value>NOTE:</value>
+  </data>
+  <data name="Literal53Resource1.Text" xml:space="preserve">
+    <value>Si vous avez besoin d'un type qui n'existe pas, vous pouvez l'ajouter via le bouton rouge</value>
+  </data>
+  <data name="Literal54Resource1.Text" xml:space="preserve">
+    <value> إذا كنت بحاجة إلى نوع غير موجود ، يمكنك إضافته عبر الزر الأحمر</value>
+  </data>
+  <data name="Literal55Resource1.Text" xml:space="preserve">
+    <value>Type et désignation des sacs en plastique</value>
+  </data>
+  <data name="Literal56Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal57Resource1.Text" xml:space="preserve">
+    <value>Nom en français</value>
+  </data>
+  <data name="Literal58Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal59Resource1.Text" xml:space="preserve">
+    <value>Ce nom existe déjà !</value>
+  </data>
+  <data name="Literal5Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal60Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal61Resource1.Text" xml:space="preserve">
+    <value>Nom en arabe</value>
+  </data>
+  <data name="Literal62Resource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal63Resource1.Text" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="Literal6Resource1.Text" xml:space="preserve">
+    <value>Traitement</value>
+  </data>
+  <data name="Literal7Resource1.Text" xml:space="preserve">
+    <value>Informations légales</value>
+  </data>
+  <data name="Literal8Resource1.Text" xml:space="preserve">
+    <value>Activité</value>
+  </data>
+  <data name="Literal9Resource1.Text" xml:space="preserve">
+    <value>Documents</value>
+  </data>
+  <data name="LiteralResource1.Text" xml:space="preserve">
+    <value>Déclaration conformément à l'article 4-2 de la loi 57.18</value>
+  </data>
+  <data name="PageResource1.Title" xml:space="preserve">
+    <value>MICEVN SI Plastique</value>
+  </data>
+  <data name="RequiredFieldValidatorResource1.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource1.Text" xml:space="preserve">
+    <value>
+                                                                                     &lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;
+                                                                                </value>
+  </data>
+  <data name="RequiredFieldValidatorResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource10.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource10.Text" xml:space="preserve">
+    <value>
+                                                                                      &lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;
+                                                                                </value>
+  </data>
+  <data name="RequiredFieldValidatorResource10.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource2.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource2.Text" xml:space="preserve">
+    <value>
+                                                                                    &lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;
+                                                                                </value>
+  </data>
+  <data name="RequiredFieldValidatorResource2.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource3.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource3.Text" xml:space="preserve">
+    <value>
+                                                                                     &lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;
+                                                                                </value>
+  </data>
+  <data name="RequiredFieldValidatorResource3.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource4.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource4.Text" xml:space="preserve">
+    <value>
+                                                                                     &lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;
+                                                                                </value>
+  </data>
+  <data name="RequiredFieldValidatorResource4.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource5.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource5.Text" xml:space="preserve">
+    <value>
+                                                                                      &lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;
+                                                                                </value>
+  </data>
+  <data name="RequiredFieldValidatorResource5.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource6.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource6.Text" xml:space="preserve">
+    <value>
+                                                                                 &lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;
+                                                                                </value>
+  </data>
+  <data name="RequiredFieldValidatorResource6.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource7.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource7.Text" xml:space="preserve">
+    <value>
+                                                                                    &lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;
+                                                                                </value>
+  </data>
+  <data name="RequiredFieldValidatorResource7.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource8.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource8.Text" xml:space="preserve">
+    <value>
+                                                                                 &lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;
+                                                                                </value>
+  </data>
+  <data name="RequiredFieldValidatorResource8.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource9.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource9.Text" xml:space="preserve">
+    <value>
+                                                                                     &lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;
+                                                                                </value>
+  </data>
+  <data name="RequiredFieldValidatorResource9.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RFV_PrimaryActivityOfCompanyResource1.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RFV_PrimaryActivityOfCompanyResource1.Text" xml:space="preserve">
+    <value>
+                                                &lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;
+                                                    </value>
+  </data>
+  <data name="RFV_PrimaryActivityOfCompanyResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource1.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource1.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource1.HeaderText" xml:space="preserve">
+    <value>Actions</value>
+  </data>
+  <data name="TemplateFieldResource2.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource2.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource2.HeaderText" xml:space="preserve">
+    <value>Actions</value>
+  </data>
+  <data name="TextBox_CommentResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_CommentResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_ExporterArNameResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_ExporterArNameResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_ExporterFrNameResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_ExporterFrNameResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_ImporterArNameResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_ImporterArNameResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_ImporterFrNameResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_ImporterFrNameResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_PrimaryActivityOfCompanyResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_PrimaryActivityOfCompanyResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_SecondaryActivityOfCompanyResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_SecondaryActivityOfCompanyResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LinkButton_LinkButton_SaveData.Text" xml:space="preserve">
+    <value>Enregistrer sans envoyer</value>
+  </data>
+</root>

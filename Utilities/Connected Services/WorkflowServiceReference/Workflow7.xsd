@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/PrestigeWorkFlowEngine.Infrastructure.Services" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/PrestigeWorkFlowEngine.Infrastructure.Services" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd3" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+  <xs:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+  <xs:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd4" namespace="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.Dto" />
+  <xs:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd5" namespace="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.Model" />
+  <xs:simpleType name="TargetTypes">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Unknown" />
+      <xs:enumeration value="User" />
+      <xs:enumeration value="Group" />
+      <xs:enumeration value="Procedure" />
+      <xs:enumeration value="Role" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="TargetTypes" nillable="true" type="tns:TargetTypes" />
+  <xs:complexType name="FetchTaskParams">
+    <xs:annotation>
+      <xs:appinfo>
+        <IsValueType xmlns="http://schemas.microsoft.com/2003/10/Serialization/">true</IsValueType>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element xmlns:q1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="AssignementIdsToIgnore" nillable="true" type="q1:ArrayOfstring" />
+      <xs:element minOccurs="0" name="FetchAllUsers" type="xs:boolean" />
+      <xs:element minOccurs="0" name="Filter" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HavingSchemaId" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" name="IncludeMetaData" type="xs:boolean" />
+      <xs:element minOccurs="0" name="IncludePossibleActions" type="xs:boolean" />
+      <xs:element minOccurs="0" name="IsResponsable" type="xs:boolean" />
+      <xs:element minOccurs="0" name="IsSuperUser" type="xs:boolean" />
+      <xs:element xmlns:q2="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="MetaDataFilter" nillable="true" type="q2:ArrayOfKeyValueOfstringstring" />
+      <xs:element minOccurs="0" name="ResolveUserTarget" type="xs:boolean" />
+      <xs:element minOccurs="0" name="StepNameFilter" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="FetchTaskParams" nillable="true" type="tns:FetchTaskParams" />
+  <xs:complexType name="ArrayOfTaskEntry">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TaskEntry" nillable="true" type="tns:TaskEntry" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTaskEntry" nillable="true" type="tns:ArrayOfTaskEntry" />
+  <xs:complexType name="TaskEntry">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CreatedDate" nillable="true" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Ended" type="xs:boolean" />
+      <xs:element minOccurs="0" name="Expired" type="xs:boolean" />
+      <xs:element minOccurs="0" name="Guid" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Limit" nillable="true" type="xs:dateTime" />
+      <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.Dto" minOccurs="0" name="MetaDatas" nillable="true" type="q3:ArrayOfItem" />
+      <xs:element minOccurs="0" name="Number" type="xs:int" />
+      <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.Dto" minOccurs="0" name="PossibleActions" nillable="true" type="q4:ArrayOfPossibleAction" />
+      <xs:element minOccurs="0" name="ProcessId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ProcessName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Sender" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StepName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StepRedirection" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Subject" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Time" nillable="true" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Type" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="TaskEntry" nillable="true" type="tns:TaskEntry" />
+  <xs:complexType name="ArrayOfSchemaEntry">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="SchemaEntry" nillable="true" type="tns:SchemaEntry" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfSchemaEntry" nillable="true" type="tns:ArrayOfSchemaEntry" />
+  <xs:complexType name="SchemaEntry">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Id" type="xs:int" />
+      <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StepRedirection" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="SchemaEntry" nillable="true" type="tns:SchemaEntry" />
+  <xs:complexType name="ActionParams">
+    <xs:annotation>
+      <xs:appinfo>
+        <IsValueType xmlns="http://schemas.microsoft.com/2003/10/Serialization/">true</IsValueType>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ActionName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Comment" nillable="true" type="xs:string" />
+      <xs:element xmlns:q5="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.Model" minOccurs="0" name="DurationSpecified" nillable="true" type="q5:Duration" />
+      <xs:element minOccurs="0" name="IdProcess" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IdSchema" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" name="IsSuperUser" type="xs:boolean" />
+      <xs:element xmlns:q6="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="MeteData" nillable="true" type="q6:ArrayOfKeyValueOfstringanyType" />
+      <xs:element xmlns:q7="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="SpecifiedUsers" nillable="true" type="q7:ArrayOfstring" />
+      <xs:element minOccurs="0" name="Subject" nillable="true" type="xs:string" />
+      <xs:element xmlns:q8="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="UiParams" nillable="true" type="q8:ArrayOfKeyValueOfstringstring" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ActionParams" nillable="true" type="tns:ActionParams" />
+</xs:schema>

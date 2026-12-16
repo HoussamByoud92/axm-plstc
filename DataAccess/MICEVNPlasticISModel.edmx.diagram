@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="c09a2dc663e2470187620502d3dc770b" Name="Diagram1">
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.AuthorizationVisit" Width="1.5" PointX="20.25" PointY="149" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.BagType" Width="1.5" PointX="15" PointY="114.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.BankHoliday" Width="1.5" PointX="3" PointY="147.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.BilanMatiere" Width="1.5" PointX="9" PointY="101.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.ClassificationDemande" Width="1.5" PointX="4.5" PointY="95.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Client" Width="1.5" PointX="15" PointY="109.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Commune" Width="1.5" PointX="8.25" PointY="84.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.CompanyActivity" Width="1.5" PointX="4.5" PointY="98" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Country" Width="1.5" PointX="15" PointY="105.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Currency" Width="1.5" PointX="15" PointY="190" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Declarant" Width="1.5" PointX="4.5" PointY="101.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DeclarationFinalSalesOfPBag" Width="1.5" PointX="3" PointY="144.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DeclarationFinalSalesOfPBagsDetail" Width="1.5" PointX="20.25" PointY="154.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DeclarationFinalStockOfPBag" Width="1.5" PointX="3" PointY="150.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DeclarationFinalStockOfPBagsDetail" Width="1.5" PointX="7.5" PointY="165" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DeclarationFinalStockOfPBagsTypesPBag" Width="1.5" PointX="5.25" PointY="165.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DeclarationImportOperationsOfPBag" Width="1.5" PointX="6" PointY="147.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DeclarationImportOperationsOfPBagsDetail" Width="1.5" PointX="17.25" PointY="158.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DeclarationPBagsManufacturingProcess" Width="1.5" PointX="6" PointY="143.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DeclarationPBagsManufacturingProcessDetail" Width="1.5" PointX="20.25" PointY="144.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DeclarationTotalPBagsManufacturedOrImported" Width="1.5" PointX="6" PointY="151.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DeclarationTotalPBagsManufacturedOrImportedDetail" Width="1.5" PointX="10.5" PointY="174" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DeclarationTotalPBagsManufacturedOrImportedTypesPBag" Width="1.5" PointX="8.25" PointY="174.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DeclarationTotalPBagsSale" Width="1.5" PointX="9" PointY="147.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DeclarationTotalPBagsSalesDetail" Width="1.5" PointX="13.5" PointY="163" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DeclarationTotalPBagsSalesTypesPBag" Width="1.5" PointX="11.25" PointY="163.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Delegation" Width="1.5" PointX="6" PointY="82" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DocumentsToDownload" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DocumentType" Width="1.5" PointX="15.75" PointY="183" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.DocumentTypesByOperatorType" Width="1.5" PointX="31" PointY="162.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.ElectricityConsumption" Width="1.5" PointX="18" PointY="105.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.LocalPurchaseAuthorisation" Width="1.5" PointX="9" PointY="142.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.LocalPurchaseAuthorisationMaterialsAndPEGrade" Width="1.5" PointX="23.25" PointY="143.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.ManufacturedProduct" Width="1.5" PointX="12.75" PointY="86.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Material" Width="1.5" PointX="15" PointY="85.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.MechanismActivity" Width="1.5" PointX="10.5" PointY="96" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.MechanismHangar" Width="1.5" PointX="12.75" PointY="90.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Meeting" Width="1.5" PointX="17.25" PointY="155" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Month" Width="1.5" PointX="17.25" PointY="109.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.OperatorType" Width="1.5" PointX="4.5" PointY="113" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersDeclarationIBagsConsumedForPackaging" Width="1.5" PointX="3" PointY="141.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersDeclarationIBagsConsumedForPackagingDetail" Width="1.5" PointX="7.5" PointY="120" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersDeclarationIBagsConsumedForPackagingTypesPBag" Width="1.5" PointX="5.25" PointY="123.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersDeclarationImportOperationsOfPBag" Width="1.5" PointX="3" PointY="153.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersDeclarationImportOperationsOfPBagsDetail" Width="1.5" PointX="16.25" PointY="165.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersDeclarationLocalPurchasesOfIBag" Width="1.5" PointX="9" PointY="150.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersDeclarationLocalPurchasesOfIBagsDetail" Width="1.5" PointX="13.5" PointY="170" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersDeclarationLocalPurchasesOfIBagsTypesPBag" Width="1.5" PointX="11.25" PointY="170.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersDeclarationPBagsAcquisitionProcess" Width="1.5" PointX="9" PointY="153.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersDeclarationPBagsAcquisitionProcessesDetail" Width="1.5" PointX="20.25" PointY="160.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersDeclarationStockOfIBag" Width="1.5" PointX="6" PointY="140.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersDeclarationStockOfIBagsDetail" Width="1.5" PointX="13.5" PointY="124" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersDeclarationStockOfIBagsTypesPBag" Width="1.5" PointX="8.25" PointY="127.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersIBagsConsumedPerFinishedProductPackaged" Width="1.5" PointX="6" PointY="154.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersIBagsConsumedPerFinishedProductPackagedDetail" Width="1.5" PointX="10.5" PointY="181" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersIBagsConsumedPerFinishedProductPackagedTypesPBag" Width="1.5" PointX="8.25" PointY="181.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersImportedIBagsDetail" Width="1.5" PointX="19.5" PointY="131" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersImportedIBagsTypesPBag" Width="1.5" PointX="11.25" PointY="131.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PEGrade" Width="1.5" PointX="18" PointY="102" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PerformanceBondType" Width="1.5" PointX="24" PointY="115.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PlasticBagExportersActivity" Width="1.5" PointX="20.25" PointY="106.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PlasticBagImportersActivity" Width="1.5" PointX="23.25" PointY="108.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PlasticWaste" Width="1.5" PointX="9" PointY="107.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Product" Width="1.5" PointX="10.5" PointY="90" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.ProductsOfRecycler" Width="1.5" PointX="12" PointY="111.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Province" Width="1.5" PointX="6" PointY="86.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.RawMaterialSupply" Width="1.5" PointX="2.25" PointY="105.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Region" Width="1.5" PointX="3.75" PointY="86.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_IEPB_MonitoringExportsForPlasticBags" Width="1.5" PointX="3" PointY="138.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_IEPB_MonitoringExportsForPlasticBagsDetail" Width="1.5" PointX="17.25" PointY="124.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_IEPB_MonitoringImportsForPlasticBags" Width="1.5" PointX="3" PointY="156.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_IEPB_MonitoringImportsForPlasticBagsDetail" Width="1.5" PointX="5.25" PointY="168.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_IEPB_MonitoringSalesForPlasticBags" Width="1.5" PointX="12" PointY="147.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_IEPB_MonitoringSalesForPlasticBagsDetail" Width="1.5" PointX="23.25" PointY="152.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_IEPB_StockOfMonth" Width="1.5" PointX="12" PointY="143.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_IEPB_StockOfMonthDetail" Width="1.5" PointX="23.25" PointY="146.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PD_MonitoringImportsForRawMaterials" Width="1.5" PointX="12" PointY="151.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PD_MonitoringImportsForRawMaterialsDetail" Width="1.5" PointX="23.25" PointY="158.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PD_MonitoringSalesForRawMaterials" Width="1.5" PointX="9" PointY="156.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PD_MonitoringSalesForRawMaterialsDetail" Width="1.5" PointX="19.25" PointY="166.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PD_StockOfMonth" Width="1.5" PointX="12" PointY="139.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PD_StockOfMonthDetail" Width="1.5" PointX="20.25" PointY="138.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_ElectricityConsumption" Width="1.5" PointX="12" PointY="155.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_ElectricityConsumptionDetail" Width="1.5" PointX="28.5" PointY="165" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_ElectricityConsumptionDetail_UpTrace" Width="1.5" PointX="30.75" PointY="151.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_ElectricityConsumptionTypes" Width="1.5" PointX="23.25" PointY="165" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_ElectricityConsumptionTypes_UpTrace" Width="1.5" PointX="28.5" PointY="161" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_FinishedProductsManufactured" Width="1.5" PointX="6" PointY="137.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_FinishedProductsManufacturedDetail" Width="1.5" PointX="22.5" PointY="127" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_FinishedProductsManufacturedDetail_UpTrace" Width="1.5" PointX="24.75" PointY="120.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_FinishedProductsManufacturedTypes" Width="1.5" PointX="17.25" PointY="131" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_FinishedProductsManufacturedTypes_UpTrace" Width="1.5" PointX="25.5" PointY="127" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_FinishedProductsStock" Width="1.5" PointX="6" PointY="157.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_FinishedProductsStockDetail" Width="1.5" PointX="24.5" PointY="173" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_FinishedProductsStockDetail_UpTrace" Width="1.5" PointX="26.75" PointY="181.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_FinishedProductsStockTypes" Width="1.5" PointX="22.25" PointY="169" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_FinishedProductsStockTypes_UpTrace" Width="1.5" PointX="27.5" PointY="173" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_LocalPurchasesForRawMaterials" Width="1.5" PointX="9" PointY="136.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_LocalPurchasesForRawMaterialsDetail" Width="1.5" PointX="28.5" PointY="139" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_LocalPurchasesForRawMaterialsDetail_UpTrace" Width="1.5" PointX="30.75" PointY="143.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_LocalPurchasesForRawMaterialsTypes" Width="1.5" PointX="17.25" PointY="139" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_LocalPurchasesForRawMaterialsTypes_UpTrace" Width="1.5" PointX="28.5" PointY="135" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_MonitoringImportsForRawMaterials" Width="1.5" PointX="15" PointY="147.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_MonitoringImportsForRawMaterialsDetail" Width="1.5" PointX="26.25" PointY="148.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_MonitoringLocalPurchasesForRawMaterials" Width="1.5" PointX="15" PointY="143.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_MonitoringLocalPurchasesForRawMaterialsDetail" Width="1.5" PointX="26.25" PointY="141.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_MonitoringSalesForFinishedProducts" Width="1.5" PointX="15" PointY="151.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_MonitoringSalesForFinishedProductsDetail" Width="1.5" PointX="26.25" PointY="158.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_RawMaterialsConsumed" Width="1.5" PointX="15" PointY="139.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_RawMaterialsConsumedDetail" Width="1.5" PointX="28.5" PointY="143" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_RawMaterialsConsumedDetail_UpTrace" Width="1.5" PointX="30.75" PointY="146.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_RawMaterialsConsumedTypes" Width="1.5" PointX="23.25" PointY="139" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_RawMaterialsConsumedTypes_UpTrace" Width="1.5" PointX="31.5" PointY="139" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_RawMaterialsImported" Width="1.5" PointX="15" PointY="155.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_RawMaterialsImportedDetail" Width="1.5" PointX="31.5" PointY="165" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_RawMaterialsImportedDetail_UpTrace" Width="1.5" PointX="33.75" PointY="161.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_RawMaterialsImportedTypes" Width="1.5" PointX="26.25" PointY="165" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_RawMaterialsImportedTypes_UpTrace" Width="1.5" PointX="30.5" PointY="169" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_RawMaterialsStock" Width="1.5" PointX="12" PointY="135.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_RawMaterialsStockDetail" Width="1.5" PointX="22.5" PointY="135" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_RawMaterialsStockDetail_UpTrace" Width="1.5" PointX="24.75" PointY="123.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_RawMaterialsStockTypes" Width="1.5" PointX="17.25" PointY="135" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_RawMaterialsStockTypes_UpTrace" Width="1.5" PointX="24.5" PointY="131" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_TotalSalesForFinishedProducts" Width="1.5" PointX="12" PointY="159.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_TotalSalesForFinishedProductsDetail" Width="1.5" PointX="30.5" PointY="173" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_TotalSalesForFinishedProductsDetail_UpTrace" Width="1.5" PointX="32.75" PointY="177.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_TotalSalesForFinishedProductsTypes" Width="1.5" PointX="25.25" PointY="169" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PT_TotalSalesForFinishedProductsTypes_UpTrace" Width="1.5" PointX="33.5" PointY="169" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_ElectricityConsumption" Width="1.5" PointX="15" PointY="135.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_ElectricityConsumptionDetail" Width="1.5" PointX="25.5" PointY="135" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_ElectricityConsumptionDetail_UpTrace" Width="1.5" PointX="27.75" PointY="127.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_ElectricityConsumptionTypes" Width="1.5" PointX="20.25" PointY="135" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_ElectricityConsumptionTypes_UpTrace" Width="1.5" PointX="27.5" PointY="131" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_FinishedProductsManufactured" Width="1.5" PointX="15" PointY="159.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_FinishedProductsManufacturedDetail" Width="1.5" PointX="33.5" PointY="173" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_FinishedProductsManufacturedDetail_UpTrace" Width="1.5" PointX="35.75" PointY="173.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_FinishedProductsManufacturedTypes" Width="1.5" PointX="28.25" PointY="169" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_FinishedProductsManufacturedTypes_UpTrace" Width="1.5" PointX="34.5" PointY="165" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_FinishedProductsStock" Width="1.5" PointX="3" PointY="134.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_FinishedProductsStockDetail" Width="1.5" PointX="7.5" PointY="116" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_FinishedProductsStockDetail_UpTrace" Width="1.5" PointX="9.75" PointY="112.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_FinishedProductsStockTypes" Width="1.5" PointX="5.25" PointY="129" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_FinishedProductsStockTypes_UpTrace" Width="1.5" PointX="10.5" PointY="116" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_LocalPurchasesForPlasticWastes" Width="1.5" PointX="3" PointY="160.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_LocalPurchasesForPlasticWastesDetail" Width="1.5" PointX="21.5" PointY="177" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_LocalPurchasesForPlasticWastesDetail_UpTrace" Width="1.5" PointX="23.75" PointY="181.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_LocalPurchasesForPlasticWastesTypes" Width="1.5" PointX="16.25" PointY="172" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_LocalPurchasesForPlasticWastesTypes_UpTrace" Width="1.5" PointX="24.5" PointY="177" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_MonitoringImportsForPlasticWastes" Width="1.5" PointX="31" PointY="134.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_MonitoringImportsForPlasticWastesDetail" Width="1.5" PointX="33.25" PointY="131.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_MonitoringLocalPurchasesForPlasticWastes" Width="1.5" PointX="31" PointY="125.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_MonitoringLocalPurchasesForPlasticWastesDetail" Width="1.5" PointX="33.25" PointY="143" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_MonitoringSalesForFinishedProducts" Width="1.5" PointX="9" PointY="160.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_MonitoringSalesForFinishedProductsDetail" Width="1.5" PointX="19.25" PointY="172.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_PlasticWastesConsumed" Width="1.5" PointX="6" PointY="133.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_PlasticWastesConsumedDetail" Width="1.5" PointX="13.5" PointY="120" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_PlasticWastesConsumedDetail_UpTrace" Width="1.5" PointX="15.75" PointY="118.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_PlasticWastesConsumedTypes" Width="1.5" PointX="11.25" PointY="124" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_PlasticWastesConsumedTypes_UpTrace" Width="1.5" PointX="18.5" PointY="119" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_PlasticWastesImported" Width="1.5" PointX="6" PointY="161.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_PlasticWastesImportedDetail" Width="1.5" PointX="27.5" PointY="177" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_PlasticWastesImportedDetail_UpTrace" Width="1.5" PointX="29.75" PointY="181.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_PlasticWastesImportedTypes" Width="1.5" PointX="22.25" PointY="173" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_PlasticWastesImportedTypes_UpTrace" Width="1.5" PointX="30.5" PointY="177" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_PlasticWastesStock" Width="1.5" PointX="18" PointY="147.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_PlasticWastesStockDetail" Width="1.5" PointX="28.5" PointY="155" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_PlasticWastesStockDetail_UpTrace" Width="1.5" PointX="30.75" PointY="159.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_PlasticWastesStockTypes" Width="1.5" PointX="26.25" PointY="155" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_PlasticWastesStockTypes_UpTrace" Width="1.5" PointX="31.5" PointY="155" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_TotalSalesForFinishedProducts" Width="1.5" PointX="9" PointY="132.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_TotalSalesForFinishedProductsDetail" Width="1.5" PointX="19.5" PointY="127" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_TotalSalesForFinishedProductsDetail_UpTrace" Width="1.5" PointX="21.75" PointY="123.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_TotalSalesForFinishedProductsTypes" Width="1.5" PointX="14.25" PointY="128" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Register_PWR_TotalSalesForFinishedProductsTypes_UpTrace" Width="1.5" PointX="19.5" PointY="123" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.RegistersDelayNotification" Width="1.5" PointX="18" PointY="142.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.RegistersRemindersNotification" Width="1.5" PointX="18" PointY="151" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Role" Width="1.5" PointX="15.75" PointY="187.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.SourceOfRecycledRawMaterial" Width="1.5" PointX="2.25" PointY="108" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.SourceSupplyOfPBag" Width="1.5" PointX="18" PointY="99.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.SourceSupplyOfRawMaterial" Width="1.5" PointX="2.25" PointY="110.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.StatusMapping" Width="1.5" PointX="2.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Supplier" Width="1.5" PointX="18" PointY="191.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.TechnicalApplication" Width="1.5" PointX="18" PointY="178.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesDeclarationFinalStockOfPBagsDetail" Width="1.5" PointX="9.75" PointY="188.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesDeclarationFinalStockOfPBagsTypesPBag" Width="1.5" PointX="7.5" PointY="168.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesDeclarationTotalPBagsManufacturedOrImportedDetail" Width="1.5" PointX="12.75" PointY="177.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesDeclarationTotalPBagsManufacturedOrImportedTypesPBag" Width="1.5" PointX="10.5" PointY="177.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesDeclarationTotalPBagsSalesDetail" Width="1.5" PointX="15.75" PointY="176.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesDeclarationTotalPBagsSalesTypesPBag" Width="1.5" PointX="13.5" PointY="166.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesPBUsersDeclarationIBagsConsumedForPackagingDetail" Width="1.5" PointX="9.75" PointY="120.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesPBUsersDeclarationIBagsConsumedForPackagingTypesPBag" Width="1.5" PointX="7.5" PointY="123.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesPBUsersDeclarationLocalPurchasesOfIBag" Width="1.5" PointX="15.75" PointY="179.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesPBUsersDeclarationLocalPurchasesOfIBagsTypesPBag" Width="1.5" PointX="13.5" PointY="173.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesPBUsersDeclarationStockOfIBagsDetail" Width="1.5" PointX="15.75" PointY="121.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesPBUsersDeclarationStockOfIBagsTypesPBag" Width="1.5" PointX="10.5" PointY="127.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesPBUsersIBagsConsumedPerFinishedProductPackagedDetail" Width="1.5" PointX="12.75" PointY="181.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesPBUsersIBagsConsumedPerFinishedProductPackagedTypesPBag" Width="1.5" PointX="10.5" PointY="184.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesPBUsersImportedIBagsDetail" Width="1.5" PointX="21.75" PointY="131.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.UpTracesPBUsersImportedIBagsTypesPBag" Width="1.5" PointX="13.5" PointY="131.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Usage" Width="1.5" PointX="21" PointY="118.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.User" Width="1.5" PointX="18" PointY="186.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Visit" Width="1.5" PointX="30.25" PointY="128.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Year" Width="1.5" PointX="0.75" PointY="143.375" IsExpanded="true" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_AuthorizationVisits_Authorizations" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_AuthorizationVisits_AuthorizationVisits" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_AuthorizationVisits_Delegations" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_AuthorizationVisits_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PlasticBagExportersActivities_BagTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PlasticBagImportersActivities_BagTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringExportsForPlasticBagsDetail_BagTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringImportsForPlasticBagsDetail_BagTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringSalesForPlasticBagsDetail_BagTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_StockOfMonthDetail_BagTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_BankHoliday_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationFinalSalesOfPBagsDetail_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringExportsForPlasticBagsDetail_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringSalesForPlasticBagsDetail_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_MonitoringSalesForRawMaterialsDetail_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringSalesForFinishedProductsDetail_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_MonitoringSalesForFinishedProductsDetail_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Communes_Delegations" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Communes_Provinces" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_ManufacturedProduct_CompanyActivity" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_MechanismHangar_CompanyActivity" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PlasticBagExportersActivities_CompanyActivity" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PlasticBagImportersActivities_CompanyActivity" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersDeclarationImportOperationsOfPBagsDetail_Countries" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringExportsForPlasticBagsDetail_Countries" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringImportsForPlasticBagsDetail_Countries" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringImportsForRawMaterialsDetail_Countries" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_MonitoringImportsForPlasticWastesDetail_Countries" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_TrackImportOperationsOfPlasticBag_Countries" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersDeclarationImportOperationsOfPBagsDetail_Currencies" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringImportsForPlasticBagsDetail_Currencies" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringImportsForRawMaterialsDetail_Currencies" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_TrackImportOperationsOfPlasticBag_Currencies" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_RegistersDelayNotifications_Declarant" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_RegistersNotifications_Declarant" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationFinalSalesOfPBags_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationFinalSalesOfPBagsDetail_DeclarationFinalStockOfPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationFinalSalesOfPBagsDetail_PerformanceBondTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_TrackFinalSalesOfPlasticBags_Usages" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationFinalStockOfPBags_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationFinalStockOfPBagsTypesPBags_DeclarationFinalStockOfPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationFinalStockOfPBagsDetail_DeclarationFinalStockOfPBagsTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationFinalStockOfPBagsUpTraces_DeclarationFinalStockOfPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_FinalStockOfPlasticBags_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationFinalStockOfPBagsTypesPBagsUpTraces_DeclarationFinalStockOfPBagsTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationImportOperationsOfPBags_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationImportOperationsOfPBagsDetail_DeclarationImportOperationsOfPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_TrackImportOperationsOfPlasticBag_Usages" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationPBagsManufacturingProcess_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationPBagsManufacturingProcessDetail_DeclarationPBagsManufacturingProcess" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationPBagsManufacturingProcessDetail_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationTotalPBagsManufacturedOrImportedTypesPBags_DeclarationTotalPBagsManufacturedOrImported" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationTotalPlasticBagsManufacturedOrImported_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationTotalPBagsManufacturedOrImportedDetail_DeclarationTotalPBagsManufacturedOrImportedTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationTotalPBagsManufacturedOrImportedDetailUpTraces_DeclarationTotalPBagsManufacturedOrImportedDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_TotalPlasticBagsManufacturedOrImported_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationTotalPBagsManufacturedOrImportedTypesPBagsUpTraces_DeclarationTotalPBagsManufacturedOrImportedTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationTotalPBagSales_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationTotalPBagsSalesTypesPBags_DeclarationTotalPBagsSales" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationTotalPBagsSalesDetail_DeclarationTotalPBagsSalesTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationTotalPBagsSalesDetailUpTraces_DeclarationTotalPBagsSalesDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_TotalPlasticBagSales_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationTotalPBagsSalesTypesPBagsUpTraces_DeclarationTotalPBagsSalesTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Delegations_Delegations" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Provinces_Delegations" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Users_Delegations" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Visits_Delegations" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DocumentTypesByOperatorTypes_DocumentTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DocumentTypesByOperatorTypes_OperatorTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_ElectricityConsumptionTypes_ElectricityConsumptions" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_ElectricityConsumptionTypes_UpTrace_ElectricityConsumptions" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_ElectricityConsumptionTypes_UpTrace_Register_PT_ElectricityConsumptionTypes_UpTrace" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_ElectricityConsumptionTypes_ElectricityConsumptions" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_ElectricityConsumptionTypes_UpTrace_ElectricityConsumptions" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_ElectricityConsumptionTypes_UpTrace_ElectricityConsumptions1" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_LocalPurchaseAuthorisation_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_LocalPurchaseAuthorisationMaterialsAndPEGrades_LocalPurchaseAuthorisation" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Meetings_Authorizations" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_LocalPurchaseAuthorisationMaterialsAndPEGrades_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_LocalPurchaseAuthorisationMaterialsAndPEGrades_PEGrades" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_ManufacturedProduct_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_StockOfMonthDetail_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_MonitoringSalesForRawMaterialsDetail_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_StockOfMonthDetail_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_LocalPurchasesForRawMaterialsTypes_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_LocalPurchasesForRawMaterialsTypes_UpTrace_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_LocalPurchasesForRawMaterialsTypes_UpTrace_Materials1" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringImportsForRawMaterialsDetail_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringLocalPurchasesForRawMaterialsDetail_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsConsumedTypes_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsConsumedTypes_UpTrace_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsConsumedTypes_UpTrace_Materials1" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsImportedTypes_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsImportedTypes_UpTrace_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsImportedTypes_UpTrace_Materials1" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsStockTypes_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsStockTypes_UpTrace_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsStockTypes_UpTrace_Materials1" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_MechanismHangar_MechanismActivities" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Meetings_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationPBagsFinalStock_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationTotalPBagsPurchases_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationTotalPBagsUse_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersIBagsConsumedPerFinishedProductPackaged_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersImportedIBags_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_StockOfMonthDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_StockOfMonthDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_ElectricityConsumptionDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsManufacturedDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsStockDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_LocalPurchasesForRawMaterialsDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsConsumedDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsImportedDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsStockDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_TotalSalesForFinishedProductsDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_ElectricityConsumptionDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsManufacturedDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsStockDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_LocalPurchasesForPlasticWastesDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesConsumedDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesImportedDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesStockDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_TotalSalesForFinishedProductsDetail_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_RegistersDelayNotifications_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_RegistersNotifications_Months" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationTotalPBagsUse_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationTotalPBagsUseTypesPBags_PBConsumersDeclarationTotalPBagsUse" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationTotalPBagsUseDetail_PBConsumersDeclarationTotalPBagsUseTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationTotalPBagsUseDetailUpTraces_PBConsumersDeclarationTotalPBagsUseDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationTotalPBagsUseTypesPBagsUpTraces_PBConsumersDeclarationTotalPBagsUseTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersDeclarationImportOperationsOfPBags_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersDeclarationImportOperationsOfPBagsDetail_PBUsersDeclarationImportOperationsOfPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersDeclarationImportOperationsOfPBagsDetail_Usages" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationTotalPBagsPurchases_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationTotalPBagsPurchasesTypesPBags_PBConsumersDeclarationTotalPBagsPurchases" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationTotalPBagsPurchasesDetail_PBConsumersDeclarationTotalPBagsPurchasesTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationTotalPBagsPurchasesUpTraces_PBConsumersDeclarationTotalPBagsPurchases" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationTotalPBagsPurchasesTypesPBagsUpTraces_PBConsumersDeclarationTotalPBagsPurchasesTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationPBagsAcquisitionProcesses_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationPBagsAcquisitionProcessesDetail_PBConsumersDeclarationPBagsAcquisitionProcesses" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationPBagsAcquisitionProcessesDetail_PerformanceBondTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersDeclarationPBagsAcquisitionProcessesDetail_Suppliers" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationPBagsFinalStock_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationPBagsFinalStockTypesPBags_PBConsumersDeclarationPBagsFinalStock" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationPBagsFinalStockDetail_PBConsumersDeclarationPBagsFinalStockTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_UpTracesPBConsumersDeclarationPBagsFinalStock_UpTracesPBConsumersDeclarationPBagsFinalStock" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationPBagsFinalStockTypesPBagsUpTraces_PBConsumersDeclarationPBagsFinalStockTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersIBagsConsumedPerFinishedProductPackaged_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersIBagsConsumedPerFinishedProductPackagedTypesPBags_PBUsersIBagsConsumedPerFinishedProductPackaged" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersIBagsConsumedPerFinishedProductPackagedDetail_PBUsersIBagsConsumedPerFinishedProductPackagedTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_UpTracesPBUsersIBagsConsumedPerFinishedProductPackaged_UpTracesPBUsersIBagsConsumedPerFinishedProductPackaged" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersIBagsConsumedPerFinishedProductPackagedTypesPBagsUpTraces_PBUsersIBagsConsumedPerFinishedProductPackagedTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersImportedIBagsDetail_PBUsersImportedIBagsTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_UpTracesPBUsersImportedIBags_UpTracesPBUsersImportedIBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersImportedIBagsTypesPBagsUpTraces_PBUsersImportedIBagsTypesPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_MonitoringImportsForRawMaterialsDetail_PEGrades" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_MonitoringSalesForRawMaterialsDetail_PEGrades" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_StockOfMonthDetail_PEGrades" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringImportsForRawMaterialsDetail_PEGrades" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringLocalPurchasesForRawMaterialsDetail_PEGrades" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringSalesForPlasticBagsDetail_PerformanceBondTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_MonitoringSalesForRawMaterialsDetail_PerformanceBondTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringLocalPurchasesForRawMaterialsDetail_PerformanceBondTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringSalesForFinishedProductsDetail_PerformanceBondTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_MonitoringLocalPurchasesForPlasticWastesDetail_PerformanceBondTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_MonitoringSalesForFinishedProductsDetail_PerformanceBondTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PlasticBagExportersActivities_SourceSupplyOfPBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PlasticBagImportersActivities_Usages" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_LocalPurchasesForPlasticWastesTypes_PlasticWastes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_LocalPurchasesForPlasticWastesTypes_UpTrace_PlasticWastes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_LocalPurchasesForPlasticWastesTypes_UpTrace_PlasticWastes1" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_MonitoringImportsForPlasticWastesDetail_PlasticWastes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_MonitoringLocalPurchasesForPlasticWastesDetail_PlasticWastes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesConsumedTypes_PlasticWastes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesConsumedTypes_UpTrace_PlasticWastes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesConsumedTypes_UpTrace_PlasticWastes1" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesImportedTypes_PlasticWastes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesImportedTypes_UpTrace_PlasticWastes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesImportedTypes_UpTrace_PlasticWastes1" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesStockTypes_PlasticWastes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesStockTypes_UpTrace_PlasticWastes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesStockTypes_UpTrace_PlasticWastes1" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsManufacturedTypes_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsManufacturedTypes_UpTrace_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsManufacturedTypes_UpTrace_Products1" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsStockTypes_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsStockTypes_UpTrace_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsStockTypes_UpTrace_Products1" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringSalesForFinishedProductsDetail_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_TotalSalesForFinishedProductsTypes_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_TotalSalesForFinishedProductsTypes_UpTrace_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_TotalSalesForFinishedProductsTypes_UpTrace_Products1" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_MonitoringSalesForFinishedProductsDetail_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsManufacturedTypes_ProductsOfRecyclers" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsManufacturedTypes_UpTrace_ProductsOfRecyclers" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsManufacturedTypes_UpTrace_ProductsOfRecyclers1" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsStockTypes_ProductsOfRecyclers" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsStockTypes_UpTrace_ProductsOfRecyclers" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsStockTypes_UpTrace_ProductsOfRecyclers1" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_TotalSalesForFinishedProductsTypes_ProductsOfRecyclers" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_TotalSalesForFinishedProductsTypes_UpTrace_ProductsOfRecyclers" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_TotalSalesForFinishedProductsTypes_UpTrace_ProductsOfRecyclers1" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Provinces_Regions" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringExportsForPlasticBags_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringExportsForPlasticBagsDetail_Register_IEPB_MonitoringExportsForPlasticBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringImportsForPlasticBags_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringImportsForPlasticBagsDetail_Register_IEPB_MonitoringImportsForPlasticBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringImportsForPlasticBagsDetail_Usages" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringSalesForPlasticBags_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringSalesForPlasticBagsDetail_Register_IEPB_MonitoringSalesForPlasticBags" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_StockOfMonth_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_StockOfMonthDetail_Register_IEPB_StockOfMonth" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_StockOfMonthDetail_Usages" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_MonitoringImportsForRawMaterials_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_MonitoringImportsForRawMaterialsDetail_Register_PD_MonitoringImportsForRawMaterials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_MonitoringImportsForRawMaterialsDetail_TechnicalApplications" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_MonitoringSalesForRawMaterials_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_MonitoringSalesForRawMaterialsDetail_Register_PD_MonitoringSalesForRawMaterials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_MonitoringSalesForRawMaterialsDetail_TechnicalApplications" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_StockOfMonth_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_StockOfMonthDetail_Register_PD_StockOfMonth" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_StockOfMonthDetail_TechnicalApplications" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_ElectricityConsumption_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_ElectricityConsumptionTypes_Register_PT_ElectricityConsumption" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_ElectricityConsumptionDetail_Register_PT_ElectricityConsumptionTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_ElectricityConsumptionDetail_UpTrace_Register_PT_ElectricityConsumptionDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_ElectricityConsumptionTypes_UpTrace_Register_PT_ElectricityConsumptionTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsManufactured_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsManufacturedTypes_Register_PT_FinishedProductsManufactured" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsManufacturedDetail_Register_PT_FinishedProductsManufacturedTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsManufacturedDetail_UpTrace_Register_PT_FinishedProductsManufacturedDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsManufacturedTypes_UpTrace_Register_PT_FinishedProductsManufacturedTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsStock_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsStockTypes_Register_PT_FinishedProductsStock" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsStockDetail_Register_PT_FinishedProductsStockTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsStockDetail_UpTrace_Register_PT_FinishedProductsStockDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsStockTypes_UpTrace_Register_PT_FinishedProductsStockTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_LocalPurchasesForRawMaterials_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_LocalPurchasesForRawMaterialsTypes_Register_PT_LocalPurchasesForRawMaterials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_LocalPurchasesForRawMaterialsDetail_Register_PT_LocalPurchasesForRawMaterialsTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_LocalPurchasesForRawMaterialsDetail_UpTrace_Register_PT_LocalPurchasesForRawMaterialsDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_LocalPurchasesForRawMaterialsTypes_UpTrace_Register_PT_LocalPurchasesForRawMaterialsTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringImportsForRawMaterials_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringImportsForRawMaterialsDetail_Register_PT_MonitoringImportsForRawMaterials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringImportsForRawMaterialsDetail_TechnicalApplications" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringLocalPurchasesForRawMaterials_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringLocalPurchasesForRawMaterialsDetail_Register_PT_MonitoringLocalPurchasesForRawMaterials" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringLocalPurchasesForRawMaterialsDetail_TechnicalApplications" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringSalesForFinishedProducts_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringSalesForFinishedProductsDetail_Register_PT_MonitoringSalesForFinishedProducts" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsConsumed_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsConsumedTypes_Register_PT_RawMaterialsConsumed" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsConsumedDetail_Register_PT_RawMaterialsConsumedTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsConsumedDetail_UpTrace_Register_PT_RawMaterialsConsumedDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsConsumedTypes_UpTrace_Register_PT_RawMaterialsConsumedTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsImported_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsImportedTypes_Register_PT_RawMaterialsImported" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsImportedDetail_Register_PT_RawMaterialsImportedTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsImportedDetail_UpTrace_Register_PT_RawMaterialsImportedDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsImportedTypes_UpTrace_Register_PT_RawMaterialsImportedTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsStock_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsStockTypes_Register_PT_RawMaterialsStock" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsStockDetail_Register_PT_RawMaterialsStockTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsStockDetail_UpTrace_Register_PT_RawMaterialsStockDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsStockTypes_UpTrace_Register_PT_RawMaterialsStockTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_TotalSalesForFinishedProducts_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_TotalSalesForFinishedProductsTypes_Register_PT_TotalSalesForFinishedProducts" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_TotalSalesForFinishedProductsDetail_Register_PT_TotalSalesForFinishedProductsTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_TotalSalesForFinishedProductsDetail_UpTrace_Register_PT_TotalSalesForFinishedProductsDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_TotalSalesForFinishedProductsTypes_UpTrace_Register_PT_TotalSalesForFinishedProductsTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_ElectricityConsumption_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_ElectricityConsumptionTypes_Register_PWR_ElectricityConsumption" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_ElectricityConsumptionDetail_Register_PWR_ElectricityConsumptionTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_ElectricityConsumptionDetail_UpTrace_Register_PWR_ElectricityConsumptionDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_ElectricityConsumptionTypes_UpTrace_Register_PWR_ElectricityConsumptionTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsManufactured_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsManufacturedTypes_Register_PWR_FinishedProductsManufactured" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsManufacturedDetail_Register_PWR_FinishedProductsManufacturedTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsManufacturedDetail_UpTrace_Register_PWR_FinishedProductsManufacturedDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsManufacturedTypes_UpTrace_Register_PWR_FinishedProductsManufacturedTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsStock_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsStockTypes_Register_PWR_FinishedProductsStock" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsStockDetail_Register_PWR_FinishedProductsStockTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsStockDetail_UpTrace_Register_PWR_FinishedProductsStockDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsStockTypes_UpTrace_Register_PWR_FinishedProductsStockTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_LocalPurchasesForPlasticWastes_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_LocalPurchasesForPlasticWastesTypes_Register_PWR_LocalPurchasesForPlasticWastes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_LocalPurchasesForPlasticWastesDetail_Register_PWR_LocalPurchasesForPlasticWastesTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_LocalPurchasesForPlasticWastesDetail_UpTrace_Register_PWR_LocalPurchasesForPlasticWastesDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_LocalPurchasesForPlasticWastesTypes_UpTrace_Register_PWR_LocalPurchasesForPlasticWastesTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_MonitoringImportsForPlasticWastesDetail_Register_PWR_MonitoringImportsForPlasticWastes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_MonitoringImportsForPlasticWastesDetail_TechnicalApplications" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_MonitoringLocalPurchasesForPlasticWastesDetail_Register_PWR_MonitoringLocalPurchasesForPlasticWastes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_MonitoringLocalPurchasesForPlasticWastesDetail_TechnicalApplications" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_MonitoringSalesForFinishedProducts_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_MonitoringSalesForFinishedProductsDetail_Register_PWR_MonitoringSalesForFinishedProducts" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesConsumed_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesConsumedTypes_Register_PWR_PlasticWastesConsumed" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesConsumedDetail_Register_PWR_PlasticWastesConsumedTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesConsumedDetail_UpTrace_Register_PWR_PlasticWastesConsumedDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesConsumedTypes_UpTrace_Register_PWR_PlasticWastesConsumedTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesImported_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesImportedTypes_Register_PWR_PlasticWastesImported" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesImportedDetail_Register_PWR_PlasticWastesImportedTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesImportedDetail_UpTrace_Register_PWR_PlasticWastesImportedDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesImportedTypes_UpTrace_Register_PWR_PlasticWastesImportedTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesStock_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesStockTypes_Register_PWR_PlasticWastesStock" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesStockDetail_Register_PWR_PlasticWastesStockTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesStockDetail_UpTrace_Register_PWR_PlasticWastesStockDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesStockTypes_UpTrace_Register_PWR_PlasticWastesStockTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_TotalSalesForFinishedProducts_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_TotalSalesForFinishedProductsTypes_Register_PWR_TotalSalesForFinishedProducts" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_TotalSalesForFinishedProductsDetail_Register_PWR_TotalSalesForFinishedProductsTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_TotalSalesForFinishedProductsDetail_UpTrace_Register_PWR_TotalSalesForFinishedProductsDetail" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_TotalSalesForFinishedProductsTypes_UpTrace_Register_PWR_TotalSalesForFinishedProductsTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_RegistersDelayNotifications_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_RegistersNotifications_Years" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Visits_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Visits_Visits" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.MaterialsUsed" ManuallyRouted="false" />
+        <AssociationConnector Association="MICEVNPlasticISModel.UserRoles" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.FormesJuridique" Width="1.5" PointX="3.375" PointY="3.75" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.ActivitesDeclarante" Width="1.5" PointX="0.75" PointY="3.875" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBUsersImportedIBag" Width="1.5" PointX="12.75" PointY="100.75" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersImportedIBags_Years" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersImportedIBagsTypesPBags_PBUsersImportedIBags" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.PBagConsumer" Width="1.5" PointX="10.5" PointY="50.125" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBagConsumers_Communes" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBagConsumers_Declarant" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBagConsumers_FormesJuridique" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBagConsumers_Provinces" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBagConsumers_Regions" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationPBagsAcquisitionProcesses_PBagConsumers" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationPBagsFinalStock_PBagConsumers" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationTotalPBagsPurchases_PBagConsumers" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBConsumersDeclarationTotalPBagsUse_PBagConsumers" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersDeclarationImportOperationsOfPBags_PBagConsumers" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersIBagsConsumedPerFinishedProductPackaged_PBagConsumers" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PBUsersImportedIBags_PBagConsumers" />
+        <AssociationConnector Association="MICEVNPlasticISModel.PBagConsumersActivitesDeclarantes" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Document" Width="1.5" PointX="20" PointY="113.75" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_AuthorizationVisits_Documents" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Documents_DocumentTypes" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Documents_PBagConsumers" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Visits_Documents" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Operator" Width="1.5" PointX="7.875" PointY="52.5" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK__BilanMati__CodeO__2F4FF79D" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK__Operators__CodeC__7246E95D" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Operators_CompanyActivity" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Operators_Declarant" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationFinalSalesOfPBags_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationFinalStockOfPBags_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationImportOperationsOfPBags_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationPBagsManufacturingProcess_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationTotalPlasticBagsManufacturedOrImported_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_DeclarationTotalPBagSales_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Documents_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_LocalPurchaseAuthorisation_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Operators_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Operators_OperatorTypes" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringExportsForPlasticBags_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringImportsForPlasticBags_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_MonitoringSalesForPlasticBags_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_IEPB_StockOfMonth_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_MonitoringImportsForRawMaterials_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_MonitoringSalesForRawMaterials_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PD_StockOfMonth_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_ElectricityConsumption_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsManufactured_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_FinishedProductsStock_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_LocalPurchasesForRawMaterials_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringImportsForRawMaterials_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringLocalPurchasesForRawMaterials_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_MonitoringSalesForFinishedProducts_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsConsumed_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsImported_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_RawMaterialsStock_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PT_TotalSalesForFinishedProducts_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_ElectricityConsumption_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsManufactured_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_FinishedProductsStock_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_LocalPurchasesForPlasticWastes_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_MonitoringSalesForFinishedProducts_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesConsumed_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesImported_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_PlasticWastesStock_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Register_PWR_TotalSalesForFinishedProducts_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Visits_Operators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.ActivitesDeclarantesOperators" />
+        <AssociationConnector Association="MICEVNPlasticISModel.ActivitesDeclarantesOperatorTypes" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Factory" Width="1.5" PointX="10.5" PointY="69.75" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.Store" Width="1.5" PointX="13.5" PointY="73.125" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Factories_Communes" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Stores_Communes" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Factories_Provinces" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Factories_Regions" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_ManufacturedProduct_Factories" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_MechanismHangar_Factories" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PlasticBagExportersActivities_Stores" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_PlasticBagImportersActivities_Stores" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Stores_Provinces" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Stores_Regions" />
+        <EntityTypeShape EntityType="MICEVNPlasticISModel.LegalInformation" Width="1.5" PointX="5.625" PointY="55" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Factories_LegalInformations" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_LegalInformations_FormesJuridique" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_LegalInformations_RawMaterialSupply" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_LegalInformations_SourceOfRecycledRawMaterial" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_LegalInformations_SourceSupplyOfRawMaterial" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Operators_LegalInformations" />
+        <AssociationConnector Association="MICEVNPlasticISModel.FK_Stores_LegalInformations" />
+        </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

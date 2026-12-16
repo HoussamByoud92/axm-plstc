@@ -1,0 +1,746 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CustomValidator_UniquenessResource1.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CustomValidator_UniquenessResource1.Text" xml:space="preserve">
+    <value>
+                                     &lt;br /&gt; &lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;  &lt;span style="direction:rtl; float:right;"&gt;هذا النوع موجود !&lt;/span&gt;
+                                </value>
+  </data>
+  <data name="CustomValidator_UniquenessResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DropDownList_EctricityConsumptionResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DropDownList_OperatorResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DropDownList_YearResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_DeclarationsResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_DeclarationsResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد معلومات للعرض</value>
+  </data>
+  <data name="GridView_DeclarationsResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LinkButton_AddNewBagTypeResource1.Text" xml:space="preserve">
+    <value>
+           &lt;i class="fa fa-check"&gt;&lt;/i&gt; أضف نوع إستهلاك الكهرباء
+    </value>
+  </data>
+  <data name="LinkButton_AddNewBagTypeResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LinkButton_AddTypeResource1.Text" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
+  <data name="LinkButton_AddTypeResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LinkButton_AddValueResource1.Text" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
+  <data name="LinkButton_AddValueResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LinkButton_ConfirmDeleteResource1.Text" xml:space="preserve">
+    <value> نعم</value>
+  </data>
+  <data name="LinkButton_ConfirmDeleteResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LinkButton_DeleteLigneResource1.Text" xml:space="preserve">
+    <value>
+                     &lt;i class="fa fa-trash"&gt;&lt;/i&gt;
+                </value>
+  </data>
+  <data name="LinkButton_DeleteLigneResource1.ToolTip" xml:space="preserve">
+    <value>إحذف الصف</value>
+  </data>
+  <data name="LinkButton_SearchResource1.Text" xml:space="preserve">
+    <value>
+                         &lt;i class="fa fa-search"&gt;&lt;/i&gt;
+                    </value>
+  </data>
+  <data name="LinkButton_SearchResource1.ToolTip" xml:space="preserve">
+    <value>بحث</value>
+  </data>
+  <data name="LinkButton_UpdateTypeResource1.Text" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
+  <data name="LinkButton_UpdateTypeResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LinkButton_UpdateValueResource1.Text" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
+  <data name="LinkButton_UpdateValueResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LinkButtonResource1.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-edit"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource1.ToolTip" xml:space="preserve">
+    <value>عدل النوع</value>
+  </data>
+  <data name="LinkButtonResource10.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-plus"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource10.ToolTip" xml:space="preserve">
+    <value>أضف القيمة</value>
+  </data>
+  <data name="LinkButtonResource11.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-edit"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource11.ToolTip" xml:space="preserve">
+    <value> عدل القيمة</value>
+  </data>
+  <data name="LinkButtonResource12.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-plus"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource12.ToolTip" xml:space="preserve">
+    <value>أضف القيمة</value>
+  </data>
+  <data name="LinkButtonResource13.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-edit"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource13.ToolTip" xml:space="preserve">
+    <value> عدل القيمة</value>
+  </data>
+  <data name="LinkButtonResource14.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-plus"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource14.ToolTip" xml:space="preserve">
+    <value>أضف القيمة</value>
+  </data>
+  <data name="LinkButtonResource15.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-edit"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource15.ToolTip" xml:space="preserve">
+    <value> عدل القيمة</value>
+  </data>
+  <data name="LinkButtonResource16.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-plus"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource16.ToolTip" xml:space="preserve">
+    <value>أضف القيمة</value>
+  </data>
+  <data name="LinkButtonResource17.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-edit"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource17.ToolTip" xml:space="preserve">
+    <value> عدل القيمة</value>
+  </data>
+  <data name="LinkButtonResource18.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-plus"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource18.ToolTip" xml:space="preserve">
+    <value>أضف القيمة</value>
+  </data>
+  <data name="LinkButtonResource19.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-edit"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource19.ToolTip" xml:space="preserve">
+    <value> عدل القيمة</value>
+  </data>
+  <data name="LinkButtonResource2.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-plus"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource2.ToolTip" xml:space="preserve">
+    <value>أضف القيمة</value>
+  </data>
+  <data name="LinkButtonResource20.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-plus"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource20.ToolTip" xml:space="preserve">
+    <value>أضف القيمة</value>
+  </data>
+  <data name="LinkButtonResource21.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-edit"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource21.ToolTip" xml:space="preserve">
+    <value> عدل القيمة</value>
+  </data>
+  <data name="LinkButtonResource22.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-plus"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource22.ToolTip" xml:space="preserve">
+    <value>أضف القيمة</value>
+  </data>
+  <data name="LinkButtonResource23.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-edit"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource23.ToolTip" xml:space="preserve">
+    <value> عدل القيمة</value>
+  </data>
+  <data name="LinkButtonResource24.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-plus"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource24.ToolTip" xml:space="preserve">
+    <value>أضف القيمة</value>
+  </data>
+  <data name="LinkButtonResource25.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-edit"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource25.ToolTip" xml:space="preserve">
+    <value> عدل القيمة</value>
+  </data>
+  <data name="LinkButtonResource3.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-edit"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource3.ToolTip" xml:space="preserve">
+    <value> عدل القيمة</value>
+  </data>
+  <data name="LinkButtonResource4.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-plus"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource4.ToolTip" xml:space="preserve">
+    <value>أضف القيمة</value>
+  </data>
+  <data name="LinkButtonResource5.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-edit"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource5.ToolTip" xml:space="preserve">
+    <value> عدل القيمة</value>
+  </data>
+  <data name="LinkButtonResource6.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-plus"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource6.ToolTip" xml:space="preserve">
+    <value>أضف القيمة</value>
+  </data>
+  <data name="LinkButtonResource7.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-edit"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource7.ToolTip" xml:space="preserve">
+    <value> عدل القيمة</value>
+  </data>
+  <data name="LinkButtonResource8.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-plus"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource8.ToolTip" xml:space="preserve">
+    <value>أضف القيمة</value>
+  </data>
+  <data name="LinkButtonResource9.Text" xml:space="preserve">
+    <value>&lt;i class="fa fa-edit"&gt;&lt;/i&gt;</value>
+  </data>
+  <data name="LinkButtonResource9.ToolTip" xml:space="preserve">
+    <value> عدل القيمة</value>
+  </data>
+  <data name="ListItemResource1.Text" xml:space="preserve">
+    <value>--التصريح المعني--</value>
+  </data>
+  <data name="ListItemResource1.Value" xml:space="preserve">
+    <value>-1</value>
+  </data>
+  <data name="ListItemResource2.Text" xml:space="preserve">
+    <value>--إختر--</value>
+  </data>
+  <data name="ListItemResource2.Value" xml:space="preserve">
+    <value>-1</value>
+  </data>
+  <data name="RegularExpressionValidatorResource1.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RegularExpressionValidatorResource1.Text" xml:space="preserve">
+    <value>
+                                     &lt;br /&gt; &lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;  أدخل رقمًا عشريًا صالحًا (مثال : 14,123)
+                                </value>
+  </data>
+  <data name="RegularExpressionValidatorResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource1.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource1.Text" xml:space="preserve">
+    <value>
+                                     &lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;
+                                </value>
+  </data>
+  <data name="RequiredFieldValidatorResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource2.ErrorMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldValidatorResource2.Text" xml:space="preserve">
+    <value>
+                                    &lt;i class="fa fa-warning tooltips"&gt;&lt;/i&gt;
+                                </value>
+  </data>
+  <data name="RequiredFieldValidatorResource2.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource1.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource1.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource1.HeaderText" xml:space="preserve">
+    <value>نوع إستهلاك الكهرباء</value>
+  </data>
+  <data name="TemplateFieldResource10.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource10.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource10.HeaderText" xml:space="preserve">
+    <value> شتنبر</value>
+  </data>
+  <data name="TemplateFieldResource11.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource11.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource11.HeaderText" xml:space="preserve">
+    <value> اكتوبر</value>
+  </data>
+  <data name="TemplateFieldResource12.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource12.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource12.HeaderText" xml:space="preserve">
+    <value> نونبر</value>
+  </data>
+  <data name="TemplateFieldResource13.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource13.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource13.HeaderText" xml:space="preserve">
+    <value> دجنبر</value>
+  </data>
+  <data name="TemplateFieldResource14.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource14.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource14.HeaderText" xml:space="preserve">
+    <value> إجراءات</value>
+  </data>
+  <data name="TemplateFieldResource2.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource2.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource2.HeaderText" xml:space="preserve">
+    <value>يناير</value>
+  </data>
+  <data name="TemplateFieldResource3.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource3.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource3.HeaderText" xml:space="preserve">
+    <value> فبراير</value>
+  </data>
+  <data name="TemplateFieldResource4.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource4.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource4.HeaderText" xml:space="preserve">
+    <value> مارس</value>
+  </data>
+  <data name="TemplateFieldResource5.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource5.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource5.HeaderText" xml:space="preserve">
+    <value>أبريل</value>
+  </data>
+  <data name="TemplateFieldResource6.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource6.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource6.HeaderText" xml:space="preserve">
+    <value>ماي</value>
+  </data>
+  <data name="TemplateFieldResource7.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource7.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource7.HeaderText" xml:space="preserve">
+    <value> يونيو</value>
+  </data>
+  <data name="TemplateFieldResource8.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource8.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource8.HeaderText" xml:space="preserve">
+    <value>يوليوز</value>
+  </data>
+  <data name="TemplateFieldResource9.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource9.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource9.HeaderText" xml:space="preserve">
+    <value>غشت</value>
+  </data>
+  <data name="TextBox_NewValueResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_NewValueResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_OldValueResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_OldValueResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_TypeOldValueResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_TypeOldValueResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal10Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal11Resource.Text" xml:space="preserve">
+    <value>هذا النوع موجود !</value>
+  </data>
+  <data name="Literal12Resource.Text" xml:space="preserve">
+    <value> إلغاء</value>
+  </data>
+  <data name="Literal13Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal14Resource.Text" xml:space="preserve">
+    <value>تأكيد الحذف</value>
+  </data>
+  <data name="Literal15Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal16Resource.Text" xml:space="preserve">
+    <value>هل أنت متأكد أنك تريد حذف هذاالنوع من إستهلاك الكهرباء؟</value>
+  </data>
+  <data name="Literal17Resource.Text" xml:space="preserve">
+    <value> إلغاء</value>
+  </data>
+  <data name="Literal1Resource.Text" xml:space="preserve">
+    <value>القيمة القديمة</value>
+  </data>
+  <data name="Literal2Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal3Resource.Text" xml:space="preserve">
+    <value>القيمة الجديدة</value>
+  </data>
+  <data name="Literal4Resource.Text" xml:space="preserve">
+    <value>أدخل رقمًا عشريًا صالحًا (مثال : 14,123)</value>
+  </data>
+  <data name="Literal5Resource.Text" xml:space="preserve">
+    <value> إلغاء</value>
+  </data>
+  <data name="Literal6Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal7Resource.Text" xml:space="preserve">
+    <value>النوع القديم</value>
+  </data>
+  <data name="Literal8Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal9Resource.Text" xml:space="preserve">
+    <value>نوعية إستهلاك الكهرباء</value>
+  </data>
+  <data name="LiteralResource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal0Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal100Resource.Text" xml:space="preserve">
+    <value>نشاط الزبون</value>
+  </data>
+  <data name="Literal110Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal120Resource.Text" xml:space="preserve">
+    <value>الاستعمال</value>
+  </data>
+  <data name="Literal130Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal140Resource.Text" xml:space="preserve">
+    <value>أرقام فقط!</value>
+  </data>
+  <data name="Literal150Resource.Text" xml:space="preserve">
+    <value>رقم وصل الطلبية</value>
+  </data>
+  <data name="Literal160Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal170Resource.Text" xml:space="preserve">
+    <value>أدخل رقمًا عشريًا صالحًا (exp: 14.123)</value>
+  </data>
+  <data name="Literal18Resource.Text" xml:space="preserve">
+    <value>الكمية بالطن</value>
+  </data>
+  <data name="Literal19Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal200Resource.Text" xml:space="preserve">
+    <value>أضف عملية بيع منجزة</value>
+  </data>
+  <data name="Literal20Resource.Text" xml:space="preserve">
+    <value>أرقام فقط!</value>
+  </data>
+  <data name="Literal21Resource.Text" xml:space="preserve">
+    <value>رقم الفاتورة</value>
+  </data>
+  <data name="Literal22Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal23Resource.Text" xml:space="preserve">
+    <value>رقم وصل التسليم</value>
+  </data>
+  <data name="Literal24Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal25Resource.Text" xml:space="preserve">
+    <value>تاريخ البيع</value>
+  </data>
+  <data name="Literal26Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal27Resource.Text" xml:space="preserve">
+    <value>سند الأداء</value>
+  </data>
+  <data name="Literal28Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal29Resource.Text" xml:space="preserve">
+    <value> أرقام فقط!</value>
+  </data>
+  <data name="Literal300Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal30Resource.Text" xml:space="preserve">
+    <value>رقم سند الأداء</value>
+  </data>
+  <data name="Literal31Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal32Resource.Text" xml:space="preserve">
+    <value>تاريخ الأداء</value>
+  </data>
+  <data name="Literal33Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal34Resource.Text" xml:space="preserve">
+    <value>رقم الدفعة</value>
+  </data>
+  <data name="Literal35Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal36Resource.Text" xml:space="preserve">
+    <value>أضف الزبون</value>
+  </data>
+  <data name="Literal37Resource.Text" xml:space="preserve">
+    <value>هذا الزبون موجود بمسبقا بالقائمة، يجب أن يكون رقم التعريف الموحد للزبون غير مكرر</value>
+  </data>
+  <data name="Literal38Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal39Resource.Text" xml:space="preserve">
+    <value> أرقام فقط!</value>
+  </data>
+  <data name="Literal40Resource.Text" xml:space="preserve">
+    <value>رقم التعريف الموحد للزبون</value>
+  </data>
+  <data name="Literal41Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal42Resource.Text" xml:space="preserve">
+    <value>الزبون</value>
+  </data>
+  <data name="Literal43Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal44Resource.Text" xml:space="preserve">
+    <value>نشاط الزبون</value>
+  </data>
+  <data name="Literal45Resource.Text" xml:space="preserve">
+    <value> إلغاء</value>
+  </data>
+  <data name="Literal46Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal47Resource.Text" xml:space="preserve">
+    <value>تأكيد الحذف</value>
+  </data>
+  <data name="Literal48Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal49Resource.Text" xml:space="preserve">
+    <value>هل أنت متأكد أنك تريد حذف عملية البيع ؟</value>
+  </data>
+  <data name="Literal4Resource" xml:space="preserve">
+    <value>تسمية الكيس الصناعي</value>
+  </data>
+  <data name="Literal500Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal50Resource.Text" xml:space="preserve">
+    <value> إلغاء</value>
+  </data>
+  <data name="Literal60Resource.Text" xml:space="preserve">
+    <value>رقم التعريف الموحد للزبون</value>
+  </data>
+  <data name="Literal70Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal80Resource.Text" xml:space="preserve">
+    <value>الزبون</value>
+  </data>
+  <data name="Literal90Resource.Text" xml:space="preserve">
+    <value />
+  </data>
+</root>

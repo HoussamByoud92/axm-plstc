@@ -1,0 +1,528 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterPage.master.cs" Inherits="InternalPortal.MasterPage" %>
+
+<!DOCTYPE html>
+<!-- 
+Template Name: Metronic - Responsive Admin Dashboard Template build with Twitter Bootstrap 3.3.1
+Version: 3.6.1
+Author: KeenThemes
+Website: http://www.keenthemes.com/
+Contact: support@keenthemes.com
+Follow: www.twitter.com/keenthemes
+Like: www.facebook.com/keenthemes
+Purchase: http://themeforest.net/item/metronic-responsive-admin-dashboard-template/4021469?ref=keenthemes
+License: You must have a valid license purchased only from themeforest(the above link) in order to legally use the theme for your project.
+-->
+<!--[if IE 8]> <html lang="en" class="ie8 no-js"> <![endif]-->
+<!--[if IE 9]> <html lang="en" class="ie9 no-js"> <![endif]-->
+<!--[if !IE]><!-->
+<html lang="en">
+<!--<![endif]-->
+     <style>
+        .mycheckbox input[type='checkbox'] {
+            height: 16px;
+            width: 16px;
+        }
+        .badge badge-secondary {
+            font-size:x-small;
+            text-align:center;
+            background-clip: padding-box;
+            padding: 10px;
+            vertical-align:super;
+        }
+    </style>
+<head>
+    <meta charset="utf-8" />
+    <title>MIC SI Plastique</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8">
+    <meta content="" name="description" />
+    <meta content="" name="author" />
+
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700&subset=all" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/font-awesome/css/font-awesome.min.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/simple-line-icons/simple-line-icons.min.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap/css/bootstrap.min.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/uniform/css/uniform.default.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap-switch/css/bootstrap-switch.min.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/clockface/css/clockface.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap-datepicker/css/datepicker3.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap-timepicker/css/bootstrap-timepicker.min.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap-colorpicker/css/colorpicker.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap-daterangepicker/daterangepicker-bs3.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap-datetimepicker/css/bootstrap-datetimepicker.min.css") %>" rel="stylesheet" type="text/css" />  
+    <link href="<%= ResolveUrl("~/assets/global/plugins/bootstrap-select/bootstrap-select.min.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/select2/select2.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/plugins/datatables/plugins/bootstrap/dataTables.bootstrap.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/css/components.css") %>" id="style_components" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/global/css/plugins.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/admin/layout/css/layout.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/admin/layout/css/themes/darkblue.css") %>" id="style_color" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/assets/admin/layout/css/custom.css") %>" rel="stylesheet" type="text/css" />
+    <link href="<%= ResolveUrl("~/favicon.ico") %>" rel="shortcut icon" type="text/css" />
+     <link href="<%= ResolveUrl("~/assets/global/plugins/jquery-multi-select/css/multi-select.css") %>" rel="stylesheet" type="text/css" />
+      
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<!-- DOC: Apply "page-header-fixed-mobile" and "page-footer-fixed-mobile" class to body element to force fixed header or footer in mobile devices -->
+<!-- DOC: Apply "page-sidebar-closed" class to the body and "page-sidebar-menu-closed" class to the sidebar menu element to hide the sidebar by default -->
+<!-- DOC: Apply "page-sidebar-hide" class to the body to make the sidebar completely hidden on toggle -->
+<!-- DOC: Apply "page-sidebar-closed-hide-logo" class to the body element to make the logo hidden on sidebar toggle -->
+<!-- DOC: Apply "page-sidebar-hide" class to body element to completely hide the sidebar on sidebar toggle -->
+<!-- DOC: Apply "page-sidebar-fixed" class to have fixed sidebar -->
+<!-- DOC: Apply "page-footer-fixed" class to the body element to have fixed footer -->
+<!-- DOC: Apply "page-sidebar-reversed" class to put the sidebar on the right side -->
+<!-- DOC: Apply "page-full-width" class to the body element to have full width page without the sidebar menu -->
+<body class="page-header-fixed page-quick-sidebar-over-content page-full-width">
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+        <!-- BEGIN HEADER -->
+        <div class="page-header navbar navbar-fixed-top">
+            <!-- BEGIN HEADER INNER -->
+            <div class="page-header-inner">
+                <!-- BEGIN LOGO -->
+                <div class="page-logo" style="margin-right: 60px">
+                    <a href="<%= ResolveUrl("~/Accueil.aspx")%>" style="margin-top: 0px;">
+                        <img src="<%= ResolveUrl("~/images/mci.png")%>" alt="logo" class="logo-default" style="margin-top: 0px; max-height: 100%; width: 266px" />
+                    </a>
+                </div>
+                <!-- END LOGO -->
+                <!-- BEGIN HORIZANTAL MENU -->
+                <!-- DOC: Apply "hor-menu-light" class after the "hor-menu" class below to have a horizontal menu with white background -->
+                <!-- DOC: This is desktop version of the horizontal menu. The mobile version is defined(duplicated) sidebar menu below. So the horizontal menu has 2 seperate versions -->
+                <div class="hor-menu hor-menu-light hidden-sm hidden-xs">
+                    <ul class="nav navbar-nav">
+                        <!-- DOC: Remove data-hover="dropdown" and data-close-others="true" attributes below to disable the horizontal opening on mouse hover -->
+                        <li class="classic-menu-dropdown" id="AccueilLink">
+                            <a id="AccueilLinkA" href="<%= ResolveUrl("~/Accueil.aspx")%>">Accueil<%--<span class="selected"></span>--%>
+                            </a>
+                        </li>
+
+                        <li class="mega-menu-dropdown" id="SearchLink">
+                            <a id="SearchLinkA" data-toggle="dropdown" href="javascript:;" class="dropdown-toggle">Recherche<i class="fa fa-angle-down"></i>
+                            </a>
+                            <ul class="dropdown-menu" style="min-width: 300px;">
+                                <li>
+                                    <a href="<%= ResolveUrl("~/ActivityDeclaration/Search/DeclarationSearch.aspx")%>"><i class="fa fa-bookmark-o"></i>Déclaration de l’activité</a>
+                                </li>
+                                <li>
+                                    <a href="<%= ResolveUrl("~/LocalPurchaseAuthorization/Search/RequestSearch.aspx")%>"><i class="fa fa-bookmark-o"></i>Autorisation d'achat local</a>
+                                </li>
+                                <li>
+                                    <a href="<%= ResolveUrl("~/Registers/Search/ManufacturersAndImportersOfIndustrialBags.aspx")%>"><i class="fa fa-bookmark-o"></i>Registres des Fabricants et importateurs de sacs industriels</a>
+                                </li>
+                                <li>
+                                    <a href="<%= ResolveUrl("~/Registers/Search/PolyethyleneDistributors.aspx")%>"><i class="fa fa-bookmark-o"></i>Registres des distributeurs du polyéthylène</a>
+                                </li>
+                                <li>
+                                    <a href="<%= ResolveUrl("~/Registers/Search/PolyethyleneTransformers.aspx")%>"><i class="fa fa-bookmark-o"></i>Registres des transformateurs du polyéthylène</a>
+                                </li>
+                                <li>
+                                    <a href="<%= ResolveUrl("~/Registers/Search/PlasticWasteRecyclers.aspx")%>"><i class="fa fa-bookmark-o"></i>Registres des recycleurs des déchets plastiques</a>
+                                </li>
+                                <li>
+                                    <a href="<%= ResolveUrl("~/Registers/Search/IndustrialBagUsers.aspx")%>"><i class="fa fa-bookmark-o"></i>Registres des Utilisateurs des sacs industriels</a>
+                                </li>
+
+                            </ul>
+                        </li>
+                        <li class="mega-menu-dropdown" id="ParamsLink">
+                            <a id="ParamsLinkA" data-toggle="dropdown" href="javascript:;" class="dropdown-toggle">Paramétrage<i class="fa fa-angle-down"></i>
+                            </a>
+                            <ul class="dropdown-menu" style="min-width: 300px;">
+                                <li>
+                                    <a href="<%= ResolveUrl("~/ActivityDeclaration/Parameters/BankHoliday.aspx")%>"><i class="fa fa-bookmark-o"></i>Jours fériés</a>
+                                </li>
+                                <li>
+                                    <a href="<%= ResolveUrl("~/ActivityDeclaration/Parameters/DownloadsList.aspx")%>"><i class="fa fa-download"></i>Liste des téléchargements</a>
+                                </li>
+                                <li id="li_delegate" runat="server">
+                                    <a href="<%= ResolveUrl("~/ActivityDeclaration/Parameters/ControllersAppointment.aspx")%>"><i class="fa fa-user"></i>Designation des controlleurs</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                          <li class="mega-menu-dropdown" id="ReportsLink">
+                            <a id="ReportsLinkA" data-toggle="dropdown" href="javascript:;" class="dropdown-toggle">Rapports<i class="fa fa-angle-down"></i>
+                            </a>
+                            <ul class="dropdown-menu" style="min-width: 300px;">
+                                <li>
+                                    <a href="<%= ResolveUrl("~/Reports/DeclarationsOperateurs.aspx")%>"><i class="fa fa-bookmark-o"></i>Liste des déclarations d’activités pour les opérateurs</a>
+                                </li> 
+                                  
+                                  <li>
+                                    <a href="<%= ResolveUrl("~/Reports/DeclarationsUtilisateurs.aspx")%>"><i class="fa fa-bookmark-o"></i>Liste des déclarations d’activités pour les utilisateurs</a>
+                                </li>
+                                 <li>
+                                    <a href="<%= ResolveUrl("~/Reports/AutorisationsAchatLocal.aspx")%>"><i class="fa fa-bookmark-o"></i>Liste des autorisations d'achat local</a>
+                                </li>
+                                 <li>
+                                    <a href="<%= ResolveUrl("~/Reports/ListeSocietes.aspx")%>"><i class="fa fa-bookmark-o"></i>Liste des societés</a>
+                                </li>
+                                 <%-- <li>
+                                    <a href="<%= ResolveUrl("~/Reports/ListeRegistres.aspx")%>"><i class="fa fa-bookmark-o"></i>Liste des registres</a>
+                                </li>--%>
+                                 <li>
+                                    <a href="<%= ResolveUrl("~/Reports/RepartitionSocietes.aspx")%>"><i class="fa fa-bookmark-o"></i>Répartition des societés</a>
+                                </li>
+                                 <li>
+                                    <a href="<%= ResolveUrl("~/Reports/RepartitionDeclaration.aspx")%>"><i class="fa fa-bookmark-o"></i>Répartition des déclarations</a>
+                                </li>
+                                 <li>
+                                    <a href="<%= ResolveUrl("~/Reports/RepartitionAutorisation.aspx")%>"><i class="fa fa-bookmark-o"></i>Répartition des autorisations</a>
+                                </li>
+                                 <li>
+                                    <a href="<%= ResolveUrl("~/Graphes/SocietesDeclarer.aspx")%>"><i class="fa fa-bookmark-o"></i>Sociétés déclarées par régions</a>
+                                </li> 
+                                 <li>
+                                    <a href="<%= ResolveUrl("~/Graphes/SocietesAutoriser.aspx")%>"><i class="fa fa-bookmark-o"></i>Sociétés autorisées par régions</a>
+                                </li> 
+                                 <li>
+                                    <a href="<%= ResolveUrl("~/Graphes/SocietesSuspendu.aspx")%>"><i class="fa fa-bookmark-o"></i>Sociétés suspendues par régions</a>
+                                </li> 
+                            </ul>
+                        </li>
+
+                           <li class="mega-menu-dropdown" id="ParamsUsers" runat="server" visible="false">
+                            <a id="ParamsLinkAdministrateur"  data-toggle="dropdown" href="javascript:;" class="dropdown-toggle">Annuaire<i class="fa fa-angle-down"></i>
+                            </a>
+                            <ul class="dropdown-menu" style="min-width: 300px;">
+                                <li>
+                                    <a href="<%= ResolveUrl("~/Collaborateur.aspx")%>"><i class="fa fa-bookmark-o"></i>Collaborateurs</a>
+                                </li>
+                                <li>
+                                    <a href="<%= ResolveUrl("~/RolesCollaborateurs.aspx")%>"><i class="fa fa-download"></i>Rôles par Collaborateurs</a>
+                                </li>
+                                <li id="li1" runat="server">
+                                    <a href="<%= ResolveUrl("~/DeclarantFrm.aspx")%>"><i class="fa fa-user"></i>Déclarants</a>
+                                </li>
+                            </ul>
+                        </li>
+<%--
+                         <li class="mega-menu-dropdown" id="GraphesLink">
+                            <a id="GraphesLinkA" data-toggle="dropdown" href="javascript:;" class="dropdown-toggle">Graphes<i class="fa fa-angle-down"></i>
+                            </a>
+                            <ul class="dropdown-menu" style="min-width: 300px;">
+                                <li>
+                                    <a href="<%= ResolveUrl("~/Graphes/SocietesDeclarer.aspx")%>"><i class="fa fa-bookmark-o"></i>Sociétés déclarées par régions</a>
+                                </li> 
+                                 <li>
+                                    <a href="<%= ResolveUrl("~/Graphes/SocietesAutoriser.aspx")%>"><i class="fa fa-bookmark-o"></i>Sociétés autorisées par régions</a>
+                                </li> 
+                                 <li>
+                                    <a href="<%= ResolveUrl("~/Graphes/SocietesSuspendu.aspx")%>"><i class="fa fa-bookmark-o"></i>Sociétés suspendues par régions</a>
+                                </li> 
+                            </ul>
+                        </li>--%>
+                    </ul>
+                </div>
+                <!-- END HORIZANTAL MENU -->
+
+                <!-- BEGIN RESPONSIVE MENU TOGGLER -->
+                <a href="javascript:;" class="menu-toggler responsive-toggler" data-toggle="collapse" data-target=".navbar-collapse"></a>
+                <!-- END RESPONSIVE MENU TOGGLER -->
+                <!-- BEGIN TOP NAVIGATION MENU -->
+                <div class="top-menu">
+                    <ul class="nav navbar-nav pull-right">
+                        <!-- BEGIN USER LOGIN DROPDOWN -->
+                        <!-- DOC: Apply "dropdown-dark" class after below "dropdown-extended" to change the dropdown styte -->
+                        <li class="dropdown dropdown-user">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" data-hover="dropdown" data-close-others="true">
+                                <%--<img alt="" class="img-circle" src="../assets/admin/layout/img/avatar3_small.jpg" />--%>
+                                <img alt="" class="img-circle" src="<%= ResolveUrl("~/images/ProfilPicture.jpg")%>" />
+                                <span class="username username-hide-on-mobile" runat="server" id="span_UserName">Nick </span>
+                                <i class="fa fa-angle-down"></i>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-default">
+                                <li>
+                                    <a href="../MyProfile.aspx">
+                                        <i class="icon-user"></i>Mon Profil </a>
+                                </li>
+                                <li class="divider"></li>
+                                <li>
+                                    <a href="<%= ResolveUrl("~/Login.aspx")%>">
+                                        <i class="icon-key"></i>Se déconnecter </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <!-- END USER LOGIN DROPDOWN -->
+                    </ul>
+                </div>
+                <!-- END TOP NAVIGATION MENU -->
+            </div>
+            <!-- END HEADER INNER -->
+        </div>
+        <!-- END HEADER -->
+        <div class="clearfix">
+        </div>
+        <!-- BEGIN CONTAINER -->
+        <div class="page-container">
+            <!-- BEGIN SIDEBAR -->
+            <div class="page-sidebar-wrapper">
+                <!-- BEGIN HORIZONTAL RESPONSIVE MENU -->
+                <!-- DOC: Set data-auto-scroll="false" to disable the sidebar from auto scrolling/focusing -->
+                <!-- DOC: Change data-auto-speed="200" to adjust the sub menu slide up/down speed -->
+                <div class="page-sidebar navbar-collapse collapse">
+                    <ul class="page-sidebar-menu" data-slide-speed="200" data-auto-scroll="true">
+                        <!-- DOC: To remove the search box from the sidebar you just need to completely remove the below "sidebar-search-wrapper" LI element -->
+                        <!-- DOC: This is mobile version of the horizontal menu. The desktop version is defined(duplicated) in the header above -->
+                        <li class="active">
+                            <a href="index.html">Dashboard <span class="selected"></span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- END HORIZONTAL RESPONSIVE MENU -->
+            </div>
+            <!-- END SIDEBAR -->
+            <!-- BEGIN CONTENT -->
+            <div class="page-content-wrapper">
+                <div class="page-content">
+                    <!-- BEGIN SAMPLE PORTLET CONFIGURATION MODAL FORM-->
+                    <div class="modal fade" id="portlet-config" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true"></button>
+                                    <h4 class="modal-title">Modal title</h4>
+                                </div>
+                                <div class="modal-body">
+                                    Widget settings form goes here
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn blue">Save changes</button>
+                                    <button type="button" class="btn default" data-dismiss="modal">Close</button>
+                                </div>
+                            </div>
+                            <!-- /.modal-content -->
+                        </div>
+                        <!-- /.modal-dialog -->
+                    </div>
+                    <!-- /.modal -->
+                    <!-- END SAMPLE PORTLET CONFIGURATION MODAL FORM-->
+
+                    <!-- BEGIN PAGE HEADER-->
+                    <asp:ContentPlaceHolder ID="ContentPlace_PageTitle" runat="server">
+                    </asp:ContentPlaceHolder>
+                    <div class="page-bar">
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder_Breadcrumb" runat="server">
+                        </asp:ContentPlaceHolder>
+                        <div class="page-toolbar">
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder_Toolbar" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </div>
+                    </div>
+                    <!-- END PAGE HEADER-->
+                    <!-- BEGIN PAGE CONTENT-->
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder_PAGECONTENT" runat="server">
+                        <%-- <div class="row margin-bottom-20">
+                        <div class="col-md-12">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6">
+                        </div>
+                        <div class="col-md-6">
+                        </div>
+                    </div>--%>
+                    </asp:ContentPlaceHolder>
+                    <!-- END PAGE CONTENT-->
+                </div>
+            </div>
+            <!-- END CONTENT -->
+
+        </div>
+        <!-- END CONTAINER -->
+        <!-- BEGIN FOOTER -->
+        <div class="page-footer">
+            <div class="page-footer-inner">
+                2024 &copy; MIC SI PLASTIQUE.
+            </div>
+            <div class="scroll-to-top">
+                <i class="icon-arrow-up"></i>
+            </div>
+        </div>
+        <!-- END FOOTER -->
+        <!-- BEGIN JAVASCRIPTS(Load javascripts at bottom, this will reduce page load time) -->
+        <!-- BEGIN CORE PLUGINS -->
+        <!--[if lt IE 9]>
+<script src="../assets/global/plugins/respond.min.js"></script>
+<script src="../assets/global/plugins/excanvas.min.js"></script> 
+<![endif]-->
+        <div class="modal fade"  style="height:600px" id="basicModal" tabindex="-1" role="dialog" aria-labelledby="basicModal" aria-hidden="true" data-backdrop="static">
+            <div class="modal-dialog"  >
+                <div class="modal-content"   >
+                    <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal" aria-hidden="true">X</button>
+                        <h4 class="modal-title" id="ModalTitle">Information</h4>
+                    </div>
+                    <div class="modal-body" style="text-align: center;height:100%">
+                        <img id="ModaleImage" alt="Sorry" src="" />
+                        <h3 id="ModaleMessage">!</h3>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-default buttonClosePopup" data-dismiss="modal" style="float: left" formnovalidate="formnovalidate">Fermer</button>
+                        <button type="button" class="btn btn-primary buttonRedirectPopup" formnovalidate="formnovalidate">Sauvegarder</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <script src="<%= ResolveUrl("~/assets/global/plugins/jquery.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/jquery-migrate.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/jquery-ui/jquery-ui-1.10.3.custom.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap/js/bootstrap.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-hover-dropdown/bootstrap-hover-dropdown.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/jquery-slimscroll/jquery.slimscroll.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/jquery.blockui.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/jquery.cokie.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/uniform/jquery.uniform.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-switch/js/bootstrap-switch.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-datepicker/js/bootstrap-datepicker.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-timepicker/js/bootstrap-timepicker.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/clockface/js/clockface.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-daterangepicker/moment.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-daterangepicker/daterangepicker.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-colorpicker/js/bootstrap-colorpicker.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-datetimepicker/js/bootstrap-datetimepicker.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/select2/select2.min.js") %>" type="text/javascript"></script>
+          <script src="<%= ResolveUrl("~/assets/global/plugins/bootstrap-select/bootstrap-select.min.js") %>" type="text/javascript"></script>
+          <script src="<%= ResolveUrl("~/assets/global/plugins/jquery-multi-select/js/jquery.multi-select.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/datatables/media/js/jquery.dataTables.min.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/plugins/datatables/plugins/bootstrap/dataTables.bootstrap.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/global/scripts/metronic.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/admin/layout/scripts/layout.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/admin/layout/scripts/quick-sidebar.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/admin/layout/scripts/demo.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/assets/admin/pages/scripts/table-managed.js") %>" type="text/javascript"></script>
+        <script src="<%= ResolveUrl("~/awesome") %>" type="text/javascript"></script>
+
+       
+        <script>
+            jQuery(document).ready(function () {
+                Metronic.init(); // init metronic core components
+                Layout.init(); // init current layout
+                QuickSidebar.init(); // init quick sidebar
+                Demo.init(); // init demo features
+                // ComponentsPickers.init();
+            });
+        </script>
+        <!-- END JAVASCRIPTS -->
+        <script type="text/javascript">
+            function AssignTitleAndMessage(t, m, i, b) {
+                $('#ModalTitle').html(t);
+                $('#ModaleMessage').text(m);
+                switch (i) {
+                    case 'Error': $('#ModaleImage').attr("src", "<%= ResolveUrl("~/images/error.png")%>"); break;
+                    case 'Tip': $('#ModaleImage').attr("src", "<%= ResolveUrl("~/images/tip.png")%>"); break;
+                    case 'Success': $('#ModaleImage').attr("src", "<%= ResolveUrl("~/images/Success.jpg")%>"); break;
+                    default: $('#ModaleImage').css('visibility', 'hidden');
+                }
+                if (b != null) $('button.buttonRedirectPopup').text(b);
+            }
+
+            function ShowInformationPopup(t, m, i, b, l) {
+                AssignTitleAndMessage(t, m, i, b);
+
+                $('.buttonClosePopup').css('visibility', '');
+
+                if (l != null) {
+                    $('.buttonRedirectPopup').css('visibility', '');
+                    $('.buttonRedirectPopup').click(function () {
+                        window.location = l;
+                    });
+                }
+                else $('.buttonRedirectPopup').css('visibility', 'hidden');
+
+                $('#basicModal').modal();
+            }
+
+            function ShowRedirectionPopup(t, m, i, b, l) {
+                AssignTitleAndMessage(t, m, i, b);
+
+                $('.buttonClosePopup').css('visibility', 'hidden');
+                $('button.close').css('visibility', 'hidden');
+
+                $('.buttonRedirectPopup').css('visibility', '');
+                $('.buttonRedirectPopup').click(function () {
+                    window.location = l;
+                });
+
+                $('#basicModal').modal();
+
+                $("#basicModal").unbind();
+            }
+
+            $(document).ready(function () {
+                if (location.pathname.indexOf("Accueil.aspx") > -1) {
+                    $('#AccueilLink').addClass("active");
+                    $('#AccueilLinkA').append("<span class='selected'></span>")
+                }
+                else if (location.pathname.indexOf("ImportersDistributorsOfPlasticRM.aspx") > -1 || location.pathname.indexOf("ImportersExportersOfPlasticBags.aspx") > -1 || location.pathname.indexOf("IndustrialPlasticBagsUsers.aspx") > -1 || location.pathname.indexOf("PlasticRecyclers.aspx") > -1 || location.pathname.indexOf("PlasticRMTransformers.aspx") > -1) {
+                    $('#ActivityDeclarationLink').addClass("active");
+                    $('#ActivityDeclarationLinkA').append("<span class='selected'></span>");
+                }
+                else if (location.pathname.indexOf("Search.aspx") > -1) {
+                    $('#SearchLink').addClass("active");
+                    $('#SearchLinkA').append("<span class='selected'></span>");
+                }
+                else if (location.pathname.indexOf("Registers") > -1) {
+                    $('#RegisterLink').addClass("active");
+                    $('#RegisterLinkA').append("<span class='selected'></span>");
+                }
+
+            });
+
+            function StartingRequest() {
+
+                Metronic.blockUI({
+                    boxed: true, message: 'Traitement en cours...'
+                });
+            }
+            function FinishedDownloadingPage() {
+                $('.date-picker').datepicker({
+                    rtl: Metronic.isRTL(),
+                    autoclose: true,
+                    language: 'fr'
+                });
+
+                Metronic.unblockUI();
+            }
+            //Sys.Application.add_init(function () {
+            //    Sys.WebForms
+            //        .PageRequestManager
+            //        .getInstance()
+            //        .add_beginRequest(StartingRequest)
+            //});
+            Sys.WebForms.PageRequestManager.getInstance().add_beginRequest(StartingRequest);
+            Sys.WebForms.PageRequestManager.getInstance().add_pageLoaded(FinishedDownloadingPage);
+
+            function AfficherPdf() {
+
+                window.open('../AfficherPDF.aspx', '_blank');
+
+            }
+
+
+            function endRequest(sender, args) {
+                $('select.select2me').select2({
+                    placeholder: "Select",
+                    allowClear: true
+                });
+                $.unblockUI();
+            }
+            function endRequest() {
+                $('select.select2me').select2({
+                    placeholder: "Select",
+                    allowClear: true
+                });
+                $.unblockUI();
+            }
+        </script>
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder_Footer" runat="server">
+        </asp:ContentPlaceHolder>
+    </form>
+</body>
+</html>

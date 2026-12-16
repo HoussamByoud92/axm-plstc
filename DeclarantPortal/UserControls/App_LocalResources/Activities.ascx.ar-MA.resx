@@ -1,0 +1,828 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BoundFieldResource1.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource1.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource1.HeaderText" xml:space="preserve">
+    <value>نوع وتسمية الأكياس الصناعية المستوردة</value>
+  </data>
+  <data name="BoundFieldResource10.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource10.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource10.HeaderText" xml:space="preserve">
+    <value> نشاط الآلة</value>
+  </data>
+  <data name="BoundFieldResource11.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource11.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource11.HeaderText" xml:space="preserve">
+    <value> رقم تسلسلي</value>
+  </data>
+  <data name="BoundFieldResource12.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource12.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource12.HeaderText" xml:space="preserve">
+    <value>القدرة اليومية (بالأطنان) </value>
+  </data>
+  <data name="BoundFieldResource13.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource13.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource13.HeaderText" xml:space="preserve">
+    <value>منتج</value>
+  </data>
+  <data name="BoundFieldResource14.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource14.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource14.HeaderText" xml:space="preserve">
+    <value> وصف المنتج المصنع</value>
+  </data>
+  <data name="BoundFieldResource15.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource15.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource15.HeaderText" xml:space="preserve">
+    <value>نوع وتسمية الأكياس الصناعية المستوردة</value>
+  </data>
+  <data name="BoundFieldResource16.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource16.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource16.HeaderText" xml:space="preserve">
+    <value>الاستعمال</value>
+  </data>
+  <data name="BoundFieldResource17.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource17.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource17.HeaderText" xml:space="preserve">
+    <value>نوع وتسمية الأكياس الصناعية المصدرة</value>
+  </data>
+  <data name="BoundFieldResource18.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource18.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource18.HeaderText" xml:space="preserve">
+    <value>الاستعمال</value>
+  </data>
+  <data name="BoundFieldResource19.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource19.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource19.HeaderText" xml:space="preserve">
+    <value>استعمال الآلية</value>
+  </data>
+  <data name="BoundFieldResource2.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource2.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource2.HeaderText" xml:space="preserve">
+    <value>الاستعمال</value>
+  </data>
+  <data name="BoundFieldResource20.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource20.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource20.HeaderText" xml:space="preserve">
+    <value> رقم تسلسلي</value>
+  </data>
+  <data name="BoundFieldResource21.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource21.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource21.HeaderText" xml:space="preserve">
+    <value>القدرة اليومية (بالأطنان) </value>
+  </data>
+  <data name="BoundFieldResource22.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource22.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource22.HeaderText" xml:space="preserve">
+    <value>منتج</value>
+  </data>
+  <data name="BoundFieldResource23.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource23.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource23.HeaderText" xml:space="preserve">
+    <value> وصف المنتج المصنع</value>
+  </data>
+  <data name="BoundFieldResource24.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource24.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource24.HeaderText" xml:space="preserve">
+    <value>استعمال الآلية</value>
+  </data>
+  <data name="BoundFieldResource25.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource25.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource25.HeaderText" xml:space="preserve">
+    <value> رقم تسلسلي</value>
+  </data>
+  <data name="BoundFieldResource26.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource26.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource26.HeaderText" xml:space="preserve">
+    <value>القدرة اليومية (بالأطنان) </value>
+  </data>
+  <data name="BoundFieldResource27.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource27.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource27.HeaderText" xml:space="preserve">
+    <value>منتج</value>
+  </data>
+  <data name="BoundFieldResource28.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource28.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource28.HeaderText" xml:space="preserve">
+    <value> وصف المنتج المصنع</value>
+  </data>
+  <data name="BoundFieldResource29.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource29.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource29.HeaderText" xml:space="preserve">
+    <value>نوع وتسمية الأكياس الصناعية المستوردة</value>
+  </data>
+  <data name="BoundFieldResource3.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource3.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource3.HeaderText" xml:space="preserve">
+    <value>نوع وتسمية الأكياس الصناعية المصدرة</value>
+  </data>
+  <data name="BoundFieldResource30.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource30.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource30.HeaderText" xml:space="preserve">
+    <value>الاستعمال</value>
+  </data>
+  <data name="BoundFieldResource31.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource31.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource31.HeaderText" xml:space="preserve">
+    <value>نوع وتسمية الأكياس الصناعية المصدرة</value>
+  </data>
+  <data name="BoundFieldResource32.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource32.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource32.HeaderText" xml:space="preserve">
+    <value>الاستعمال</value>
+  </data>
+  <data name="BoundFieldResource33.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource33.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource33.HeaderText" xml:space="preserve">
+    <value>استعمال الآلية</value>
+  </data>
+  <data name="BoundFieldResource34.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource34.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource34.HeaderText" xml:space="preserve">
+    <value> رقم تسلسلي</value>
+  </data>
+  <data name="BoundFieldResource35.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource35.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource35.HeaderText" xml:space="preserve">
+    <value>القدرة اليومية (بالأطنان) </value>
+  </data>
+  <data name="BoundFieldResource36.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource36.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource36.HeaderText" xml:space="preserve">
+    <value>منتج</value>
+  </data>
+  <data name="BoundFieldResource37.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource37.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource37.HeaderText" xml:space="preserve">
+    <value> وصف المنتج المصنع</value>
+  </data>
+  <data name="BoundFieldResource38.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource38.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource38.HeaderText" xml:space="preserve">
+    <value>استعمال الآلية</value>
+  </data>
+  <data name="BoundFieldResource39.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource39.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource39.HeaderText" xml:space="preserve">
+    <value> رقم تسلسلي</value>
+  </data>
+  <data name="BoundFieldResource4.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource4.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource4.HeaderText" xml:space="preserve">
+    <value>الاستعمال</value>
+  </data>
+  <data name="BoundFieldResource40.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource40.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource40.HeaderText" xml:space="preserve">
+    <value>القدرة اليومية (بالأطنان) </value>
+  </data>
+  <data name="BoundFieldResource41.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource41.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource41.HeaderText" xml:space="preserve">
+    <value>منتج</value>
+  </data>
+  <data name="BoundFieldResource42.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource42.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource42.HeaderText" xml:space="preserve">
+    <value> وصف المنتج المصنع</value>
+  </data>
+  <data name="BoundFieldResource5.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource5.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource5.HeaderText" xml:space="preserve">
+    <value>استعمال الآلية</value>
+  </data>
+  <data name="BoundFieldResource6.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource6.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource6.HeaderText" xml:space="preserve">
+    <value> رقم تسلسلي</value>
+  </data>
+  <data name="BoundFieldResource7.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource7.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource7.HeaderText" xml:space="preserve">
+    <value>القدرة اليومية (بالأطنان) </value>
+  </data>
+  <data name="BoundFieldResource8.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource8.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource8.HeaderText" xml:space="preserve">
+    <value>منتج</value>
+  </data>
+  <data name="BoundFieldResource9.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource9.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource9.HeaderText" xml:space="preserve">
+    <value> وصف المنتج المصنع</value>
+  </data>
+  <data name="GridView_ExporterActivity_CompareResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ExporterActivity_CompareResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_ExporterActivity_CompareResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ExporterActivity_CurrentResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ExporterActivity_CurrentResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_ExporterActivity_CurrentResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ExporterActivityResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ExporterActivityResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_ExporterActivityResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ImporterActivity_CompareResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ImporterActivity_CompareResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_ImporterActivity_CompareResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ImporterActivity_CurrentResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ImporterActivity_CurrentResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_ImporterActivity_CurrentResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ImporterActivityResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ImporterActivityResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_ImporterActivityResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ManufacturedProduct_CompareResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ManufacturedProduct_CompareResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_ManufacturedProduct_CompareResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ManufacturedProduct_CurrentResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ManufacturedProduct_CurrentResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_ManufacturedProduct_CurrentResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ManufacturedProduct_Transformer_CompareResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ManufacturedProduct_Transformer_CompareResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_ManufacturedProduct_Transformer_CompareResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ManufacturedProduct_Transformer_CurrentResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ManufacturedProduct_Transformer_CurrentResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_ManufacturedProduct_Transformer_CurrentResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ManufacturedProduct_TransformerResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ManufacturedProduct_TransformerResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_ManufacturedProduct_TransformerResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ManufacturedProductResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_ManufacturedProductResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_ManufacturedProductResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_MechanismHangar_CompareResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_MechanismHangar_CompareResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_MechanismHangar_CompareResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_MechanismHangar_CurrentResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_MechanismHangar_CurrentResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_MechanismHangar_CurrentResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_MechanismHangar_Transformer_CompareResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_MechanismHangar_Transformer_CompareResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_MechanismHangar_Transformer_CompareResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_MechanismHangar_Transformer_CurrentResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_MechanismHangar_Transformer_CurrentResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_MechanismHangar_Transformer_CurrentResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_MechanismHangar_TransformerResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_MechanismHangar_TransformerResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_MechanismHangar_TransformerResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_MechanismHangarResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GridView_MechanismHangarResource1.EmptyDataText" xml:space="preserve">
+    <value> لا توجد اي معلومات</value>
+  </data>
+  <data name="GridView_MechanismHangarResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Literal10Resource1.Text" xml:space="preserve">
+    <value>النشاط المعلن</value>
+  </data>
+  <data name="Literal11Resource1.Text" xml:space="preserve">
+    <value> نشاط الشركة</value>
+  </data>
+  <data name="Literal12Resource1.Text" xml:space="preserve">
+    <value>استيراد الأكياس الصناعية</value>
+  </data>
+  <data name="Literal13Resource1.Text" xml:space="preserve">
+    <value>تصدير الأكياس الصناعية</value>
+  </data>
+  <data name="Literal14Resource1.Text" xml:space="preserve">
+    <value> الالة</value>
+  </data>
+  <data name="Literal15Resource1.Text" xml:space="preserve">
+    <value>منتجات مصنعة</value>
+  </data>
+  <data name="Literal16Resource1.Text" xml:space="preserve">
+    <value> الالة</value>
+  </data>
+  <data name="Literal17Resource1.Text" xml:space="preserve">
+    <value>منتجات مصنعة</value>
+  </data>
+  <data name="Literal18Resource1.Text" xml:space="preserve">
+    <value>النشاط المعلن</value>
+  </data>
+  <data name="Literal19Resource1.Text" xml:space="preserve">
+    <value> نشاط الشركة</value>
+  </data>
+  <data name="Literal1Resource1.Text" xml:space="preserve">
+    <value> النشاط قبل التعديل</value>
+  </data>
+  <data name="Literal20Resource1.Text" xml:space="preserve">
+    <value>استيراد الأكياس الصناعية</value>
+  </data>
+  <data name="Literal21Resource1.Text" xml:space="preserve">
+    <value>تصدير الأكياس الصناعية</value>
+  </data>
+  <data name="Literal22Resource1.Text" xml:space="preserve">
+    <value> الالة</value>
+  </data>
+  <data name="Literal23Resource1.Text" xml:space="preserve">
+    <value>منتجات مصنعة</value>
+  </data>
+  <data name="Literal24Resource1.Text" xml:space="preserve">
+    <value> الالة</value>
+  </data>
+  <data name="Literal25Resource1.Text" xml:space="preserve">
+    <value>منتجات مصنعة</value>
+  </data>
+  <data name="Literal2Resource1.Text" xml:space="preserve">
+    <value> نشاط الشركة</value>
+  </data>
+  <data name="Literal3Resource1.Text" xml:space="preserve">
+    <value>استيراد الأكياس الصناعية</value>
+  </data>
+  <data name="Literal4Resource1.Text" xml:space="preserve">
+    <value>تصدير الأكياس الصناعية</value>
+  </data>
+  <data name="Literal5Resource1.Text" xml:space="preserve">
+    <value>النشاط المعلن</value>
+  </data>
+  <data name="Literal6Resource1.Text" xml:space="preserve">
+    <value> الالة</value>
+  </data>
+  <data name="Literal7Resource1.Text" xml:space="preserve">
+    <value>منتجات مصنعة</value>
+  </data>
+  <data name="Literal8Resource1.Text" xml:space="preserve">
+    <value> الالة</value>
+  </data>
+  <data name="Literal9Resource1.Text" xml:space="preserve">
+    <value>منتجات مصنعة</value>
+  </data>
+  <data name="LiteralResource1.Text" xml:space="preserve">
+    <value> النشاط</value>
+  </data>
+  <data name="TemplateFieldResource1.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource1.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource1.HeaderText" xml:space="preserve">
+    <value>نوع المادة المستخدمة</value>
+  </data>
+  <data name="TemplateFieldResource2.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource2.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource2.HeaderText" xml:space="preserve">
+    <value>نوع المادة المستخدمة</value>
+  </data>
+  <data name="TemplateFieldResource3.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource3.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource3.HeaderText" xml:space="preserve">
+    <value>نوع المادة المستخدمة</value>
+  </data>
+  <data name="TemplateFieldResource4.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource4.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource4.HeaderText" xml:space="preserve">
+    <value>نوع المادة المستخدمة</value>
+  </data>
+  <data name="TemplateFieldResource5.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource5.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource5.HeaderText" xml:space="preserve">
+    <value>نوع المادة المستخدمة</value>
+  </data>
+  <data name="TemplateFieldResource6.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource6.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource6.HeaderText" xml:space="preserve">
+    <value>نوع المادة المستخدمة</value>
+  </data>
+  <data name="TextBox_PrimaryActivityOfCompanyCompareResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_PrimaryActivityOfCompanyCompareResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_PrimaryActivityOfCompanyCurrentResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_PrimaryActivityOfCompanyCurrentResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_PrimaryActivityOfCompanyResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_PrimaryActivityOfCompanyResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_SecondaryActivityOfCompanyCompareResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_SecondaryActivityOfCompanyCompareResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_SecondaryActivityOfCompanyCurrentResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_SecondaryActivityOfCompanyCurrentResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_SecondaryActivityOfCompanyResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TextBox_SecondaryActivityOfCompanyResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+</root>

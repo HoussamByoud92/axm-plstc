@@ -1,0 +1,380 @@
+﻿<%@ Control Language="C#" AutoEventWireup="true" CodeBehind="MonitoringLocalPurchasesForPlasticWastes.ascx.cs" Inherits="DeclarantPortal.UserControls.PlasticRecyclers.MonitoringLocalPurchasesForPlasticWastes" %>
+<asp:UpdatePanel ID="UpdatePanel_Global" runat="server" UpdateMode="Conditional" ChildrenAsTriggers="False">
+    <Triggers>
+        <asp:PostBackTrigger ControlID="LinkButton_Save" />
+        <asp:PostBackTrigger ControlID="DropDownList_Year" />
+        <asp:PostBackTrigger ControlID="DropDownList_Operator" />
+        <asp:PostBackTrigger ControlID="LinkButton_ConfirmDelete" />
+    </Triggers>
+    <ContentTemplate>
+        <style>
+            .AddIcone {
+                background: url(../assets/global/img/accordion-plusminus.png) no-repeat !important;
+                background-position: right -19px;
+                margin-right: 15px;
+            }
+        </style>
+        <div class="note note-info" style="background-color: #d9eaf445;">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <asp:DropDownList runat="server" ID="DropDownList_Year" placeholder="Années" OnSelectedIndexChanged="DropDownList_Year_SelectedIndexChanged" AutoPostBack="True" CssClass="form-control" meta:resourcekey="DropDownList_YearResource1">
+                            </asp:DropDownList>
+                        </div>
+                        <div class="col-md-5">
+                            <asp:DropDownList runat="server" ID="DropDownList_Operator" placeholder="Déclarations" OnSelectedIndexChanged="DropDownList_Operator_SelectedIndexChanged" AutoPostBack="True" AppendDataBoundItems="True" CssClass="form-control" meta:resourcekey="DropDownList_OperatorResource1">
+                                <asp:ListItem Value="-1" meta:resourcekey="ListItemResource1">--Déclaration concerné | التصريح المعني--</asp:ListItem>
+                            </asp:DropDownList>
+                        </div>
+                        <div class="clearfix">
+                            <asp:LinkButton ID="LinkButton_Search" Visible="False" runat="server" ToolTip="Rechercher | بحث" CssClass="btn btn-icon-only grey-cascade" meta:resourcekey="LinkButton_SearchResource1">
+                         <i class="fa fa-search"></i>
+                            </asp:LinkButton>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br />
+        <asp:GridView runat="server" ID="GridView_Declarations" ShowHeaderWhenEmpty="True" AutoGenerateColumns="False" EmptyDataText="Aucune information à afficher | لا توجد معلومات للعرض"
+            CssClass="table table-striped table-bordered table-advance table-hover" OnRowCommand="GridView_Declarations_RowCommand" DataKeyNames="Id" BackColor="White" AllowPaging="True" meta:resourcekey="GridView_DeclarationsResource1">
+            <Columns>
+                <asp:TemplateField HeaderText="N° lot | رقم الشحنة" meta:resourcekey="TemplateFieldResource1">
+                    <ItemTemplate>
+                        <%#Eval("DeliveryNumber") %>
+                    </ItemTemplate>
+                    <ItemStyle CssClass="removeRightPadding" />
+                </asp:TemplateField>
+                <asp:TemplateField HeaderText="Fournisseur | المزود" meta:resourcekey="TemplateFieldResource2">
+                    <ItemTemplate>
+                        <%#Eval("Supplier") %>
+                    </ItemTemplate>
+                    <ItemStyle CssClass="removeRightPadding" />
+                </asp:TemplateField>
+                <asp:TemplateField HeaderText="Type des déchets | نوعية النفايات" meta:resourcekey="TemplateFieldResource3">
+                    <ItemTemplate>
+                        <%#Eval("PlasticWaste.CompoundName") %>
+                    </ItemTemplate>
+                    <ItemStyle CssClass="removeRightPadding" />
+                </asp:TemplateField>
+                <asp:TemplateField HeaderText="Applications techniques | التطبيقات التقنية" meta:resourcekey="TemplateFieldResource4">
+                    <ItemTemplate>
+                        <%#Eval("TechnicalApplication.CompoundName") %>
+                    </ItemTemplate>
+                    <ItemStyle CssClass="removeRightPadding" />
+                </asp:TemplateField>
+                <asp:TemplateField HeaderText="N° Facture | رقم الفاتورة" meta:resourcekey="TemplateFieldResource5">
+                    <ItemTemplate>
+                        <%#Eval("InvoiceNumber") %>
+                    </ItemTemplate>
+                    <ItemStyle CssClass="removeRightPadding" />
+                </asp:TemplateField>
+                <asp:TemplateField HeaderText="N° Reçu de livraison | رقم وصل التسليم" meta:resourcekey="TemplateFieldResource6">
+                    <ItemTemplate>
+                        <%#Eval("DeliveryReceiptNumber") %>
+                    </ItemTemplate>
+                    <ItemStyle CssClass="removeRightPadding" />
+                </asp:TemplateField>
+                <asp:TemplateField HeaderText="Date achat | تاريخ الاقتناء" meta:resourcekey="TemplateFieldResource7">
+                    <ItemTemplate>
+                        <%#Eval("PurchaseDate", "{0:d}") %>
+                    </ItemTemplate>
+                    <ItemStyle CssClass="removeRightPadding" />
+                </asp:TemplateField>
+                <asp:TemplateField HeaderText="Moyen de paiement | سند الأداء" meta:resourcekey="TemplateFieldResource8">
+                    <ItemTemplate>
+                        <%#Eval("PerformanceBondType.CompoundName") %>
+                    </ItemTemplate>
+                    <ItemStyle CssClass="removeRightPadding" />
+                </asp:TemplateField>
+                <asp:TemplateField HeaderText="N° de moyen de paiement | رقم سند الأداء" meta:resourcekey="TemplateFieldResource9">
+                    <ItemTemplate>
+                        <%#Eval("PerformanceBondNumber") %>
+                    </ItemTemplate>
+                    <ItemStyle CssClass="removeRightPadding" />
+                </asp:TemplateField>
+                <asp:TemplateField HeaderText="Date de paiement | تاريخ االأداء" meta:resourcekey="TemplateFieldResource10">
+                    <ItemTemplate>
+                        <%#Eval("PerformanceDate", "{0:d}") %>
+                    </ItemTemplate>
+                    <ItemStyle CssClass="removeRightPadding" />
+                </asp:TemplateField>
+                <asp:TemplateField HeaderText="Quantité (T) | الكمية بالطن" meta:resourcekey="TemplateFieldResource11">
+                    <ItemTemplate>
+                        <%#Eval("Quantity_T_") %>
+                    </ItemTemplate>
+                    <ItemStyle CssClass="removeRightPadding" />
+                </asp:TemplateField>
+                <asp:TemplateField HeaderText="Actions | إجراءات" meta:resourcekey="TemplateFieldResource12">
+                    <ItemTemplate>
+                        <asp:LinkButton ID="LinkButton_UpdateLigne" runat="server" ToolTip="Modifier l'opération | تغيير عملية الإستيراد" CssClass="btn btn-xs yellow" CommandName="UpdateLigne" CommandArgument='<%# Eval("Id") %>' meta:resourcekey="LinkButton_UpdateLigneResource1">
+                     <i class="fa fa-edit"></i>
+                        </asp:LinkButton>
+                        <asp:LinkButton ID="LinkButton_DeleteLigne" runat="server" ToolTip="Supprimer l'opération | إحذف عملية الإستيراد" CssClass="btn btn-xs red" CommandName="DeleteLigne" CommandArgument='<%# Eval("Id") %>' meta:resourcekey="LinkButton_DeleteLigneResource1">
+                     <i class="fa fa-trash"></i>
+                        </asp:LinkButton>
+                    </ItemTemplate>
+                    <HeaderStyle HorizontalAlign="Center" />
+                    <ItemStyle HorizontalAlign="Right" />
+                </asp:TemplateField>
+            </Columns>
+            <EmptyDataRowStyle HorizontalAlign="Center" />
+            <PagerStyle CssClass="pagination-ys" />
+        </asp:GridView>
+        <div style="margin-top: 20px; margin-bottom: 20px">
+            <asp:LinkButton ID="LinkButton_AddNewBagType" Visible="False" OnClick="LinkButton_AddNewBagType_Click" CausesValidation="False" runat="server" CssClass="btn blue" meta:resourcekey="LinkButton_AddNewBagTypeResource1">
+           <i class="fa fa-plus"></i> Ajouter une opération d'achat local | أضف عملية الاقتناء المحلية
+            </asp:LinkButton>
+        </div>
+      
+        <div id="ModalConfirmDelete" class="modal fade" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal" aria-hidden="true"></button>
+                        <h4 class="modal-title">
+                            <span><asp:Literal ID="Literal" runat="server" Text="Confirmer la suppression" meta:resourcekey="LiteralResource"></asp:Literal></span>
+                            <span style="direction: rtl; float: right"><asp:Literal ID="Literal1" runat="server" Text="تأكيد الحذف" meta:resourcekey="Literal1Resource"></asp:Literal></span>
+                        </h4>
+                    </div>
+                    <div class="modal-body" style="height: 150px">
+                        <div class="scroller" data-always-visible="1" data-rail-visible1="1">
+                            <asp:HiddenField runat="server" ID="HiddenField_CodeDeclarationTypeToDelete" />
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <h3><asp:Literal ID="Literal2" runat="server" Text="Etes-vous sûr de vouloir supprimer l'opération?" meta:resourcekey="Literal2Resource"></asp:Literal>
+                                <span style="direction: rtl; float: right"><asp:Literal ID="Literal3" runat="server" Text="هل أنت متأكد أنك تريد حذف عملية الإستيراد ؟" meta:resourcekey="Literal3Resource"></asp:Literal></span></h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" data-dismiss="modal" class="btn default"><asp:Literal ID="Literal4" runat="server" Text="Annuler | إلغاء" meta:resourcekey="Literal4Resource"></asp:Literal></button>
+                        <asp:LinkButton ID="LinkButton_ConfirmDelete" runat="server" CssClass="btn green" OnClick="LinkButton_ConfirmDelete_Click" meta:resourcekey="LinkButton_ConfirmDeleteResource1">Oui | نعم</asp:LinkButton>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="ModalTest" class="modal fade" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-lg" style="width:80%">
+                <asp:UpdatePanel ID="UpdatePanel_AddClient" runat="server" UpdateMode="Conditional">
+                    <ContentTemplate>
+                        <div class="modal-content">
+                            <div class="modal-body" style="height: 70%">
+                                <div class="portlet light bordered">
+                                    <div class="portlet-title">
+                                        <div class="caption">
+                                            <span class="caption-subject font-red-sunglo bold uppercase"><asp:Literal ID="Literal5" runat="server" Text="Ajouter une opération d'achat local" meta:resourcekey="Literal5Resource"></asp:Literal></span>
+                                        </div>
+                                        <div class="caption" style="float: right; direction: rtl;">
+                                            <span class="caption-subject font-red-sunglo bold uppercase"><asp:Literal ID="Literal6" runat="server" Text="أضف عملية الاقتناء المحلية" meta:resourcekey="Literal6Resource"></asp:Literal></span>
+                                        </div>
+                                    </div>
+                                    <div class="portlet-body form">
+                                          <div class="modal-content">
+                            <div class="modal-body" style="height: 80%">
+                                                <asp:HiddenField runat="server" ID="HiddenField_CodeDeclarationToUpdate" />
+                                                <div class="row">
+                                                    <div class="col-md-6">
+
+                                                        <div class="form-group">
+                                                            <label class="control-label"><asp:Literal ID="Literal7" runat="server" Text="N° lot | رقم الشحنة" meta:resourcekey="Literal7Resource"></asp:Literal></label>
+                                                            <asp:RequiredFieldValidator SetFocusOnError="True" runat="server" ControlToValidate="TextBox_DeliveryNumber" ValidationGroup="AddImportOperation" Display="Dynamic" ForeColor="Red" meta:resourcekey="RequiredFieldValidatorResource1">
+                                                <i class="fa fa-warning tooltips"></i>
+                                                            </asp:RequiredFieldValidator>
+                                                            <asp:RegularExpressionValidator runat="server" SetFocusOnError="True" ForeColor="Red" ValidationGroup="AddImportOperation" Display="Dynamic"
+                                                                ControlToValidate="TextBox_DeliveryNumber" ValidationExpression="[0-9]+" meta:resourcekey="RegularExpressionValidatorResource1">
+                                            <i class="fa fa-warning tooltips"></i><asp:Literal ID="Literal8" runat="server" Text="Chiffres uniquement | أرقام فقط" meta:resourcekey="Literal8Resource"></asp:Literal>
+                                                            </asp:RegularExpressionValidator>
+                                                            <asp:TextBox ID="TextBox_DeliveryNumber" runat="server" CssClass="form-control" meta:resourcekey="TextBox_DeliveryNumberResource1"></asp:TextBox>
+                                                        </div>
+                                                    </div>
+                                                    <div class=" col-md-6">
+                                                        <div class="form-group">
+                                                            <label class="control-label">Fournisseur</label>
+                                                            <asp:RequiredFieldValidator SetFocusOnError="True" runat="server" ControlToValidate="TextBox_Supplier" ValidationGroup="AddImportOperation" Display="Dynamic" ForeColor="Red" meta:resourcekey="RequiredFieldValidatorResource2">
+                                   <i class="fa fa-warning tooltips"></i>
+                                                            </asp:RequiredFieldValidator>
+                                                            <asp:TextBox ID="TextBox_Supplier" runat="server" CssClass="form-control" meta:resourcekey="TextBox_SupplierResource1"></asp:TextBox>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class=" col-md-6">
+
+                                                        <div class="form-group">
+                                                            <label class="control-label"><asp:Literal ID="Literal9" runat="server" Text="Type des déchets | النوع" meta:resourcekey="Literal9Resource"></asp:Literal></label>
+                                                            <asp:RequiredFieldValidator SetFocusOnError="True" runat="server" ControlToValidate="DropDownList_PlasticWastes" ValidationGroup="AddImportOperation" InitialValue="-1" Display="Dynamic" ForeColor="Red" meta:resourcekey="RequiredFieldValidatorResource3">
+                                            <i class="fa fa-warning tooltips"></i>
+                                                            </asp:RequiredFieldValidator>
+                                                            <asp:DropDownList ID="DropDownList_PlasticWastes" AppendDataBoundItems="True" runat="server" CssClass="form-control" meta:resourcekey="DropDownList_PlasticWastesResource1">
+                                                                <asp:ListItem Value="-1" Text="--Sélectionner | إختر--" meta:resourcekey="ListItemResource2"></asp:ListItem>
+                                                            </asp:DropDownList>
+                                                        </div>
+                                                    </div>
+                                                    <div class=" col-md-6">
+                                                        <div class="form-group">
+                                                            <label class="control-label"><asp:Literal ID="Literal10" runat="server" Text="Applications techniques | تقنيات التطبيقات" meta:resourcekey="Literal10Resource"></asp:Literal>Applications techniques</label>
+                                                            <asp:RequiredFieldValidator SetFocusOnError="True" runat="server" ControlToValidate="DropDownList_TechnicalApplication" ValidationGroup="AddImportOperation" InitialValue="-1" Display="Dynamic" ForeColor="Red" meta:resourcekey="RequiredFieldValidatorResource4">
+                                            <i class="fa fa-warning tooltips"></i>
+                                                            </asp:RequiredFieldValidator>
+                                                            <asp:DropDownList ID="DropDownList_TechnicalApplication" AppendDataBoundItems="True" runat="server" CssClass="form-control" meta:resourcekey="DropDownList_TechnicalApplicationResource1">
+                                                                <asp:ListItem Value="-1" Text="--Sélectionner | إختر--" meta:resourcekey="ListItemResource3"></asp:ListItem>
+                                                            </asp:DropDownList>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col-md-6">
+                                                        <div class="form-group ">
+                                                            <label class="control-label"><asp:Literal ID="Literal11" runat="server" Text="N° Facture | رقم الفاتورة" meta:resourcekey="Literal11Resource"></asp:Literal>N° Facture</label>
+                                                            <asp:RequiredFieldValidator SetFocusOnError="True" runat="server" ControlToValidate="TextBox_InvoiceNumber" ValidationGroup="AddImportOperation" Display="Dynamic" ForeColor="Red" meta:resourcekey="RequiredFieldValidatorResource5">
+                                   <i class="fa fa-warning tooltips"></i>
+                                                            </asp:RequiredFieldValidator>
+                                                            <asp:RegularExpressionValidator runat="server" SetFocusOnError="True" ForeColor="Red" ValidationGroup="AddImportOperation" Display="Dynamic"
+                                                                ControlToValidate="TextBox_InvoiceNumber" ValidationExpression="[0-9]+" meta:resourcekey="RegularExpressionValidatorResource2">
+                                 <i class="fa fa-warning tooltips"></i><asp:Literal ID="Literal12" runat="server" Text="Chiffres uniquement | أرقام فقط" meta:resourcekey="Literal12Resource"></asp:Literal>
+                                                            </asp:RegularExpressionValidator>
+                                                            <asp:TextBox ID="TextBox_InvoiceNumber" runat="server" CssClass="form-control" meta:resourcekey="TextBox_InvoiceNumberResource1"></asp:TextBox>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <div class="form-group ">
+                                                            <label class="control-label"><asp:Literal ID="Literal13" runat="server" Text="N° Reçu de livraison | رقم إيصال التسليم" meta:resourcekey="Literal13Resource"></asp:Literal></label>
+                                                            <asp:RequiredFieldValidator SetFocusOnError="True" runat="server" ControlToValidate="TextBox_DeliveryReceiptNumber" ValidationGroup="AddImportOperation" Display="Dynamic" ForeColor="Red" meta:resourcekey="RequiredFieldValidatorResource6">
+                                   <i class="fa fa-warning tooltips"></i>
+                                                            </asp:RequiredFieldValidator>
+                                                            <asp:RegularExpressionValidator runat="server" SetFocusOnError="True" ForeColor="Red" ValidationGroup="AddImportOperation" Display="Dynamic"
+                                                                ControlToValidate="TextBox_DeliveryReceiptNumber" ValidationExpression="[0-9]+" meta:resourcekey="RegularExpressionValidatorResource3">
+                                 <i class="fa fa-warning tooltips"></i><asp:Literal ID="Literal14" runat="server" Text="Chiffres uniquement | أرقام فقط" meta:resourcekey="Literal14Resource"></asp:Literal>
+                                                            </asp:RegularExpressionValidator>
+                                                            <asp:TextBox ID="TextBox_DeliveryReceiptNumber" runat="server" CssClass="form-control" meta:resourcekey="TextBox_DeliveryReceiptNumberResource1"></asp:TextBox>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col-md-6">
+                                                        <div class="form-group">
+                                                            <label class="control-label"><asp:Literal ID="Literal15" runat="server" Text="Moyen de paiment | طريقة الدفع" meta:resourcekey="Literal15Resource"></asp:Literal></label>
+                                                            <asp:RequiredFieldValidator SetFocusOnError="True" runat="server" ControlToValidate="DropDownList_PerformanceBondType" ValidationGroup="AddImportOperation" InitialValue="-1" Display="Dynamic" ForeColor="Red" meta:resourcekey="RequiredFieldValidatorResource7">
+                                            <i class="fa fa-warning tooltips"></i>
+                                                            </asp:RequiredFieldValidator>
+                                                            <asp:DropDownList ID="DropDownList_PerformanceBondType" AppendDataBoundItems="True" runat="server" CssClass="form-control" meta:resourcekey="DropDownList_PerformanceBondTypeResource1">
+                                                                <asp:ListItem Value="-1" Text="--Sélectionner | إختر--" meta:resourcekey="ListItemResource4"></asp:ListItem>
+                                                            </asp:DropDownList>
+                                                        </div>
+                                                    </div>
+                                                    <div class=" col-md-6">
+                                                        <div class="form-group">
+                                                            <label class="control-label"><asp:Literal ID="Literal16" runat="server" Text="N° de moyen de paiement | رقم طريقة الدفع" meta:resourcekey="Literal16Resource"></asp:Literal></label>
+                                                            <asp:RequiredFieldValidator SetFocusOnError="True" runat="server" ControlToValidate="TextBox_PerformanceBondNumber" ValidationGroup="AddImportOperation" Display="Dynamic" ForeColor="Red" meta:resourcekey="RequiredFieldValidatorResource8">
+                                   <i class="fa fa-warning tooltips"></i>
+                                                            </asp:RequiredFieldValidator>
+                                                            <asp:RegularExpressionValidator runat="server" SetFocusOnError="True" ForeColor="Red" ValidationGroup="AddImportOperation" Display="Dynamic"
+                                                                ControlToValidate="TextBox_PerformanceBondNumber" ValidationExpression="[0-9]+" meta:resourcekey="RegularExpressionValidatorResource4">
+                                 <i class="fa fa-warning tooltips"></i><asp:Literal ID="Literal17" runat="server" Text="Chiffres uniquement | أرقام فقط" meta:resourcekey="Literal17Resource"></asp:Literal>
+                                                            </asp:RegularExpressionValidator>
+                                                            <asp:TextBox ID="TextBox_PerformanceBondNumber" runat="server" CssClass="form-control" meta:resourcekey="TextBox_PerformanceBondNumberResource1"></asp:TextBox>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class=" col-md-6">
+                                                        <div class="form-group">
+                                                            <label class="control-label"><asp:Literal ID="Literal18" runat="server" Text="Date achat | تاريخ الشراء" meta:resourcekey="Literal18Resource"></asp:Literal></label>
+                                                            <asp:RequiredFieldValidator ID="RFV_PurchaseDate" runat="server" SetFocusOnError="True" ValidationGroup="AddImportOperation" Display="Dynamic" ControlToValidate="TextBox_PurchaseDate" ForeColor="Red" meta:resourcekey="RFV_PurchaseDateResource1">
+                                            <i class="fa fa-warning tooltips"></i>
+                                                            </asp:RequiredFieldValidator>
+                                                            <div class="input-group date date-picker" data-date-format="dd/mm/yyyy" lang="fr">
+                                                                <asp:TextBox ID="TextBox_PurchaseDate" runat="server" CssClass="form-control" meta:resourcekey="TextBox_PurchaseDateResource1"></asp:TextBox>
+                                                                <span class="input-group-btn">
+                                                                    <button class="btn default" type="button"><i class="fa fa-calendar"></i></button>
+                                                                </span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class=" col-md-6">
+                                                        <div class="form-group">
+                                                            <label class="control-label"><asp:Literal ID="Literal19" runat="server" Text="Date de paiement | تاريخ الدفع" meta:resourcekey="Literal19Resource"></asp:Literal></label>
+                                                            <asp:RequiredFieldValidator ID="RFV_PerformanceDate" runat="server" SetFocusOnError="True" ValidationGroup="AddImportOperation" Display="Dynamic" ControlToValidate="TextBox_PerformanceDate" ForeColor="Red" meta:resourcekey="RFV_PerformanceDateResource1">
+                                            <i class="fa fa-warning tooltips"></i>
+                                                            </asp:RequiredFieldValidator>
+                                                            <div class="input-group date date-picker" data-date-format="dd/mm/yyyy" lang="fr">
+                                                                <asp:TextBox ID="TextBox_PerformanceDate" runat="server" CssClass="form-control" meta:resourcekey="TextBox_PerformanceDateResource1"></asp:TextBox>
+                                                                <span class="input-group-btn">
+                                                                    <button class="btn default" type="button"><i class="fa fa-calendar"></i></button>
+                                                                </span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class=" col-md-6">
+                                                        <div class="form-group">
+                                                            <label class="control-label"><asp:Literal ID="Literal20" runat="server" Text="Quantité (T) | الكمية (T)" meta:resourcekey="Literal20Resource"></asp:Literal></label>
+                                                            <asp:RequiredFieldValidator SetFocusOnError="True" runat="server" ControlToValidate="TextBox_Quantity_T" ValidationGroup="AddImportOperation" Display="Dynamic" ForeColor="Red" meta:resourcekey="RequiredFieldValidatorResource9">
+                                   <i class="fa fa-warning tooltips"></i>
+                                                            </asp:RequiredFieldValidator>
+                                                            <asp:RegularExpressionValidator runat="server" ForeColor="Red" ValidationGroup="AddImportOperation" Display="Dynamic"
+                                                                ControlToValidate="TextBox_Quantity_T" SetFocusOnError="True" ValidationExpression="\d+(\,\d+)?" meta:resourcekey="RegularExpressionValidatorResource5">
+                                                    <i class="fa fa-warning tooltips"></i><asp:Literal ID="Literal21" runat="server" Text="Entrez un décimal valide (exp: 14,123) أدخل رقمًا عشريًا صالحًا (مثال : 14,123)" meta:resourcekey="Literal21Resource"></asp:Literal> 
+                                                            </asp:RegularExpressionValidator>
+                                                            <div class="input-icon input-icon-md right">
+                                                                <i style="margin-top: 5px;">T</i>
+                                                                <asp:TextBox ID="TextBox_Quantity_T" runat="server" CssClass="form-control" meta:resourcekey="TextBox_Quantity_TResource1"></asp:TextBox>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="form-group last">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="modal-footer">
+                                <div class="row">
+                                    <div class="col-md-offset-3 col-md-9">
+                                        <asp:LinkButton ID="LinkButton_Save" runat="server" ValidationGroup="AddImportOperation" OnClick="LinkButton_Save_Click" CssClass="btn green" meta:resourcekey="LinkButton_SaveResource1">
+                                 <i class="fa fa-save"></i> Sauvegarder | حفظ
+                                        </asp:LinkButton>
+                                        <asp:LinkButton runat="server" CssClass="btn default" data-dismiss="modal" meta:resourcekey="LinkButtonResource1">Annuler | إلغاء</asp:LinkButton>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </ContentTemplate>
+                </asp:UpdatePanel>
+            </div>
+        </div>
+
+        <script>
+            function ShowAddUpdateModal() {
+                $('#ModalTest').modal();
+                /*  $('#ModalTest').modal();*/
+                return false;
+            }
+
+            function HideAddUpdateModal() {
+                $('#collapse_3_3').collapse('hide');
+                return false;
+            }
+
+            function ShowModalAddUpdateType() {
+
+                $('#ModalAddUpdateType').collapse();
+                return false;
+            }
+
+            function ShowConfirmModal() {
+                $('#ModalConfirmDelete').modal();
+                return false;
+            }
+
+        </script>
+    </ContentTemplate>
+</asp:UpdatePanel>

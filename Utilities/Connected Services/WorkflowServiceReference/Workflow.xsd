@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.Dto" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.Dto" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd5" namespace="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.Model" />
+  <xs:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd3" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+  <xs:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+  <xs:complexType name="ArrayOfItem">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Item" nillable="true" type="tns:Item" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfItem" nillable="true" type="tns:ArrayOfItem" />
+  <xs:complexType name="Item">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Key" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Value" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Item" nillable="true" type="tns:Item" />
+  <xs:complexType name="ArrayOfPossibleAction">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="PossibleAction" type="tns:PossibleAction" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPossibleAction" nillable="true" type="tns:ArrayOfPossibleAction" />
+  <xs:complexType name="PossibleAction">
+    <xs:annotation>
+      <xs:appinfo>
+        <IsValueType xmlns="http://schemas.microsoft.com/2003/10/Serialization/">true</IsValueType>
+      </xs:appinfo>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ActionLabel" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ActionName" nillable="true" type="xs:string" />
+      <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.Model" minOccurs="0" name="ChoreographyType" type="q1:ChoreographyType" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IsUserSpecified" type="xs:boolean" />
+      <xs:element minOccurs="0" name="RequireComment" type="xs:boolean" />
+      <xs:element minOccurs="0" name="StepName" nillable="true" type="xs:string" />
+      <xs:element xmlns:q2="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="Users" nillable="true" type="q2:ArrayOfstring" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PossibleAction" nillable="true" type="tns:PossibleAction" />
+  <xs:complexType name="ArrayOfHistoryEntry">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="HistoryEntry" nillable="true" type="tns:HistoryEntry" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfHistoryEntry" nillable="true" type="tns:ArrayOfHistoryEntry" />
+  <xs:complexType name="HistoryEntry">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="comment" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="currentStep" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="date" nillable="true" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="description" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="executedActionName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="title" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="user" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="HistoryEntry" nillable="true" type="tns:HistoryEntry" />
+  <xs:complexType name="ProcessDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="MetaDataSections" nillable="true" type="tns:ArrayOfMetaDataSectionDto" />
+      <xs:element minOccurs="0" name="PossibleActions" nillable="true" type="tns:ArrayOfPossibleAction" />
+      <xs:element minOccurs="0" name="commentRequired" type="xs:boolean" />
+      <xs:element minOccurs="0" name="createdDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="description" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="idschema" type="xs:int" />
+      <xs:element minOccurs="0" name="metadata" nillable="true" type="tns:ArrayOfItem" />
+      <xs:element minOccurs="0" name="name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="number" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="processEnded" type="xs:boolean" />
+      <xs:element minOccurs="0" name="stepChanged" type="xs:boolean" />
+      <xs:element minOccurs="0" name="stepName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="subject" nillable="true" type="xs:string" />
+      <xs:element xmlns:q3="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="users" nillable="true" type="q3:ArrayOfstring" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ProcessDto" nillable="true" type="tns:ProcessDto" />
+  <xs:complexType name="ArrayOfMetaDataSectionDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="MetaDataSectionDto" nillable="true" type="tns:MetaDataSectionDto" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfMetaDataSectionDto" nillable="true" type="tns:ArrayOfMetaDataSectionDto" />
+  <xs:complexType name="MetaDataSectionDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Metadatas" nillable="true" type="tns:ArrayOfMetaDataItemDto" />
+      <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Style" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="MetaDataSectionDto" nillable="true" type="tns:MetaDataSectionDto" />
+  <xs:complexType name="ArrayOfMetaDataItemDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="MetaDataItemDto" nillable="true" type="tns:MetaDataItemDto" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfMetaDataItemDto" nillable="true" type="tns:ArrayOfMetaDataItemDto" />
+  <xs:complexType name="MetaDataItemDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Col" type="xs:int" />
+      <xs:element xmlns:q4="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="Constraints" nillable="true" type="q4:ArrayOfanyType" />
+      <xs:element minOccurs="0" name="DataSourceMethod" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DataSourcePath" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DataSourceRef" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DataSourceType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DataSourceUrl" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DatasItems" nillable="true" type="tns:ArrayOfItemEntry" />
+      <xs:element xmlns:q5="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="DependOn" nillable="true" type="q5:ArrayOfstring" />
+      <xs:element minOccurs="0" name="Height" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Label" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MaxLength" type="xs:int" />
+      <xs:element minOccurs="0" name="Multi" type="xs:boolean" />
+      <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Required" type="xs:boolean" />
+      <xs:element xmlns:q6="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="TransitionConstraints" nillable="true" type="q6:ArrayOfanyType" />
+      <xs:element minOccurs="0" name="Type" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Value" nillable="true" type="xs:anyType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="MetaDataItemDto" nillable="true" type="tns:MetaDataItemDto" />
+  <xs:complexType name="ArrayOfItemEntry">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ItemEntry" nillable="true" type="tns:ItemEntry" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfItemEntry" nillable="true" type="tns:ArrayOfItemEntry" />
+  <xs:complexType name="ItemEntry">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Key" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Value" nillable="true" type="xs:anyType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ItemEntry" nillable="true" type="tns:ItemEntry" />
+  <xs:complexType name="SearchDataDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="collaborator" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="collaboratorInStep" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="daysLeft" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="daysLeftConstraint" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="endDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="etat" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="keywords" nillable="true" type="xs:string" />
+      <xs:element xmlns:q7="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="metaData" nillable="true" type="q7:ArrayOfKeyValueOfstringstring" />
+      <xs:element minOccurs="0" name="number" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" name="process" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="startDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="stepNamMetaDataFilter" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="SearchDataDto" nillable="true" type="tns:SearchDataDto" />
+  <xs:complexType name="FileDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ContentType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FileBinary" nillable="true" type="xs:base64Binary" />
+      <xs:element minOccurs="0" name="FileName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Owner" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Time" nillable="true" type="xs:dateTime" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="FileDto" nillable="true" type="tns:FileDto" />
+  <xs:complexType name="ArrayOfProcessDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ProcessDto" nillable="true" type="tns:ProcessDto" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfProcessDto" nillable="true" type="tns:ArrayOfProcessDto" />
+  <xs:complexType name="ArrayOfMetaDataDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="MetaDataDto" nillable="true" type="tns:MetaDataDto" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfMetaDataDto" nillable="true" type="tns:ArrayOfMetaDataDto" />
+  <xs:complexType name="MetaDataDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Metadatas" nillable="true" type="xs:anyType" />
+      <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Style" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="MetaDataDto" nillable="true" type="tns:MetaDataDto" />
+  <xs:complexType name="ArrayOfitem">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="item" nillable="true" type="tns:item" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfitem" nillable="true" type="tns:ArrayOfitem" />
+  <xs:complexType name="item">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="val" nillable="true" type="xs:anyType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="item" nillable="true" type="tns:item" />
+</xs:schema>

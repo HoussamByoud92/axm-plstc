@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.DTO" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.DTO" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd3" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+  <xs:import schemaLocation="http://localhost:8095/Workflow.svc?xsd=xsd4" namespace="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.Dto" />
+  <xs:complexType name="ProcessDtoExtended">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ConnectedUserName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedDate" nillable="true" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="CurrentSteps" nillable="true" type="xs:anyType" />
+      <xs:element minOccurs="0" name="Instanceof" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MetaDataContainer" nillable="true" type="tns:MetaDataContainerDto" />
+      <xs:element minOccurs="0" name="MetaDataSections" nillable="true" type="tns:ArrayOfMetaDataSectionExtendedDto" />
+      <xs:element minOccurs="0" name="MetaDatas" nillable="true" type="tns:ArrayOfMetaDataExtendedDto" />
+      <xs:element minOccurs="0" name="Number" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StepIndex" type="xs:int" />
+      <xs:element xmlns:q1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="Steps" nillable="true" type="q1:ArrayOfanyType" />
+      <xs:element minOccurs="0" name="Subject" nillable="true" type="xs:string" />
+      <xs:element xmlns:q2="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="Transitions" nillable="true" type="q2:ArrayOfanyType" />
+      <xs:element minOccurs="0" name="XmlSchema" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ProcessDtoExtended" nillable="true" type="tns:ProcessDtoExtended" />
+  <xs:complexType name="MetaDataContainerDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="DataSources" nillable="true" type="tns:ArrayOfDataSourceDto" />
+      <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.Dto" minOccurs="0" name="MetaDataSections" nillable="true" type="q3:ArrayOfMetaDataSectionDto" />
+      <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.Dto" minOccurs="0" name="MetaDatas" nillable="true" type="q4:ArrayOfMetaDataDto" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="MetaDataContainerDto" nillable="true" type="tns:MetaDataContainerDto" />
+  <xs:complexType name="ArrayOfDataSourceDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DataSourceDto" nillable="true" type="tns:DataSourceDto" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDataSourceDto" nillable="true" type="tns:ArrayOfDataSourceDto" />
+  <xs:complexType name="DataSourceDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Driver" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Method" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Path" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Query" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReExecute" type="xs:boolean" />
+      <xs:element minOccurs="0" name="Target" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Type" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DataSourceDto" nillable="true" type="tns:DataSourceDto" />
+  <xs:complexType name="ArrayOfMetaDataSectionExtendedDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="MetaDataSectionExtendedDto" nillable="true" type="tns:MetaDataSectionExtendedDto" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfMetaDataSectionExtendedDto" nillable="true" type="tns:ArrayOfMetaDataSectionExtendedDto" />
+  <xs:complexType name="MetaDataSectionExtendedDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="MetaDatas" nillable="true" type="tns:ArrayOfMetaDataExtendedDto" />
+      <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Style" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="MetaDataSectionExtendedDto" nillable="true" type="tns:MetaDataSectionExtendedDto" />
+  <xs:complexType name="ArrayOfMetaDataExtendedDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="MetaDataExtendedDto" nillable="true" type="tns:MetaDataExtendedDto" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfMetaDataExtendedDto" nillable="true" type="tns:ArrayOfMetaDataExtendedDto" />
+  <xs:complexType name="MetaDataExtendedDto">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Col" type="xs:int" />
+      <xs:element minOccurs="0" name="Constraints" nillable="true" type="tns:ArrayOfMetaDataExtendedConstraint" />
+      <xs:element minOccurs="0" name="DataSourceRef" nillable="true" type="xs:string" />
+      <xs:element xmlns:q5="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="Datas" nillable="true" type="q5:ArrayOfKeyValueOfstringanyType" />
+      <xs:element xmlns:q6="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="DependOn" nillable="true" type="q6:ArrayOfstring" />
+      <xs:element minOccurs="0" name="Height" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Label" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MaxLength" type="xs:int" />
+      <xs:element minOccurs="0" name="Multi" type="xs:boolean" />
+      <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Required" type="xs:boolean" />
+      <xs:element minOccurs="0" name="Type" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="MetaDataExtendedDto" nillable="true" type="tns:MetaDataExtendedDto" />
+  <xs:complexType name="ArrayOfMetaDataExtendedConstraint">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="MetaDataExtendedConstraint" nillable="true" type="tns:MetaDataExtendedConstraint" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfMetaDataExtendedConstraint" nillable="true" type="tns:ArrayOfMetaDataExtendedConstraint" />
+  <xs:complexType name="MetaDataExtendedConstraint">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ConstraintsType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Ref" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StepName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Value" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="MetaDataExtendedConstraint" nillable="true" type="tns:MetaDataExtendedConstraint" />
+  <xs:complexType name="NextUsersDto">
+    <xs:sequence>
+      <xs:element xmlns:q7="http://schemas.datacontract.org/2004/07/PrestigeWorkflowEngine.Core.Dto" minOccurs="0" name="actors" nillable="true" type="q7:ArrayOfitem" />
+      <xs:element minOccurs="0" name="count" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" name="groupName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="isGroup" type="xs:boolean" />
+      <xs:element minOccurs="0" name="isUserSpecified" type="xs:boolean" />
+      <xs:element minOccurs="0" name="type" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="NextUsersDto" nillable="true" type="tns:NextUsersDto" />
+</xs:schema>

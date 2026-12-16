@@ -1,0 +1,881 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C3B7E888-AA68-46D4-8C55-287EF2E507AD}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>DataAccess</RootNamespace>
+    <AssemblyName>DataAccess</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.0.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.0.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ActivitesDeclarante.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AuthorizationVisit.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="BagType.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="BankHoliday.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="BilanMatiere.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ClassificationDemande.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Client.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Commune.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CompanyActivity.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Country.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Currency.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DataAccessClass.cs" />
+    <Compile Include="Declarant.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DeclarationFinalSalesOfPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DeclarationFinalSalesOfPBagsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DeclarationFinalStockOfPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DeclarationFinalStockOfPBagsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DeclarationFinalStockOfPBagsTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DeclarationImportOperationsOfPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DeclarationImportOperationsOfPBagsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DeclarationPBagsManufacturingProcess.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DeclarationPBagsManufacturingProcessDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DeclarationTotalPBagsManufacturedOrImported.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DeclarationTotalPBagsManufacturedOrImportedDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DeclarationTotalPBagsManufacturedOrImportedTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DeclarationTotalPBagsSale.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DeclarationTotalPBagsSalesDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DeclarationTotalPBagsSalesTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Delegation.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Document.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DocumentsToDownload.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DocumentType.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DocumentTypesByOperatorType.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ElectricityConsumption.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Factory.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="FormesJuridique.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetAllDeclarations_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetAuthorisationsForDirector_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetAuthorizationMaterialsAndPEGrades_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetAuthorizationMaterials_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetAuthorizationPEGrades_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetAuthorizationsForViewing_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDeclarantCodeFromMetadata_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDeclarantDeclarations_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDeclarationsAwaitingValidation_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDeclarationsEnregistrerForDeclarant_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDeclarationsForAgent_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDeclarationsForDeclarant_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDeclarationsForViewing_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDeclarationsToCancel_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDeclarationsToTreat_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDeclarationVisits_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDemandeHistoryForLPA_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDemandeHistory_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDemandeMeetingsHistoryForLPA_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDemanderCodeFromMetadata_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDemandeVisitsHistoryForLPA_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDemandeVisitsHistory_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDemandsForDeclarant_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetStatusByInstanceIds_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetSuspendedAuthorizationsForDeclarant_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetTasksForDelegationControllerAuthorizationDemand_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetTasksForDelegationController_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetValidatedAuthorizationsForDeclarant_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetValidatedAuthorizations_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="LegalInformation.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="LocalPurchaseAuthorisation.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="LocalPurchaseAuthorisationMaterialsAndPEGrade.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ManufacturedProduct.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Material.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="MechanismActivity.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="MechanismHangar.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Meeting.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="MICEVNPlasticISModel.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MICEVNPlasticISModel.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="MICEVNPlasticISModel.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="MICEVNPlasticISModel.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MICEVNPlasticISModel.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="Month.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Operator.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="OperatorType.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PartialClass\AuthorizationVisit.cs" />
+    <Compile Include="PartialClass\BagType.cs" />
+    <Compile Include="PartialClass\BankHoliday.cs" />
+    <Compile Include="PartialClass\Bilan.cs" />
+    <Compile Include="PartialClass\ClassificationDemande.cs" />
+    <Compile Include="PartialClass\Commune.cs" />
+    <Compile Include="PartialClass\CompanyActivity.cs" />
+    <Compile Include="PartialClass\Country.cs" />
+    <Compile Include="PartialClass\ActivitesDeclarante.cs" />
+    <Compile Include="PartialClass\Declarant.cs" />
+    <Compile Include="PartialClass\Delegation.cs" />
+    <Compile Include="PartialClass\FormesJuridique.cs" />
+    <Compile Include="PartialClass\Document.cs" />
+    <Compile Include="PartialClass\DocumentsToDownload.cs" />
+    <Compile Include="PartialClass\DocumentType.cs" />
+    <Compile Include="PartialClass\ElectricityConsumption.cs" />
+    <Compile Include="PartialClass\Factory.cs" />
+    <Compile Include="PartialClass\GetDeclarationsToTreat_Result.cs" />
+    <Compile Include="PartialClass\LegalInformation.cs" />
+    <Compile Include="PartialClass\LocalPurchaseAuthorisation.cs" />
+    <Compile Include="PartialClass\LocalPurchaseAuthorisationMaterialsAndPEGrade.cs" />
+    <Compile Include="PartialClass\ManufacturedProduct.cs" />
+    <Compile Include="PartialClass\Material.cs" />
+    <Compile Include="PartialClass\MechanismActivity.cs" />
+    <Compile Include="PartialClass\MechanismHangar.cs" />
+    <Compile Include="PartialClass\Meeting.cs" />
+    <Compile Include="PartialClass\MonthlyDeclarationsModel.cs" />
+    <Compile Include="PartialClass\Month.cs" />
+    <Compile Include="PartialClass\Operator.cs" />
+    <Compile Include="PartialClass\OperatorType.cs" />
+    <Compile Include="PartialClass\PBagConsumer.cs" />
+    <Compile Include="PartialClass\PEGrade.cs" />
+    <Compile Include="PartialClass\PerformanceBondType.cs" />
+    <Compile Include="PartialClass\PlasticBagExportersActivity.cs" />
+    <Compile Include="PartialClass\PlasticBagImportersActivity.cs" />
+    <Compile Include="PartialClass\PlasticWaste.cs" />
+    <Compile Include="PartialClass\Product.cs" />
+    <Compile Include="PartialClass\ProductsOfRecycler.cs" />
+    <Compile Include="PartialClass\Province.cs" />
+    <Compile Include="PartialClass\RawMaterialSupply.cs" />
+    <Compile Include="PartialClass\Region.cs" />
+    <Compile Include="PartialClass\Role.cs" />
+    <Compile Include="PartialClass\SourceOfRecycledRawMaterial.cs" />
+    <Compile Include="PartialClass\SourceSupplyOfPBag.cs" />
+    <Compile Include="PartialClass\SourceSupplyOfRawMaterial.cs" />
+    <Compile Include="PartialClass\Store.cs" />
+    <Compile Include="PartialClass\TechnicalApplication.cs" />
+    <Compile Include="PartialClass\Usage.cs" />
+    <Compile Include="PartialClass\User.cs" />
+    <Compile Include="PartialClass\Visit.cs" />
+    <Compile Include="PartialClass\Year.cs" />
+    <Compile Include="PBagConsumer.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersDeclarationIBagsConsumedForPackaging.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersDeclarationIBagsConsumedForPackagingDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersDeclarationIBagsConsumedForPackagingTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersDeclarationImportOperationsOfPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersDeclarationImportOperationsOfPBagsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersDeclarationLocalPurchasesOfIBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersDeclarationLocalPurchasesOfIBagsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersDeclarationLocalPurchasesOfIBagsTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersDeclarationPBagsAcquisitionProcess.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersDeclarationPBagsAcquisitionProcessesDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersDeclarationStockOfIBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersDeclarationStockOfIBagsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersDeclarationStockOfIBagsTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersIBagsConsumedPerFinishedProductPackaged.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersIBagsConsumedPerFinishedProductPackagedDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersIBagsConsumedPerFinishedProductPackagedTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersImportedIBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersImportedIBagsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PBUsersImportedIBagsTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PEGrade.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PerformanceBondType.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PlasticBagExportersActivity.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PlasticBagImportersActivity.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PlasticWaste.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Product.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductsOfRecycler.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Province.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="RawMaterialSupply.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Region.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="RegistersDelayNotification.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="RegistersRemindersNotification.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_IEPB_MonitoringExportsForPlasticBags.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_IEPB_MonitoringExportsForPlasticBagsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_IEPB_MonitoringImportsForPlasticBags.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_IEPB_MonitoringImportsForPlasticBagsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_IEPB_MonitoringSalesForPlasticBags.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_IEPB_MonitoringSalesForPlasticBagsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_IEPB_StockOfMonth.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_IEPB_StockOfMonthDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PD_MonitoringImportsForRawMaterials.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PD_MonitoringImportsForRawMaterialsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PD_MonitoringSalesForRawMaterials.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PD_MonitoringSalesForRawMaterialsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PD_StockOfMonth.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PD_StockOfMonthDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_ElectricityConsumption.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_ElectricityConsumptionDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_ElectricityConsumptionDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_ElectricityConsumptionTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_ElectricityConsumptionTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_FinishedProductsManufactured.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_FinishedProductsManufacturedDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_FinishedProductsManufacturedDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_FinishedProductsManufacturedTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_FinishedProductsManufacturedTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_FinishedProductsStock.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_FinishedProductsStockDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_FinishedProductsStockDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_FinishedProductsStockTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_FinishedProductsStockTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_LocalPurchasesForRawMaterials.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_LocalPurchasesForRawMaterialsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_LocalPurchasesForRawMaterialsDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_LocalPurchasesForRawMaterialsTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_LocalPurchasesForRawMaterialsTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_MonitoringImportsForRawMaterials.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_MonitoringImportsForRawMaterialsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_MonitoringLocalPurchasesForRawMaterials.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_MonitoringLocalPurchasesForRawMaterialsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_MonitoringSalesForFinishedProducts.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_MonitoringSalesForFinishedProductsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_RawMaterialsConsumed.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_RawMaterialsConsumedDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_RawMaterialsConsumedDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_RawMaterialsConsumedTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_RawMaterialsConsumedTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_RawMaterialsImported.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_RawMaterialsImportedDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_RawMaterialsImportedDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_RawMaterialsImportedTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_RawMaterialsImportedTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_RawMaterialsStock.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_RawMaterialsStockDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_RawMaterialsStockDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_RawMaterialsStockTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_RawMaterialsStockTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_TotalSalesForFinishedProducts.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_TotalSalesForFinishedProductsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_TotalSalesForFinishedProductsDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_TotalSalesForFinishedProductsTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PT_TotalSalesForFinishedProductsTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_ElectricityConsumption.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_ElectricityConsumptionDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_ElectricityConsumptionDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_ElectricityConsumptionTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_ElectricityConsumptionTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_FinishedProductsManufactured.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_FinishedProductsManufacturedDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_FinishedProductsManufacturedDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_FinishedProductsManufacturedTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_FinishedProductsManufacturedTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_FinishedProductsStock.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_FinishedProductsStockDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_FinishedProductsStockDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_FinishedProductsStockTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_FinishedProductsStockTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_LocalPurchasesForPlasticWastes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_LocalPurchasesForPlasticWastesDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_LocalPurchasesForPlasticWastesDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_LocalPurchasesForPlasticWastesTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_LocalPurchasesForPlasticWastesTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_MonitoringImportsForPlasticWastes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_MonitoringImportsForPlasticWastesDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_MonitoringLocalPurchasesForPlasticWastes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_MonitoringLocalPurchasesForPlasticWastesDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_MonitoringSalesForFinishedProducts.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_MonitoringSalesForFinishedProductsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_PlasticWastesConsumed.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_PlasticWastesConsumedDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_PlasticWastesConsumedDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_PlasticWastesConsumedTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_PlasticWastesConsumedTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_PlasticWastesImported.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_PlasticWastesImportedDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_PlasticWastesImportedDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_PlasticWastesImportedTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_PlasticWastesImportedTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_PlasticWastesStock.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_PlasticWastesStockDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_PlasticWastesStockDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_PlasticWastesStockTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_PlasticWastesStockTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_TotalSalesForFinishedProducts.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_TotalSalesForFinishedProductsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_TotalSalesForFinishedProductsDetail_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_TotalSalesForFinishedProductsTypes.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Register_PWR_TotalSalesForFinishedProductsTypes_UpTrace.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Role.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SourceOfRecycledRawMaterial.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SourceSupplyOfPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SourceSupplyOfRawMaterial.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="split_Result.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StatusMapping.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Store.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Supplier.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TechnicalApplication.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesDeclarationFinalStockOfPBagsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesDeclarationFinalStockOfPBagsTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesDeclarationTotalPBagsManufacturedOrImportedDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesDeclarationTotalPBagsManufacturedOrImportedTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesDeclarationTotalPBagsSalesDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesDeclarationTotalPBagsSalesTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesPBUsersDeclarationIBagsConsumedForPackagingDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesPBUsersDeclarationIBagsConsumedForPackagingTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesPBUsersDeclarationLocalPurchasesOfIBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesPBUsersDeclarationLocalPurchasesOfIBagsTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesPBUsersDeclarationStockOfIBagsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesPBUsersDeclarationStockOfIBagsTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesPBUsersIBagsConsumedPerFinishedProductPackagedDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesPBUsersIBagsConsumedPerFinishedProductPackagedTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesPBUsersImportedIBagsDetail.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UpTracesPBUsersImportedIBagsTypesPBag.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Usage.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="User.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Visit.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Year.cs">
+      <DependentUpon>MICEVNPlasticISModel.tt</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.Config" />
+    <EntityDeploy Include="MICEVNPlasticISModel.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>MICEVNPlasticISModel.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <None Include="MICEVNPlasticISModel.edmx.diagram">
+      <DependentUpon>MICEVNPlasticISModel.edmx</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="MICEVNPlasticISModel.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>MICEVNPlasticISModel.edmx</DependentUpon>
+      <LastGenOutput>MICEVNPlasticISModel.Context.cs</LastGenOutput>
+    </Content>
+    <Content Include="MICEVNPlasticISModel.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>MICEVNPlasticISModel.edmx</DependentUpon>
+      <LastGenOutput>MICEVNPlasticISModel.cs</LastGenOutput>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
